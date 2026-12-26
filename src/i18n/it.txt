@@ -1,0 +1,635 @@
+Macro
+Macro
+Giochi associati
+Dispositivi rilevati
+Periferiche
+Impostazioni
+Crediti
+Lingua
+Personalizza
+Prestazioni
+Illuminazione
+Alimentazione
+Audio
+Miglioramento
+Microfono
+Aptica
+Schermo OLED
+Equalizzatore
+Effetti
+Studio
+Standard
+Profilo
+Nuovo profilo…
+Duplica il profilo…
+Elimina il profilo
+Gestisci i profili per applicazione…
+Associa a un programma…
+Profilo di illuminazione
+Nessuno (non cambiare l'illuminazione)
+Nome del profilo:
+Questo nome esiste già.
+Profili per applicazione
+Usa questo profilo
+Crea un profilo per questa applicazione
+Applicazione
+Programma
+Cerca un'applicazione…
+Salva
+Annulla
+Applica
+Elimina
+Rinomina
+Duplica
+Ripristina
+Aggiorna
+Avvia
+Ferma
+Spegni
+Esci
+Apri Lumen Control
+Aggiungi
+Cancella
+Modifica
+Fine
+Pausa
+Tastiera
+Mouse
+Tastierino
+Tappetino per mouse
+Cuffie
+Altoparlanti
+Batteria
+Luminosità
+Volume
+Clic sinistro
+Clic destro
+Clic della rotellina
+Scorri verso l'alto
+Scorri verso il basso
+Profilo successivo
+Modalità gaming
+Quando la modalità Gaming è attiva:
+Disattiva il tasto Windows
+Disattiva il tasto Menu
+Disattiva Alt + Tab
+Disattiva Alt + F4
+Valori predefiniti
+Sensibilità (DPI)
+Frequenza di polling
+In carica
+A batteria
+Microfono
+Equalizzatore audio
+Salvaschermo
+Lingua dello schermo OLED
+Sincronizzazione
+Nessun dispositivo rilevato
+Pulsanti laterali
+Tasto originale
+Nuova macro
+Effetto
+Colore
+Direzione
+Modalità
+Velocità
+Durata
+Statico
+Respirazione
+Ciclo di colori
+Onda
+Circolare
+Fuoco
+Reattivo
+Ondulazione
+Marea
+Casuale
+Rosso
+Verde
+Blu
+Spento
+Caldo
+Freddo
+Lento
+Veloce
+Basso
+Alto
+Livelli di effetto
+Aggiungi un effetto
+Selezione
+Matita
+Riempi
+Sposta
+Gomma
+Seleziona tutto
+Nessuna selezione
+Spegni tutto
+Annulla (Ctrl+Z)
+Ripristina (Ctrl+Y)
+Adatta
+Proprietà
+Anteprima
+Visualizzazione
+Sfondo
+Sfondo reattivo
+Attenuazione
+Scala
+Motivi
+Dispositivi
+Scegli i dispositivi interessati.
+Nessun livello
+Riempi tutto con il colore scelto
+Lingua dell'applicazione
+Segui la lingua del sistema
+Lingua del sistema:
+Se la lingua del sistema non è disponibile, viene usato il francese.
+Generale
+Mostra l'elenco dei pulsanti
+(nessuna)
+Imposta
+Rileva i pulsanti laterali
+Impara tutti i tasti
+Dimentica l'apprendimento
+Applica questa illuminazione a tutti i dispositivi
+Livello della batteria non disponibile.
+Apri l'utilità di sincronizzazione
+Frequenza di polling:
+Visualizer arrestato.
+Visualizer in esecuzione…
+Scegli almeno un dispositivo.
+Invia alle cuffie
+Audio in aptico (questo dispositivo)
+Seleziona una lingua
+Quando lo schermo è spento
+In caso di inattività per (minuti)
+Nessun dispositivo Razer rilevato da OpenRazer.
+Impostazioni: periferiche intercettate, OpenRazer
+● Rimappatura attiva — disattiva
+Clicca sulla finestra desiderata…
+Altro programma aperto (3 s)…
+Associa a un programma
+Prova il rilevamento (3 s)
+Installa l'estensione di rilevamento GNOME
+Applicazioni installate
+Profilo attivato
+La classe / app_id contiene
+Il titolo della finestra contiene
+Passa a un'altra finestra…
+Apprendimento dei tasti del pad
+Rilevamento dei pulsanti laterali
+Riattiva l'effetto
+Profili e disposizione
+Non ancora disponibile
+Selezioni rapide  ▾
+Elimina il livello selezionato
+Interrompi l'invio ai dispositivi
+Reimposta il livello
+Auto (guadagno automatico)
+Attiva per le applicazioni selezionate
+Sincronizzazione per più dispositivi
+Seleziona il tuo dispositivo compatibile:
+✔ Sincronizzato
+Errore:
+Associato:
+Personalizza il contatore audio
+Ripristina i valori predefiniti
+Personalizza il banner
+Alto
+Seleziona un'emoticon
+Cerca
+Nessuna emoticon corrisponde.
+Personalizza in base a
+Aggiornamento della schermata iniziale
+Aggiornamento in corso...
+Annullamento in corso...
+Cambia l'equalizzatore audio
+Personalizza le informazioni di sistema
+Scegli un'immagine
+Impossibile leggere questa immagine.
+Sito di OpenRazer
+Vedi tutti i collaboratori (GitHub)
+Installa OpenRazer
+Aggiorna OpenRazer
+Nessun tasto assegnato.
+Cattura
+Premi il tasto
+Assegnazione del tasto
+Tasto / pulsante di origine
+Azione
+Il tasto non farà più nulla.
+Dettaglio
+Rimuovi l'assegnazione
+Aggiungi un tasto
+Tipo
+Tasto
+Registrazione macro
+Rileva la finestra (3 s)
+Modalità di avvio
+Non ancora disponibile in questa applicazione.
+Clic sinistro (bloccato)
+Ripeti scorri a sinistra
+Frizione di sensibilità
+Pulsante 5 del mouse
+Pulsante 4 del mouse
+Ripeti scorri a destra
+Cambia la modalità di scorrimento
+Scorri i livelli di sensibilità
+Desincronizzazione
+Ottimizzatore dello stato della batteria
+Sensibilità (%)
+Proprietà del suono
+Normalizzazione del suono
+Potenziamento dei bassi
+Chiarezza vocale
+Miglioramento dell'audio
+Test del microfono
+Miglioramento del microfono
+Equalizzatore del microfono
+Monitoraggio del microfono (effetto locale)
+Intensità aptica
+Contenuti con Razer Sensa HD integrato
+Profili aptici per i giochi
+Visualizzazione della schermata iniziale
+Luminosità dello schermo OLED
+Durata della schermata iniziale
+Riduci la luminosità dello schermo OLED
+Opzioni di temporizzazione dello schermo
+Spegni l'illuminazione
+Risparmio energetico wireless
+Modalità di accesso rapido
+Schermata iniziale
+Risparmio energetico
+Brano precedente
+Pad
+Dimenticare i tasti appresi del pad?
+Effetti di illuminazione
+Il profilo Global non può essere eliminato.
+Verso destra
+Verso sinistra
+Rimuovi le impostazioni delle cuffie da questo profilo
+(Nessuno screensaver)
+Stereo
+Personalizzato
+Bilanciamento gioco/chat
+Apri le impostazioni audio del sistema
+Alta
+Lingua dello schermo
+Effetti avanzati
+Non ancora disponibile su Linux.
+Giochi associati — profili per applicazione
+Rilevamento
+Seleziona un programma dall'elenco.
+Clic della rotella
+Premi questo tasto del pad…
+Premi questo pulsante del mouse…
+Precedente
+Respirazione casuale
+Spettro (colore in base alle frequenze)
+Densità
+Colora ogni LED su cui passi.
+Sostituisce l'area di LED dello stesso colore.
+Spegne ogni LED su cui passi.
+Invio interrotto.
+Salvato e applicato ai dispositivi.
+Nuovo profilo
+Duplica il profilo
+Rinomina il profilo…
+Disponi i dispositivi automaticamente
+Nessun dispositivo rilevato.
+Il profilo Global non può essere rinominato.
+Occorre mantenere almeno un profilo.
+Nome vuoto o già in uso.
+Verso l'esterno / da sinistra a destra
+Verso l'interno / da destra a sinistra
+Inizio
+In momenti casuali
+A ogni tasto premuto
+Dopo
+Disattivato
+Dispositivo di riproduzione predefinito
+Una volta
+Ripeti finché il tasto è tenuto premuto
+Attiva / disattiva
+attivo
+connesso
+disconnesso
+non indicato
+tramite il ricevitore
+proprio ora
+Avvicina il dispositivo al dongle HyperSpeed
+Desincronizza
+Accendi il dispositivo e avvicinalo al dongle.
+Informazioni multimediali
+Dimensione del carattere
+Direzione di scorrimento
+Medio-alta
+Controllato
+Bilanciato
+Audio in aptico: profilo personalizzato
+Salva e chiudi
+Stato delle cuffie
+Informazioni di sistema
+Banner
+% della CPU
+Temperatura della CPU
+% della GPU
+Temperatura della GPU
+Memoria
+Batteria delle cuffie
+Sorgente di ingresso
+Effetto locale del microfono
+Bilanciamento chat
+Luminosità dell'illuminazione
+Attiva/disattiva il monitoraggio del microfono
+Predefinito
+↻  In senso orario
+↺  In senso antiorario
+Disattiva/Ripristina l'audio
+Modalità di accesso rapido
+Tieni premuto (2 s)
+Tieni premuto (5 s)
+Attiva la modalità di sincronizzazione.
+Intervallo tra le diapositive (s)
+Visualizzazione della temperatura
+Formato della data
+Emoticon
+Importa le anteprime
+Scegli un modello originale di cuffie.
+Periferiche intercettate
+Tasto multimediale
+Tutti i pulsanti
+Assegnato
+Pressione + rilascio
+Rilascio
+Disattivata
+Rimappa su un tasto
+Avvia una macro
+Disattiva il tasto
+● Registra
+Crea o seleziona prima una macro.
+L'inclinazione della rotella non è ancora assegnabile su Linux.
+La rotazione della rotella non è ancora assegnabile sul mouse.
+«Profilo successivo» è gestito dal mouse stesso.
+«Cambia la modalità di scorrimento» è gestito dal mouse stesso.
+«Scorri i livelli di sensibilità» è gestito dal mouse stesso.
+Clicca su un tasto per riprogrammarlo; contorno verde = assegnato.
+Clicca su un tasto del pad per riprogrammarlo (la prima volta, premi il tasto fisico perché l'applicazione lo apprenda); contorno verde = assegnato.
+Clicca su un pulsante per riprogrammarlo. Rotella, inclinazione, DPI e profilo sono gestiti dal mouse stesso.
+L'illuminazione del tappetino non è ancora disponibile.
+Sincronizzazione HyperSpeed per più dispositivi
+Sincronizzato con <b>{}</b> — {} — batteria: {}
+Amplifica i suoni deboli come i passi e i dialoghi a bassa voce.
+Migliora i suoni a bassa frequenza del tuo dispositivo.
+Migliora la qualità audio per conversazioni chiare e facilmente comprensibili.
+Nota: i livelli dei bassi verranno ridotti.
+Miglioramento dell'audio salvato nell'applicazione (non ancora inviato alle cuffie).
+La normalizzazione del volume garantisce livelli di uscita audio costanti riducendo i rumori forti improvvisi e aumentando i suoni più deboli.
+La chiarezza vocale isola e aumenta il volume della gamma vocale per il microfono.
+La cancellazione attiva del rumore del microfono usa un microfono discreto per eliminare il rumore circostante e garantire comunicazioni cristalline.
+Controlla la soglia dell'ingresso del microfono. Una soglia più bassa permetterà di registrare più suoni.
+Non ancora gestito: usa le impostazioni audio del sistema per provare il microfono.
+Microfono: volume e silenziamento applicati al sistema; il resto è salvato nell'applicazione (non ancora inviato alle cuffie).
+Profilo aptico salvato nell'applicazione (non ancora inviato alle cuffie).
+Illuminazione salvata nell'applicazione (non ancora inviata alle cuffie).
+Modalità audio salvata nell'applicazione (non ancora inviata alle cuffie).
+Bilanciamento gioco/chat salvato nell'applicazione (non ancora inviato alle cuffie).
+Pulsante delle cuffie: salvato (non ancora inviato alle cuffie).
+Tieni premuto questo tasto per usare il livello Hypershift. Viene intercettato solo se il livello contiene almeno un'assegnazione.
+Il clic sinistro non può essere modificato, per evitare di perderlo per errore.
+Crea un profilo legato a un programma: si attiva da solo quando lo usi.
+Eliminare il profilo «{}»?
+Usa l'utilità di sincronizzazione per più dispositivi per sincronizzare il tuo dispositivo.
+Quando viene raggiunta la percentuale impostata, il tappetino smette di caricare il dispositivo.
+Nessun dispositivo associato al ricevitore al momento.
+L'illuminazione segue l'audio del computer (volume e frequenze).
+Razer Kraken V4 Pro — illuminazione non ancora disponibile
+Il Visualizer ha bisogno di «parec» (pacchetto pulseaudio-utils) per leggere l'audio del computer.
+Seleziona una preimpostazione audio o personalizzane una a tuo piacimento.
+Il tuo equalizzatore audio preferito viene caricato automaticamente quando un gioco è in cima all'elenco. I profili per applicazione si impostano nella scheda «Giochi associati».
+Da attivare per provare le impostazioni audio del microfono
+Ascolta il tuo microfono direttamente tramite le cuffie senza alcuna amplificazione.
+Quando questa opzione è attiva, il microfono resta attivo e il dispositivo non passa alla modalità di risparmio energetico wireless.
+Permette di regolare l'intensità aptica del dispositivo.
+Installa l'applicazione Razer Chroma per personalizzare ulteriormente la tua esperienza aptica con il modulo aptico Sensa HD.
+Seleziona come Razer Sensa HD Haptics converte l'audio in aptico usando preimpostazioni o personalizzando le tue.
+Il tuo profilo preferito da audio ad aptico verrà caricato automaticamente quando un gioco è in primo piano. I profili per applicazione si impostano nella scheda «Giochi associati».
+Personalizza la schermata iniziale che compare dopo un periodo di inattività. Le immagini e le animazioni personali non sono ancora gestite: sono proposti solo i modelli originali.
+Questa funzione si applica a tutto lo schermo OLED.
+L'aggiornamento della lingua dello schermo OLED può richiedere fino a 5 minuti. Assicurati che il dispositivo sia connesso e non toccare le cuffie in questo periodo.
+Personalizza il ritardo (secondi) prima della visualizzazione della schermata iniziale.
+Riduci la luminosità dello schermo OLED dopo (minuti) di inattività.
+Imposta lo screensaver che comparirà quando lo schermo OLED si attenua.
+Lingua inviata. Se lo schermo mostra ancora la vecchia lingua, spegni e riaccendi le cuffie.
+Errore: {}. Rilancia l'invio (oppure torna all'inglese originale).
+Il dispositivo si spegne dopo (minuti) di inattività quando funziona a batteria.
+{}: inviato alle cuffie.
+Un'emoticon è già in corso di invio, attendi qualche secondo.
+Emoticon: errore: {}
+Impostazioni delle cuffie rimosse dal profilo «{}».
+«{}» non è disponibile: manca python-evdev ({}). Installalo (pacchetto python3-evdev) e riavvia l'applicazione.
+Alt + Tab e Alt + F4 non sono ancora disponibili.
+Il pad invia tasti normali: l'applicazione deve sapere quale corrisponde a ogni posizione. Clicca su una posizione per apprenderla, oppure apprendile tutte in una volta.
+La rotella (scorrimento e clic) si imposta nel pannello di destra; queste azioni non richiedono apprendimento.
+La rimappatura non è disponibile: manca python-evdev ({}). Installalo e riavvia l'applicazione.
+L'illuminazione del tappetino non è ancora disponibile in questa applicazione.
+Impostazione non disponibile: {}
+Errore: {}
+Titolo del brano non inviato: {}
+Contatore audio inviato alle cuffie con le tue opzioni (informazioni multimediali, posizione, visualizzatore, stile).
+Impossibile salvare l'illuminazione: {}
+OpenRazer non espone alcuna impostazione di illuminazione per questo dispositivo.
+Informazioni di sistema non inviate: {}
+tappetino (sono disponibili solo «Statico» e «Spento»)
+Questo programma non ha una classe di finestra nota: indicala nella scheda «Giochi associati» perché il profilo si attivi.
+Le assegnazioni di ogni dispositivo si impostano nella sua scheda, con questo profilo selezionato: si attiva da solo quando il programma è in primo piano.
+Nessuna finestra rilevata (vedi gli strumenti necessari nel README: in GNOME Wayland serve l'estensione «Window Calls»).
+Scegli il programma: il profilo si attiverà da solo quando sarà in primo piano.
+— nessun metodo disponibile: si applica solo il profilo Global.
+(richiede l'estensione di rilevamento: «Window Calls» o quella di Lumen Control)
+Premi il tasto fisico del pad che corrisponde alla posizione richiesta. Il demone di rimappatura viene fermato durante l'apprendimento, poi riavviato.
+Premi il pulsante fisico richiesto (dalla parte anteriore a quella posteriore del mouse). Il demone di rimappatura viene fermato durante il rilevamento, poi riavviato.
+{} è già usato da «{}». Premi un altro pulsante.
+Nessun mouse leggibile: verifica di far parte del gruppo «input» (disconnettiti e riconnettiti dopo l'installazione).
+OpenRazer non è raggiungibile ({}). Il demone openrazer-daemon è avviato?
+Applicato: {}
+Clicca o disegna un rettangolo per scegliere i LED (Maiusc: aggiungi). Il colore scelto si applica alla selezione.
+Trascina un dispositivo per posizionarlo dove vuoi (anche lo sfondo si sposta).
+Gli effetti e i colori vengono inviati ai dispositivi solo quando clicchi su SALVA.
+{} LED selezionato/i
+C'è solo un livello Statico: contiene i colori dipinti LED per LED.
+Inizio e fine: non ancora attivi (l'effetto viene riprodotto in continuo).
+Salvato. Il Visualizer è in esecuzione: si applica quando si ferma.
+I dispositivi supportati funzioneranno come uno schermo audio-reattivo durante la riproduzione di musica o altri contenuti multimediali.
+Non ancora disponibile: il Visualizer segue tutto l'audio del computer.
+Visualizer in esecuzione: i dispositivi seguono l'audio.
+Il Visualizer ha bisogno di «parec» (pacchetto pulseaudio-utils) per leggere l'audio.
+Assicurati che il dispositivo sia in modalità HyperSpeed (2,4 G)
+Assicurati che il dispositivo non sia connesso via USB
+Rimuovi il dongle dal dispositivo se è connesso al sistema.
+Tieni premuto un tasto qualsiasi sul dispositivo affinché sia rilevabile.
+Associa due dispositivi compatibili con un solo Razer HyperPolling Wireless Dongle e mantieni la tua postazione pulita e senza cavi.
+Ricerca in corso (circa 10 s)… I dispositivi già associati si disconnettono per un momento.
+Assicurati che queste condizioni siano soddisfatte durante l'associazione:
+Nessun dispositivo trovato. Verifica le condizioni sopra e riprova (tastiera: modalità 2,4 G, poi tieni premuto un tasto durante la ricerca).
+Mostra il titolo del brano e il nome dell'artista della musica o del contenuto multimediale in riproduzione.
+Mostra forme d'onda reattive all'audio durante la riproduzione di musica o contenuti multimediali.
+Suggerimento: usa una dimensione del carattere più piccola o cambia il tipo di carattere per mostrare più testo.
+Profilo profondo, incentrato sui bassi, con una risposta simile a quella di un subwoofer. Pensato per rafforzare la presenza dei bassi con sensazioni fisiche.
+La voce attiva raramente l'aptico (compresa la chat del gioco).
+Profilo bilanciato con immersione. Ottimizzato per una risposta morbida nelle scene leggere e risposte forti negli eventi ad alta intensità.
+La voce può attivare leggermente l'aptico (compresa la chat del gioco).
+Profilo reattivo che ottimizza l'immersione e la consapevolezza spaziale. Gli eventi ricchi di azione appariranno più vivi e presenti.
+La voce può attivare spesso l'aptico (compresa la chat del gioco).
+Cancellazione della lingua precedente (circa 10 secondi)…
+Attendi mentre lo schermo del tuo dispositivo viene aggiornato.
+Lascia il dispositivo connesso e Lumen Control in esecuzione durante l'aggiornamento.
+Un clic sulla rotella scorre le modalità attive. Con il solo volume, silenzia l'audio.
+Passare da una sorgente audio all'altra: 2,4 GHz > Bluetooth > Sorgenti miste.
+Attiva o disattiva la modalità Gaming Bluetooth (audio a bassa latenza).
+La scelta viene mantenuta nell'applicazione. L'invio di questa funzione alle cuffie non è ancora gestito: le cuffie mantengono la loro funzione attuale.
+Le caselle scelte (le caselle vuote restano vuote) e l'intervallo vengono inviati alle cuffie. Synapse non invia nulla alle cuffie per l'unità e i formati: vengono mantenuti qui.
+INFORMAZIONI DI SISTEMA  (clicca su un dato per aggiungerlo al primo posto libero)
+Importa le anteprime da una cattura di Synapse…
+Nessuna miniatura riconosciuta: fai una cattura dell'intera finestra di Synapse, senza zoom.
+Il demone intercetta le tastiere/i mouse il cui nome contiene una di queste parole (separate da virgole):
+Aggiornamento in corso (viene chiesta la password, alcuni minuti)…
+OpenRazer non è installato. Senza di esso, illuminazione, DPI e batteria non sono disponibili.
+Installazione automatica disponibile solo con apt (Ubuntu/Debian). Altrimenti, segui le istruzioni su openrazer.github.io.
+● Demone attivo — finestra: {} — profili attivi: {} — {} periferica/che intercettata/e
+○ Demone di rimappatura fermo — avvia «lumen-remap» in un terminale (o attivalo all'avvio). Le impostazioni vengono comunque salvate.
+{} assegnazione/i di tasto che usano questa macro verranno eliminate.
+{} evento/i
+Eliminare la macro «{}»?{}
+Nessuna finestra rilevata (vedi gli strumenti necessari nel README).
+Sinistra
+Destra
+Base per cuffie
+Accessorio
+Livello
+Su
+Giù
+Spettro (arcobaleno)
+Stelle
+Bassi (pulsazione)
+Volume (colore scelto)
+Ciclo dello spettro
+Contatore audio
+Influenza dell'ambiente
+Animazione
+Immagine
+Pressione (tieni premuto)
+Dinamico
+Voice gate
+Cancellazione del rumore del microfono
+Normalizzazione del volume
+Scegli un colore
+Nome della copia:
+Profili di gioco
+Avvio…
+Pad Tartarus
+Insegna prima questo tasto del pad.
+Mixer del volume
+Più chat
+Più gioco
+Rinomina il profilo
+Rinomina il livello
+Ferma l'effetto
+(bloccato)
+Cerca dispositivi
+Personale (da Synapse)
+Posizione dell'immagine
+Tipo di carattere
+{} caratteri
+Batteria del portatile
+Pulsante di controllo
+Formato dell'ora
+Scegli un'animazione
+Il tuo testo…
+Screenshot di Synapse
+Numero della prima miniatura
+Emoji: inviata alle cuffie.
+Emoji animata: invio alle cuffie (circa 2 minuti, non toccare la base)…
+Emoji: invio alle cuffie (circa dieci secondi)…
+Regola il volume dell'uscita audio predefinita del sistema (non solo gli altoparlanti).
+Nessuno strumento audio trovato (wpctl o pactl): qui non è possibile regolare il volume.
+Nessun dispositivo sincronizzato (o tappetino illeggibile). Usa l'utilità di sincronizzazione.
+stato sconosciuto
+Profili di illuminazione:
+Rilevamento della finestra attiva: {}
+Fatto.
+Applicazione della lingua…
+Preparazione dello schermo…
+Non toccare le cuffie durante l'invio (circa 5 minuti).
+Nome della macro:
+Durata (ms):
+Tasto di destinazione non valido.
+Crea prima una macro (scheda Macro).
+{} evento
+L'aggiornamento è fallito o è stato annullato.
+Versione installata: <b>{}</b>  —  aggiornato
+Versione installata: <b>{}</b>
+Livello DPI {} attivato.
+Frequenza: {} Hz.
+Luminosità: {} %.
+Limite salvato nel tappetino: {} % (attivato).
+Limite salvato nel tappetino: {} % (disattivato).
+Gli effetti rapidi sono preset che possono essere salvati nel profilo di un dispositivo. Gli effetti di illuminazione delle cuffie vengono salvati nell'applicazione ma non ancora inviati alle cuffie.
+Sincronizzazione di {} in corso di rimozione…
+Impossibile leggere i dispositivi: {}
+{} anteprima/e salvata/e in {}.
+Sincronizzato con <b>{}</b>
+Nuovo profilo di illuminazione «{}»
+Eliminare «{}» (illuminazione e profilo del dispositivo)?
+{} desincronizzato.
+{} è ancora accoppiato.
+{}: inviato, ma le cuffie non hanno confermato.
+Finestra rilevata: {}
+Titolo: {}
+Nessuna finestra rilevata. Su GNOME Wayland installa l'estensione «Window Calls»; su X11 il pacchetto x11-utils (xprop).
+Combinazione di tasti
+Premi il tasto o il pulsante del mouse…
+Registrazione in corso: digita la tua sequenza in questa finestra,
+poi clicca su «Termina».
+Profilo Globale: sempre attivo; i profili delle applicazioni si aggiungono sopra e vincono in caso di conflitto.
+Questo profilo si attiva quando la finestra in primo piano corrisponde. Un profilo senza applicazione né titolo non si attiva mai.
+Una macro si collega a un tasto o a un pulsante del mouse dalla pagina di un dispositivo (clicca sul tasto → «Esegui una macro»). La registrazione cattura i tasti digitati nella finestra di registrazione.
+In Synapse apri la finestra «Personalizza {}» e fai uno screenshot di quella finestra (le miniature devono essere intere). Se l'elenco scorre, fai un secondo screenshot dopo aver scorso.
+Poi scegli il file.
+{} miniature riconosciute. Qual è il numero della prima (in alto a sinistra) in questo screenshot? (1 se l'elenco è tutto in alto)
+OpenRazer è un progetto comunitario e libero (GPLv2) non affiliato a Razer Inc.
+• Luca Weiss (z3ntu) — responsabile del progetto
+• Terry Cain — creatore del demone e dei driver originali
+• Il team OpenRazer e tutti i collaboratori e tester.
+L'elenco completo dei collaboratori si trova su GitHub.
+OpenRazer è installato / aggiornato. Riconnettiti o riavvia se è una prima installazione.
+Impostare lo schermo delle cuffie {}?
+L'invio dura circa 5 minuti. Non scollegare né spegnere le cuffie durante questo tempo.
+in francese
+in inglese (originale)
+in cinese
+Il tuo mouse ha tre pulsanti laterali. Se un pulsante non corrisponde al disegno giusto, clicca su «Rileva» e poi premi ogni pulsante, dall'avanti all'indietro. Un pulsante che non reagisce al rilevamento non invia alcun evento (ad es. la frizione di sensibilità, gestita dal mouse): non può essere rimappato qui.
+Invio della lingua: {} %
+Sincronizzazione automatica semplice
+Profilo audio in aptico
+Installa Razer Chroma
+in standby
+attivo
+sconosciuto
+sconosciuta
+dato obsoleto
+visto {}
+letto {}
+{} {} fa
+ora
+ore
+minuto
+minuti
+secondo
+secondi
+giorno
+giorni
+settimana
+settimane
+Versione installata: <b>{}</b>{}
+—  aggiornato
+—  versione disponibile: <b>{}</b>

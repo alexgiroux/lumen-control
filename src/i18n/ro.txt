@@ -1,0 +1,635 @@
+Macro
+Macro-uri
+Jocuri asociate
+Dispozitive detectate
+Periferice
+Setări
+Mulțumiri
+Limbă
+Personalizare
+Performanță
+Iluminare
+Alimentare
+Sunet
+Îmbunătățire
+Microfon
+Haptic
+Ecran OLED
+Egalizator
+Efecte
+Studio
+Standard
+Profil
+Profil nou…
+Dublează profilul…
+Șterge profilul
+Gestionează profilurile pe aplicații…
+Asociază cu un program…
+Profil de iluminare
+Niciunul (nu schimba iluminarea)
+Numele profilului:
+Acest nume există deja.
+Profiluri pe aplicații
+Folosește acest profil
+Creează un profil pentru această aplicație
+Aplicație
+Program
+Caută o aplicație…
+Salvează
+Anulează
+Aplică
+Șterge
+Redenumește
+Dublează
+Resetează
+Reîmprospătează
+Pornește
+Oprește
+Stinge
+Ieșire
+Deschide Lumen Control
+Adaugă
+Șterge
+Modifică
+Gata
+Pauză
+Tastatură
+Mouse
+Tastatură numerică
+Covor pentru mouse
+Căști
+Boxe
+Baterie
+Luminozitate
+Volum
+Clic stânga
+Clic dreapta
+Clic rotiță
+Derulează în sus
+Derulează în jos
+Profilul următor
+Mod gaming
+Când modul Gaming este activ:
+Dezactivează tasta Windows
+Dezactivează tasta Meniu
+Dezactivează Alt + Tab
+Dezactivează Alt + F4
+Valori implicite
+Sensibilitate (DPI)
+Rată de interogare
+Se încarcă
+Pe baterie
+Microfon
+Egalizator audio
+Economizor de ecran
+Limba ecranului OLED
+Sincronizare
+Niciun dispozitiv detectat
+Butoane laterale
+Tasta originală
+Macro nou
+Efect
+Culoare
+Direcție
+Mod
+Viteză
+Durată
+Static
+Respirație
+Ciclu de culori
+Val
+Circular
+Foc
+Reactiv
+Unduire
+Maree
+Aleatoriu
+Roșu
+Verde
+Albastru
+Stins
+Cald
+Rece
+Lent
+Rapid
+Jos
+Sus
+Straturi de efect
+Adaugă un efect
+Selecție
+Creion
+Umple
+Mută
+Radieră
+Selectează tot
+Nicio selecție
+Stinge tot
+Anulează (Ctrl+Z)
+Refă (Ctrl+Y)
+Ajustează
+Proprietăți
+Previzualizare
+Vizualizare
+Fundal
+Fundal reactiv
+Atenuare
+Scară
+Modele
+Dispozitive
+Alege dispozitivele vizate.
+Niciun strat
+Umple tot cu culoarea aleasă
+Limba aplicației
+Urmează limba sistemului
+Limba sistemului:
+Dacă limba sistemului nu este disponibilă, se folosește franceza.
+General
+Afișează lista de butoane
+(niciunul)
+Setează
+Detectează butoanele laterale
+Învață toate tastele
+Uită învățarea
+Aplică această iluminare tuturor dispozitivelor
+Nivelul bateriei indisponibil.
+Deschide utilitarul de sincronizare
+Frecvența de interogare:
+Visualizer oprit.
+Visualizer în funcțiune…
+Alege cel puțin un dispozitiv.
+Trimite la căști
+Audio în haptic (acest dispozitiv)
+Selectează o limbă
+Când ecranul este oprit
+În caz de inactivitate timp de (minute)
+Niciun dispozitiv Razer detectat de OpenRazer.
+Setări: periferice interceptate, OpenRazer
+● Remapare activă — dezactivează
+Fă clic pe fereastra dorită…
+Alt program deschis (3 s)…
+Asociază cu un program
+Testează detectarea (3 s)
+Instalează extensia de detectare GNOME
+Aplicații instalate
+Profil activat
+Clasa / app_id conține
+Titlul ferestrei conține
+Treci la altă fereastră…
+Învățarea tastelor padului
+Detectarea butoanelor laterale
+Reactivează efectul
+Profiluri și aranjare
+Încă indisponibil
+Selecții rapide  ▾
+Șterge stratul selectat
+Oprește trimiterea către dispozitive
+Resetează stratul
+Auto (câștig automat)
+Activează pentru aplicațiile selectate
+Sincronizare pentru mai multe dispozitive
+Selectează dispozitivul compatibil:
+✔ Sincronizat
+Eșec:
+Asociat:
+Personalizează contorul audio
+Resetează la valorile implicite
+Personalizează bannerul
+Sus
+Selectează un emoticon
+Caută
+Niciun emoticon nu se potrivește.
+Personalizează pe baza
+Actualizarea ecranului de start
+Actualizare în curs...
+Anulare în curs...
+Schimbă egalizatorul de sunet
+Personalizează informațiile despre sistem
+Alege o imagine
+Imaginea nu poate fi citită.
+Site-ul OpenRazer
+Vezi toți contribuitorii (GitHub)
+Instalează OpenRazer
+Actualizează OpenRazer
+Nicio tastă atribuită.
+Captură
+Apasă tasta
+Atribuirea tastei
+Tasta / butonul de origine
+Acțiune
+Tasta nu va mai face nimic.
+Detaliu
+Elimină atribuirea
+Adaugă o tastă
+Tip
+Tastă
+Înregistrare macro
+Detectează fereastra (3 s)
+Mod de lansare
+Încă indisponibil în această aplicație.
+Clic stânga (blocat)
+Repetă derularea la stânga
+Ambreiaj de sensibilitate
+Butonul 5 al mouse-ului
+Butonul 4 al mouse-ului
+Repetă derularea la dreapta
+Schimbă modul de derulare
+Parcurge nivelurile de sensibilitate
+Anularea sincronizării
+Optimizator al stării bateriei
+Sensibilitate (%)
+Proprietățile sunetului
+Normalizarea sunetului
+Amplificarea basului
+Claritatea vocii
+Îmbunătățirea audio
+Test microfon
+Îmbunătățirea microfonului
+Egalizator microfon
+Monitorizare microfon (efect local)
+Intensitate haptică
+Conținut cu Razer Sensa HD integrat
+Profiluri haptice pentru jocuri
+Afișarea ecranului de start
+Luminozitatea ecranului OLED
+Durata afișării ecranului de start
+Reduce luminozitatea ecranului OLED
+Opțiuni de expirare a ecranului
+Stinge iluminarea
+Economisire wireless a energiei
+Moduri de acces rapid
+Ecran de start
+Economisire de energie
+Piesa anterioară
+Pad
+Uiți tastele învățate ale padului?
+Efecte de iluminare
+Profilul Global nu poate fi șters.
+Spre dreapta
+Spre stânga
+Elimină setările căștilor din acest profil
+(Fără economizor de ecran)
+Stereo
+Personalizat
+Echilibru joc/chat
+Deschide setările de sunet ale sistemului
+Ridicată
+Limba ecranului
+Efecte avansate
+Încă indisponibil pe Linux.
+Jocuri asociate — profiluri pe aplicație
+Detectare
+Selectează un program din listă.
+Clic pe rotiță
+Apasă această tastă a padului…
+Apasă acest buton al mouse-ului…
+Anterior
+Respirație aleatorie
+Spectru (culoare după frecvențe)
+Densitate
+Colorează fiecare LED pe care îl treci.
+Înlocuiește zona de LED-uri de aceeași culoare.
+Stinge fiecare LED pe care îl treci.
+Trimitere oprită.
+Salvat și aplicat dispozitivelor.
+Profil nou
+Duplică profilul
+Redenumește profilul…
+Aranjează automat dispozitivele
+Niciun dispozitiv detectat.
+Profilul Global nu poate fi redenumit.
+Trebuie păstrat cel puțin un profil.
+Nume gol sau deja folosit.
+Spre exterior / de la stânga la dreapta
+Spre interior / de la dreapta la stânga
+Început
+La momente aleatorii
+La orice tastă apăsată
+După
+Dezactivat
+Dispozitiv de redare implicit
+O dată
+Repetă cât timp tasta este ținută
+Comută pornit / oprit
+activ
+conectat
+deconectat
+nespecificat
+prin receptor
+chiar acum
+Apropie dispozitivul de dongle-ul HyperSpeed
+Anulează sincronizarea
+Pornește dispozitivul și apropie-l de dongle.
+Informații media
+Dimensiunea fontului
+Direcția de derulare
+Medie superioară
+Controlat
+Echilibrat
+Audio în haptic: profil personalizat
+Salvează și închide
+Starea căștilor
+Informații despre sistem
+Banner
+% CPU
+Temperatura CPU
+% GPU
+Temperatura GPU
+Memorie
+Bateria căștilor
+Sursa de intrare
+Efect local al microfonului
+Echilibru chat
+Luminozitatea iluminării
+Activează/dezactivează monitorizarea microfonului
+Implicit
+↻  În sensul acelor de ceasornic
+↺  În sens invers acelor de ceasornic
+Oprește/Repornește sunetul
+Moduri de acces rapid
+Ține apăsat (2 s)
+Ține apăsat (5 s)
+Activează modul de sincronizare.
+Interval între diapozitive (s)
+Afișarea temperaturii
+Formatul datei
+Emoticon
+Importă previzualizările
+Alege un model original de căști.
+Dispozitive interceptate
+Tastă multimedia
+Toate butoanele
+Atribuit
+Apăsare + eliberare
+Eliberare
+Dezactivat
+Remapează pe o tastă
+Rulează o macrocomandă
+Dezactivează tasta
+● Înregistrează
+Creează sau selectează mai întâi o macrocomandă.
+Înclinarea rotiței nu poate fi încă atribuită în Linux.
+Rotirea rotiței nu poate fi încă atribuită pe mouse.
+„Profilul următor” este gestionat de mouse însuși.
+„Schimbă modul de derulare” este gestionat de mouse însuși.
+„Comută între nivelurile de sensibilitate” este gestionat de mouse însuși.
+Fă clic pe o tastă pentru a o reprograma; contur verde = atribuită.
+Fă clic pe o tastă a padului pentru a o reprograma (prima dată, apasă tasta fizică pentru ca aplicația să o învețe); contur verde = atribuită.
+Fă clic pe un buton pentru a-l reprograma. Rotița, înclinarea, DPI-ul și profilul sunt gestionate de mouse însuși.
+Iluminarea mousepad-ului nu este încă disponibilă.
+Sincronizare HyperSpeed pentru mai multe dispozitive
+Sincronizat cu <b>{}</b> — {} — baterie: {}
+Amplifică sunetele mici, precum pașii sau șoaptele.
+Îmbunătățește sunetele de frecvență joasă ale dispozitivului tău.
+Îmbunătățește calitatea sunetului pentru conversații clare și ușor de înțeles.
+Notă: nivelul basului va fi redus.
+Îmbunătățirea audio a fost salvată în aplicație (încă netrimisă către căști).
+Normalizarea volumului menține un nivel de ieșire constant, reducând zgomotele puternice bruște și ridicând sunetele slabe.
+Claritatea vocii izolează gama vocală a microfonului și îi crește volumul.
+Anularea activă a zgomotului microfonului folosește un microfon separat pentru a elimina zgomotul ambiental și a oferi o comunicare cristalină.
+Reglează pragul de intrare al microfonului. Un prag mai scăzut va înregistra mai multe sunete.
+Încă neacceptat: folosește setările de sunet ale sistemului pentru a testa microfonul.
+Microfon: volumul și dezactivarea sunetului au fost aplicate sistemului; restul a fost salvat în aplicație (încă netrimis către căști).
+Profilul haptic a fost salvat în aplicație (încă netrimis către căști).
+Iluminarea a fost salvată în aplicație (încă netrimisă către căști).
+Modul audio a fost salvat în aplicație (încă netrimis către căști).
+Echilibrul joc/chat a fost salvat în aplicație (încă netrimis către căști).
+Butonul căștilor: salvat (încă netrimis către căști).
+Ține apăsată această tastă pentru a folosi stratul Hypershift. Este interceptată doar dacă stratul are cel puțin o atribuire.
+Clicul stânga nu poate fi schimbat, ca să nu pierzi din greșeală clicul.
+Creează un profil legat de un program: se activează automat când folosești programul respectiv.
+Ștergi profilul „{}”?
+Folosește utilitarul de sincronizare pentru mai multe dispozitive pentru a sincroniza dispozitivul.
+Când se atinge procentul setat, mousepad-ul nu mai încarcă dispozitivul.
+Momentan niciun dispozitiv nu este asociat cu receptorul.
+Iluminarea urmărește sunetul computerului (volum și frecvențe).
+Razer Kraken V4 Pro — iluminarea nu este încă disponibilă
+Visualizer are nevoie de „parec” (pachetul pulseaudio-utils) pentru a citi sunetul computerului.
+Alege o presetare audio sau personalizeaz-o după gust.
+Egalizatorul audio preferat se încarcă automat când jocul este primul din listă. Profilurile pe aplicații se setează în fila „Jocuri asociate”.
+Activează pentru a testa setările audio ale microfonului
+Ascultă-ți microfonul direct în căști, fără nicio amplificare.
+Când această opțiune este activată, microfonul rămâne activ, iar dispozitivul nu intră în modul wireless de economisire a energiei.
+Îți permite să reglezi intensitatea haptică a dispozitivului.
+Instalează aplicația Razer Chroma pentru a personaliza în continuare experiența haptică cu modulul haptic Sensa HD.
+Alege cum transformă Razer Sensa HD Haptics sunetul în vibrații, cu presetări sau setări personalizate.
+Profilul preferat audio-haptic se încarcă automat când jocul este în prim-plan. Profilurile pe aplicații se setează în fila „Jocuri asociate”.
+Personalizează ecranul principal care apare după o perioadă de inactivitate. Imaginile și animațiile personale nu sunt încă acceptate: sunt oferite doar șabloanele originale.
+Această funcție se aplică întregului ecran OLED.
+Actualizarea limbii ecranului OLED poate dura până la 5 minute. Asigură-te că dispozitivul este conectat și nu atinge căștile în acest timp.
+Personalizează întârzierea (în secunde) înainte de apariția ecranului principal.
+Reduce luminozitatea ecranului OLED după (minute) de inactivitate.
+Setează screensaver-ul afișat când ecranul OLED se estompează.
+Limba a fost trimisă. Dacă ecranul afișează în continuare limba veche, oprește și repornește căștile.
+Eșec: {}. Reîncearcă trimiterea (sau revino la engleza originală).
+Dispozitivul se oprește după (minute) de inactivitate când funcționează pe baterie.
+{}: trimis către căști.
+Emoji-ul este deja în curs de trimitere, așteaptă câteva secunde.
+Emoji: eșec: {}
+Setările căștilor au fost eliminate din profilul „{}”.
+„{}” nu este disponibil: lipsește python-evdev ({}). Instalează-l (pachetul python3-evdev) și repornește aplicația.
+Alt + Tab și Alt + F4 nu sunt încă disponibile.
+Padul trimite taste obișnuite: aplicația trebuie să știe ce poziție corespunde cărei taste. Fă clic pe o poziție pentru a o învăța sau învață-le pe toate odată.
+Rotița (derulare și clic) se setează în panoul din dreapta; aceste acțiuni nu necesită învățare.
+Remaparea nu este disponibilă: lipsește python-evdev ({}). Instalează-l și repornește aplicația.
+Iluminarea mousepad-ului nu este încă disponibilă în această aplicație.
+Setare indisponibilă: {}
+Eșec: {}
+Titlul piesei nu a fost trimis: {}
+Contorul audio a fost trimis către căști cu opțiunile sale (informații media, poziție, vizualizator, stil).
+Nu se poate salva iluminarea: {}
+OpenRazer nu oferă setări de iluminare pentru acest dispozitiv.
+Informațiile de sistem nu au fost trimise: {}
+mousepad (doar „Static” și „Oprit” sunt disponibile)
+Acest program nu are o clasă de fereastră cunoscută: introdu-o în fila „Jocuri asociate” pentru ca profilul să se activeze.
+Atribuirile fiecărui dispozitiv se setează în fila sa, cu acest profil selectat: se activează automat când programul este în prim-plan.
+Nicio fereastră detectată (vezi README pentru instrumentele necesare: în GNOME Wayland este nevoie de extensia „Window Calls”).
+Alege un program: profilul se activează automat când acesta este în prim-plan.
+— nicio metodă disponibilă: se aplică doar profilul Global.
+(este necesară o extensie de detectare: „Window Calls” sau cea a Lumen Control)
+Apasă tasta fizică a padului care corespunde poziției cerute. Demonul de remapare se oprește în timpul învățării, apoi repornește.
+Apasă butonul fizic cerut (din fața spre spatele mouse-ului). Demonul de remapare se oprește în timpul detectării, apoi repornește.
+{} este deja folosit de „{}”. Apasă alt buton.
+Niciun mouse care poate fi citit: verifică dacă ești în grupul „input” (deconectează-te și reconectează-te după instalare).
+OpenRazer este inaccesibil ({}). Rulează demonul openrazer-daemon?
+Aplicat: {}
+Fă clic sau trage un dreptunghi pentru a selecta LED-uri (Shift: adaugă). Culoarea aleasă se aplică selecției.
+Trage dispozitivul unde dorești (fundalul se mișcă odată cu el).
+Efectele și culorile sunt trimise către dispozitive doar când faci clic pe „SALVEAZĂ”.
+{} LED-uri selectate
+Există un singur strat static: păstrează culorile pictate LED cu LED.
+Început și sfârșit: încă inactive (efectul rulează continuu).
+Salvat. Visualizer rulează: se va aplica la oprire.
+Dispozitivele compatibile vor funcționa ca un afișaj reactiv la sunet când redai muzică sau alt conținut media.
+Încă indisponibil: Visualizer urmărește tot sunetul computerului.
+Visualizer rulează: dispozitivele urmăresc sunetul.
+Visualizer are nevoie de „parec” (pachetul pulseaudio-utils) pentru a citi sunetul.
+Asigură-te că dispozitivul este în modul HyperSpeed (2,4 G)
+Asigură-te că dispozitivul nu este conectat prin USB
+Scoate dongle-ul din dispozitiv dacă este conectat la sistem.
+Ține apăsată orice tastă de pe dispozitiv pentru a fi detectat.
+Asociază două dispozitive compatibile cu un singur Razer HyperPolling Wireless Dongle pentru a-ți păstra spațiul de gaming ordonat și fără cabluri.
+Se caută (aprox. 10 s)… Dispozitivele deja asociate se vor deconecta pentru scurt timp.
+La asociere, asigură-te că sunt îndeplinite aceste condiții:
+Dispozitivul nu a fost găsit. Verifică condițiile de mai sus și încearcă din nou (tastatură: treci în modul 2,4 G și ține apăsată o tastă în timpul căutării).
+Afișează titlul piesei și numele artistului pentru muzica sau conținutul media în redare.
+Afișează forme de undă care reacționează la sunet în timpul redării muzicii sau a conținutului media.
+Sfat: folosește o dimensiune mai mică a fontului sau schimbă tipul fontului pentru a afișa mai mult text.
+Profil axat pe bas profund, cu un răspuns asemănător unui subwoofer. Conceput să crească prezența basului prin senzație fizică.
+Vocea declanșează rar vibrațiile (inclusiv chatul din joc).
+Profil imersiv și echilibrat. Optimizat pentru un răspuns fin în scenele calme și puternic în evenimentele de intensitate mare.
+Vocea poate declanșa ușor vibrațiile (inclusiv chatul din joc).
+Profil reactiv care optimizează imersiunea și conștientizarea spațială. Evenimentele pline de acțiune par mai vii și mai reale.
+Vocea poate declanșa frecvent vibrațiile (inclusiv chatul din joc).
+Se șterge limba anterioară (aprox. 10 secunde)…
+Așteaptă în timp ce ecranul dispozitivului este actualizat.
+Ține dispozitivul conectat și Lumen Control pornit în timpul actualizării.
+Clicul pe rotiță comută între modurile active. Dacă este activ doar volumul, dezactivează sunetul.
+Schimbarea sursei audio: 2,4 GHz > Bluetooth > Surse mixte.
+Activează sau dezactivează modul de gaming Bluetooth (audio cu latență redusă).
+Selecția este salvată în aplicație. Trimiterea acestei funcții către căști nu este încă acceptată: căștile păstrează funcția curentă.
+Celulele selectate (cele goale rămân goale) și spațierea sunt trimise către căști. Synapse nu trimite unitățile și formatele către căști: sunt păstrate aici.
+INFORMAȚII DE SISTEM  (fă clic pe o dată pentru a o adăuga în prima poziție liberă)
+Importă previzualizarea dintr-o captură Synapse…
+Miniaturile nu au fost recunoscute: capturează întreaga fereastră Synapse, fără mărire.
+Demonul interceptează tastaturile/mouse-urile al căror nume conține unul dintre aceste cuvinte (separate prin virgulă):
+Se actualizează (se va cere parola, câteva minute)…
+OpenRazer nu este instalat. Fără el, iluminarea, DPI-ul și bateria nu sunt disponibile.
+Instalarea automată este disponibilă doar cu apt (Ubuntu/Debian). Altfel, urmează instrucțiunile de la openrazer.github.io.
+● Demon activ — fereastră: {} — profiluri active: {} — {} dispozitive interceptate
+○ Demonul de remapare este oprit — rulează „lumen-remap” într-un terminal (sau activează-l la pornire). Setările sunt totuși salvate.
+Vor fi șterse {} atribuiri de taste care folosesc această macrocomandă.
+{} evenimente
+Ștergi macrocomanda „{}”?{}
+Nicio fereastră detectată (vezi README pentru instrumentele necesare).
+Stânga
+Dreapta
+Baza căștilor
+Accesoriu
+Strat
+Sus
+Jos
+Spectru (curcubeu)
+Stele
+Bas (pulsație)
+Volum (culoarea aleasă)
+Ciclu de spectru
+Contor audio
+Influența mediului
+Animație
+Imagine
+Apăsare (ține apăsat)
+Dinamic
+Poartă vocală
+Anularea zgomotului microfonului
+Normalizarea volumului
+Alege o culoare
+Numele copiei:
+Profiluri de joc
+Se pornește…
+Pad Tartarus
+Învață mai întâi aplicația această tastă a padului.
+Mixer de volum
+Mai mult chat
+Mai mult joc
+Redenumește profilul
+Redenumește stratul
+Oprește efectul
+(blocat)
+Caută dispozitive
+Personal (din Synapse)
+Poziția imaginii
+Tipul fontului
+{} caractere
+Bateria laptopului
+Butonul de control
+Formatul orei
+Alege o animație
+Textul tău…
+Captură de ecran Synapse
+Numărul primei miniaturi
+Emoji: trimis la căști.
+Emoji animat: se trimite la căști (aproximativ 2 minute, nu atinge carcasa)…
+Emoji: se trimite la căști (aproximativ zece secunde)…
+Reglează volumul ieșirii audio implicite a sistemului (nu doar al boxelor).
+Nu a fost găsit niciun instrument audio (wpctl sau pactl): volumul nu poate fi reglat aici.
+Niciun dispozitiv sincronizat (sau mousepad-ul nu poate fi citit). Folosește utilitarul de sincronizare.
+stare necunoscută
+Profiluri de iluminare:
+Detectarea ferestrei active: {}
+Gata.
+Se aplică limba…
+Se pregătește ecranul…
+Nu atinge căștile în timpul trimiterii (aproximativ 5 minute).
+Numele macroului:
+Durată (ms):
+Tastă țintă nevalidă.
+Creează mai întâi un macro (fila Macro).
+{} eveniment
+Actualizarea a eșuat sau a fost anulată.
+Versiune instalată: <b>{}</b>  —  la zi
+Versiune instalată: <b>{}</b>
+Treapta DPI {} activată.
+Frecvență: {} Hz.
+Luminozitate: {} %.
+Limita salvată în mousepad: {} % (activată).
+Limita salvată în mousepad: {} % (dezactivată).
+Efectele rapide sunt presetări care pot fi salvate în profilul unui dispozitiv. Efectele de iluminare ale căștilor sunt salvate în aplicație, dar încă nu sunt trimise la căști.
+Se anulează sincronizarea {}…
+Dispozitivele nu pot fi citite: {}
+{} previzualizare(ări) salvată(e) în {}.
+Sincronizat cu <b>{}</b>
+Profil nou de iluminare „{}”
+Ștergi „{}” (iluminare și profil de dispozitiv)?
+{} desincronizat.
+{} este încă asociat.
+{}: trimis, dar căștile nu au confirmat.
+Fereastră detectată: {}
+Titlu: {}
+Nicio fereastră detectată. Pe GNOME Wayland instalează extensia „Window Calls”; pe X11, pachetul x11-utils (xprop).
+Combinație de taste
+Apasă tasta sau butonul mouse-ului…
+Înregistrare în curs: tastează secvența în această fereastră,
+apoi apasă „Terminat”.
+Profil Global: mereu activ; profilurile aplicațiilor se adaugă deasupra și câștigă în caz de conflict.
+Acest profil se activează când fereastra din prim-plan se potrivește. Un profil fără aplicație și fără titlu nu se activează niciodată.
+Un macro se leagă de o tastă sau de un buton al mouse-ului din pagina unui dispozitiv (apasă pe tastă → „Rulează un macro”). Înregistrarea captează tastele tastate în fereastra de înregistrare.
+În Synapse, deschide fereastra „Personalizează {}” și fă o captură de ecran a ferestrei (miniaturile trebuie să fie întregi). Dacă lista derulează, fă o a doua captură după derulare.
+Apoi alege fișierul.
+{} miniaturi recunoscute. Care este numărul primei (stânga sus) în această captură? (1 dacă lista e sus de tot)
+OpenRazer este un proiect comunitar liber (GPLv2), neafiliat cu Razer Inc.
+• Luca Weiss (z3ntu) — responsabilul proiectului
+• Terry Cain — creatorul demonului și al driverelor originale
+• Echipa OpenRazer și toți contribuitorii și testerii.
+Lista completă a contribuitorilor se află pe GitHub.
+OpenRazer este instalat / la zi. Reconectează-te sau repornește dacă este prima instalare.
+Setezi ecranul căștilor {}?
+Trimiterea durează aproximativ 5 minute. Nu deconecta și nu opri căștile în acest timp.
+în franceză
+în engleză (originală)
+în chineză
+Mouse-ul tău are trei butoane laterale. Dacă un buton nu corespunde desenului corect, apasă „Detectează” apoi apasă fiecare buton, din față spre spate. Un buton care nu reacționează la detectare nu trimite niciun eveniment (de ex. ambreiajul de sensibilitate, gestionat de mouse): nu poate fi remapat aici.
+Se trimite limba: {} %
+Sincronizare automată ușoară
+Profil audio în haptic
+Instalează Razer Chroma
+în repaus
+activ
+necunoscut
+necunoscută
+dată veche
+văzut {}
+citit {}
+acum {} {}
+oră
+ore
+minut
+minute
+secundă
+secunde
+zi
+zile
+săptămână
+săptămâni
+Versiune instalată: <b>{}</b>{}
+—  la zi
+—  versiune disponibilă: <b>{}</b>

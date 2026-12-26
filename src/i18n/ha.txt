@@ -1,0 +1,635 @@
+Macro
+Macro
+Wasannin da aka haɗa
+Na'urorin da aka gano
+Na'urorin haɗi
+Saituna
+Godiya
+Harshe
+Keɓancewa
+Aiki
+Haske
+Wuta
+Sauti
+Ingantawa
+Makirufo
+Haptic
+Allon OLED
+Equalizer
+Tasiri
+Studio
+Na yau da kullum
+Bayanin martaba
+Sabon bayanin martaba…
+Kwafi bayanin martaba…
+Goge bayanin martaba
+Sarrafa bayanan martaba na kowace manhaja…
+Haɗa da shirin…
+Bayanin martabar haske
+Babu (kada a canza haske)
+Sunan bayanin martaba:
+Wannan sunan ya riga ya kasance.
+Bayanan martaba na kowace manhaja
+Yi amfani da wannan bayanin martaba
+Ƙirƙiri bayanin martaba na wannan manhajar
+Manhaja
+Shirin
+Nemo manhaja…
+Ajiye
+Soke
+Aiwatar
+Goge
+Sake suna
+Kwafi
+Sake saitawa
+Wartsake
+Fara
+Tsayar
+Kashe
+Fita
+Buɗe Lumen Control
+Ƙara
+Share
+Gyara
+Gama
+Dakata
+Allon maɓalli
+Linzamin kwamfuta
+Maɓallan lamba
+Tabarmar linzami
+Na'urar kunne
+Lasifika
+Batir
+Haske
+Ƙarar sauti
+Danna hagu
+Danna dama
+Danna ƙafa
+Gungura sama
+Gungura ƙasa
+Bayanin martaba na gaba
+Yanayin wasa
+Lokacin da yanayin Gaming ke kunne:
+Kashe maɓallin Windows
+Kashe maɓallin Menu
+Kashe Alt + Tab
+Kashe Alt + F4
+Ƙimar asali
+Ƙwarewar ji (DPI)
+Yawan tambaya
+Ana caji
+Akan batir
+Makirufo
+Equalizer na sauti
+Mai kare allo
+Harshen allon OLED
+Daidaitawa
+Ba a gano na'ura ba
+Maɓallan gefe
+Maɓallin asali
+Sabon macro
+Tasiri
+Launi
+Alkibla
+Yanayi
+Gudu
+Tsawon lokaci
+Tsayayye
+Numfashi
+Zagayen launi
+Taguwa
+Zagaye
+Wuta
+Mai amsawa
+Ƙananan taguwa
+Kwararar ruwa
+Bazuwar
+Ja
+Kore
+Shuɗi
+A kashe
+Ɗumi
+Sanyi
+A hankali
+Da sauri
+Ƙasa
+Sama
+Yadin tasiri
+Ƙara tasiri
+Zaɓi
+Fensir
+Cika
+Motsa
+Gogewa
+Zaɓi duka
+Babu zaɓi
+Kashe duka
+Warware (Ctrl+Z)
+Maimaita (Ctrl+Y)
+Daidaita
+Halaye
+Samfoti
+Hangen nesa
+Bango
+Bango mai amsawa
+Raguwa
+Ma'auni
+Tsare-tsare
+Na'urori
+Zaɓi na'urorin da abin ya shafa.
+Babu yadi
+Cika duka da launin da aka zaɓa
+Harshen manhaja
+Bi harshen tsarin
+Harshen tsarin:
+Idan harshen tsarin babu shi, ana amfani da Faransanci.
+Gabaɗaya
+Nuna jerin maɓallan
+(babu)
+Saita
+Gano maɓallan gefe
+Koyi duk maɓallan
+Manta da koyon
+Yi amfani da wannan haske a duk na'urori
+Matakin batir ba ya samuwa.
+Buɗe kayan aikin daidaitawa
+Yawan tambaya:
+An dakatar da Visualizer.
+Visualizer yana aiki…
+Zaɓi aƙalla na'ura ɗaya.
+Aika zuwa na'urar kunne
+Sauti zuwa girgiza (wannan na'ura)
+Zaɓi harshe
+Lokacin da allo a kashe
+Idan babu aiki na tsawon (mintuna)
+OpenRazer bai gano na'urar Razer ba.
+Saituna: na'urorin da aka kama, OpenRazer
+● Sake taswira yana aiki — kashe
+Danna taga da kake so…
+Wani shiri da ke buɗe (daƙiƙa 3)…
+Haɗa da shiri
+Gwada ganowa (daƙiƙa 3)
+Shigar da ƙarin ganowa na GNOME
+Manhajojin da aka shigar
+Bayanin da aka kunna
+Aji / app_id ya ƙunshi
+Taken taga ya ƙunshi
+Koma wata taga…
+Koyon maɓallan pad
+Gano maɓallan gefe
+Sake kunna tasirin
+Bayanai da tsari
+Ba ya samuwa tukuna
+Zaɓuɓɓuka masu sauri  ▾
+Share layin da aka zaɓa
+Dakatar da aikawa zuwa na'urori
+Sake saita layin
+Atomatik (ƙarfi na atomatik)
+Kunna don manhajojin da aka zaɓa
+Daidaitawa don na'urori da yawa
+Zaɓi na'urarka mai dacewa:
+✔ An daidaita
+Ya gaza:
+An haɗa:
+Keɓance ma'aunin sauti
+Sake saita zuwa tsoffin ƙima
+Keɓance banner
+Sama
+Zaɓi alamar motsin rai
+Bincika
+Babu alamar motsin rai da ta dace.
+Keɓance bisa ga
+Sabunta allon gida
+Ana sabuntawa...
+Ana sokewa...
+Canja ma'aunin sauti
+Keɓance bayanan tsarin
+Zaɓi hoto
+Ba za a iya karanta wannan hoton ba.
+Shafin OpenRazer
+Duba duk masu ba da gudummawa (GitHub)
+Shigar da OpenRazer
+Sabunta OpenRazer
+Babu maɓalli da aka ba wa aiki.
+Ɗauka
+Danna maɓallin
+Bayar da aikin maɓalli
+Maɓallin asali
+Aiki
+Maɓallin ba zai yi komai ba kuma.
+Bayani dalla-dalla
+Cire aikin da aka bayar
+Ƙara maɓalli
+Nau'i
+Maɓalli
+Rikodin macro
+Gano taga (daƙiƙa 3)
+Yanayin ƙaddamarwa
+Ba ya samuwa a wannan manhaja tukuna.
+Danna hagu (an kulle)
+Maimaita gungurawa zuwa hagu
+Clutch na hankali
+Maɓallin linzamin kwamfuta 5
+Maɓallin linzamin kwamfuta 4
+Maimaita gungurawa zuwa dama
+Canja yanayin gungurawa
+Zagaya matakan hankali
+Cire daidaitawa
+Mai inganta yanayin batir
+Hankali (%)
+Siffofin sauti
+Daidaita sauti
+Ƙarfafa bass
+Bayyanar murya
+Inganta sauti
+Gwajin makirufo
+Inganta makirufo
+Mai daidaita makirufo
+Sa ido kan makirufo (tasirin gida)
+Ƙarfin girgiza
+Abun ciki tare da Razer Sensa HD da aka haɗa
+Bayanan girgiza don wasanni
+Nunin allon gida
+Hasken allon OLED
+Tsawon nuna allon gida
+Rage hasken allon OLED
+Zaɓuɓɓukan ƙarewar lokacin allo
+Kashe haske
+Adana wuta mara waya
+Yanayin shiga cikin sauri
+Allon gida
+Adana wuta
+Waƙar da ta gabata
+Pad
+A manta da maɓallan pad da aka koya?
+Tasirin haske
+Ba za a iya share bayanin Global ba.
+Zuwa dama
+Zuwa hagu
+Cire saitunan na'urar kunne daga wannan bayani
+(Babu mai kare allo)
+Sitiriyo
+Na musamman
+Daidaiton wasa/hira
+Buɗe saitunan sautin tsarin
+Babba
+Harshen allo
+Tasirin ci gaba
+Ba ya samuwa a Linux tukuna.
+Wasannin da aka haɗa — bayanai ga kowace manhaja
+Ganowa
+Zaɓi shiri daga jerin.
+Danna ƙafa
+Danna wannan maɓallin pad…
+Danna wannan maɓallin linzamin kwamfuta…
+Na baya
+Numfashi na bazuwar
+Bakan (launi bisa mita)
+Yawa
+Yana yi wa kowane LED da ka wuce launi.
+Yana maye gurbin yankin LED mai launi ɗaya.
+Yana kashe kowane LED da ka wuce.
+An dakatar da aikawa.
+An adana kuma an yi amfani da shi a na'urori.
+Sabon bayani
+Kwafi bayani
+Sake sunan bayani…
+Tsara na'urori ta atomatik
+Ba a gano na'ura ba.
+Ba za a iya sake sunan bayanin Global ba.
+Dole a bar aƙalla bayani ɗaya.
+Sunan fanko ne ko an riga an yi amfani da shi.
+Zuwa waje / daga hagu zuwa dama
+Zuwa ciki / daga dama zuwa hagu
+Farko
+A lokutan bazuwar
+A kowane maɓalli da aka danna
+Bayan
+An kashe
+Na'urar kunnawa ta asali
+Sau ɗaya
+Maimaita muddin an riƙe maɓalli
+Kunna / kashe
+a farke
+an haɗa
+an cire haɗin
+ba a bayyana ba
+ta mai karɓa
+yanzu-yanzu
+Kawo na'urar kusa da dongle na HyperSpeed
+Cire daidaitawa
+Kunna na'urar ka kawo ta kusa da dongle.
+Bayanin kafofin watsa labarai
+Girman rubutu
+Alkiblar gungurawa
+Tsakiya ta sama
+An sarrafa
+Daidaitacce
+Sauti zuwa girgiza: bayani na musamman
+Ajiye kuma rufe
+Matsayin na'urar kunne
+Bayanin tsarin
+Banner
+% na CPU
+Zafin CPU
+% na GPU
+Zafin GPU
+Ƙwaƙwalwa
+Batirin na'urar kunne
+Tushen shigarwa
+Tasirin makirufo na gida
+Daidaiton hira
+Hasken haske
+Kunna/kashe sa ido kan makirufo
+Na asali
+↻  Hanyar agogo
+↺  Akasin agogo
+Nutsar da/Dawo da sauti
+Yanayin shiga cikin sauri
+Riƙe (daƙiƙa 2)
+Riƙe (daƙiƙa 5)
+Kunna yanayin daidaitawa.
+Tazara tsakanin zane-zane (daƙ.)
+Nunin zafi
+Tsarin kwanan wata
+Alamar motsin rai
+Shigo da samfoti
+Zaɓi samfurin na'urar kunne na asali.
+Na'urorin da aka kama
+Maɓallin kafofin watsa labarai
+Duk maɓallan
+An ba da
+Dannawa + saki
+Saki
+An kashe
+Sake taswira zuwa maɓalli
+Gudanar da macro
+Kashe maɓalli
+● Yi rikodi
+Ƙirƙiri ko zaɓi macro tukuna.
+Har yanzu ba a iya sanya karkatar da ƙafa a Linux ba.
+Har yanzu ba a iya sanya jujjuyawar ƙafa a kan linzamin ba.
+Linzamin da kansa yake sarrafa "Bayanin gaba".
+Linzamin da kansa yake sarrafa "Canja yanayin gungurawa".
+Linzamin da kansa yake sarrafa "Juya matakan hankali".
+Danna maɓalli don sake tsara shi; firam kore = an riga an sanya.
+Danna maɓallin pad don sake tsara shi (da farko, danna maɓallin zahiri don aikace-aikacen ya koya); firam kore = an riga an sanya.
+Danna maɓalli don sake tsara shi. Linzamin da kansa yake sarrafa ƙafa, karkatarwa, DPI da bayanai.
+Hasken mousepad bai samu ba tukuna.
+Daidaita HyperSpeed don na'urori da yawa
+An daidaita da <b>{}</b> — {} — baturi: {}
+Yana ƙara ƙarar ƙananan sautuka kamar takun ƙafa ko raɗa.
+Yana ƙara sautunan ƙaramin mita daga na'urarka.
+Yana inganta ingancin murya don tattaunawa ta fito fili kuma a fahimce ta cikin sauƙi.
+Lura: matakin bass zai ragu.
+An adana haɓaka sautin a cikin aikace-aikacen (ba a aika zuwa na'urar kunne ba tukuna).
+Daidaita ƙarar sauti yana kiyaye matakin fitarwa a tsaye ta hanyar rage sautuka masu ƙarfi kwatsam da ɗaga sautuka masu ƙasa.
+Bayyanar murya tana raba kewayen muryar makirufo ɗinka kuma tana ɗaga ƙarar ta.
+Makirufo mai soke hayaniya mai aiki yana amfani da makirufo daban don cire hayaniyar kewaye da sa sadarwa ta fito fili.
+Saita iyakar shigar makirufo. Ƙaramar iyaka za ta ɗauki sauti da yawa.
+Ba a tallafa ba tukuna: yi amfani da saitunan sautin tsarin don gwada makirufo.
+Makirufo: an yi amfani da ƙara da rufe sauti a tsarin; sauran an adana su a cikin aikace-aikacen (ba a aika zuwa na'urar kunne ba tukuna).
+An adana bayanin haptics a cikin aikace-aikacen (ba a aika zuwa na'urar kunne ba tukuna).
+An adana hasken a cikin aikace-aikacen (ba a aika zuwa na'urar kunne ba tukuna).
+An adana yanayin sauti a cikin aikace-aikacen (ba a aika zuwa na'urar kunne ba tukuna).
+An adana daidaiton wasa/tattaunawa a cikin aikace-aikacen (ba a aika zuwa na'urar kunne ba tukuna).
+Maɓallan na'urar kunne: an adana (ba a aika zuwa na'urar kunne ba tukuna).
+Riƙe wannan maɓalli don amfani da layin Hypershift. Ana kama shi ne kawai idan layin yana da aƙalla sanyawa ɗaya.
+Ba za a iya canza danna na hagu ba don kada ka rasa dannawa bisa kuskure.
+Ƙirƙiri bayanin da aka haɗa da shirin: yana aiki da kansa idan kana amfani da shirin.
+A goge bayanin "{}"?
+Yi amfani da kayan aikin daidaita na'urori da yawa don daidaita na'urorin.
+Da zarar an kai kashi da aka saita, mousepad zai daina cajin na'urar.
+A halin yanzu babu na'urar da aka haɗa da mai karɓa.
+Hasken yana bin sautin kwamfuta (ƙara da mita).
+Razer Kraken V4 Pro — hasken bai samu ba tukuna
+Visualizer yana buƙatar "parec" (kunshin pulseaudio-utils) don karanta sautin kwamfuta.
+Zaɓi saitin sauti da aka riga aka yi ko daidaita shi yadda kake so.
+Ana loda abin daidaita sautin da kake so kai tsaye lokacin da wasa ke saman jerin. Ana saita bayanin kowane aikace-aikace a shafin "Wasannin da aka haɗa".
+Kunna don gwada saitunan sautin makirufo
+Ji makirufo ɗinka kai tsaye a cikin na'urar kunne ba tare da ƙarawa ba.
+Idan an kunna wannan zaɓi, makirufo yana nan yana aiki kuma na'urar ba ta shiga yanayin ajiye wuta mara waya.
+Yana ba ka damar daidaita ƙarfin haptics na na'urar.
+Shigar da aikace-aikacen Razer Chroma don ƙara keɓance ƙwarewar haptics tare da na'urar haptics ta Sensa HD.
+Zaɓi yadda Razer Sensa HD Haptics zai mayar da sauti zuwa haptics, ta saiti ko saitunan musamman.
+Ana loda bayanin sauti-zuwa-haptics da kake so kai tsaye lokacin da wasa ke gaba. Ana saita bayanin kowane aikace-aikace a shafin "Wasannin da aka haɗa".
+Keɓance allon gida da ke bayyana bayan wani lokaci ba a yi amfani ba. Hotuna da motsin hotuna na kai ba a tallafa musu ba tukuna: samfurin asali kawai ake da shi.
+Wannan fasalin yana aiki a duk allon OLED.
+Sabunta harshen allon OLED na iya ɗaukar har minti 5. Tabbatar na'urar tana haɗe kuma kada ka taɓa na'urar kunne yayin wannan.
+Daidaita jinkirin (daƙiƙa) kafin allon gida ya bayyana.
+Rage hasken allon OLED bayan (mintuna) rashin amfani.
+Saita mai kare allo da zai bayyana lokacin da allon OLED ya dushe.
+An aika harshen. Idan allon har yanzu yana nuna tsohon harshe, kashe sannan ka kunna na'urar kunne.
+An kasa: {}. Gwada sake aikawa (ko komawa ainihin Turanci).
+Na'urar tana kashewa bayan (mintuna) rashin amfani lokacin da take amfani da baturi.
+{}: an aika zuwa na'urar kunne.
+Ana aika emoji, jira ƴan daƙiƙu.
+Emoji: an kasa: {}
+An cire saitunan na'urar kunne daga bayanin "{}".
+"{}" ba ya samuwa: python-evdev ba ya nan ({}). Shigar da shi (kunshin python3-evdev) sannan ka sake kunna aikace-aikacen.
+Alt + Tab da Alt + F4 ba su samu ba tukuna.
+Pad yana aika maɓallai na yau da kullun: dole aikace-aikacen ya san wane wuri ne wane maɓalli. Danna wuri don koya masa, ko ka koya wa duka lokaci guda.
+Ana saita ƙafa (gungurawa da danna) a bangaren dama; ba sai an koya wannan aikin ba.
+Sake taswira ba ya samuwa: python-evdev ba ya nan ({}). Shigar da shi sannan ka sake kunna aikace-aikacen.
+Hasken mousepad bai samu a wannan aikace-aikacen ba tukuna.
+Saituna ba su samu ba: {}
+An kasa: {}
+Ba a aika taken waƙa ba: {}
+An aika da ma'aunin sauti zuwa na'urar kunne tare da zaɓukansa (bayanin kafofin watsa labarai, matsayi, visualizer, salo).
+Ba a iya adana hasken ba: {}
+OpenRazer ba ya bayar da saitunan haske don wannan na'ura.
+Ba a aika bayanin tsarin ba: {}
+mousepad ("Tsayayye" da "Kashe" kawai ake da su)
+Wannan shirin ba shi da aji na taga da aka sani: ƙara shi a shafin "Wasannin da aka haɗa" don bayanin ya yi aiki.
+Ana saita sanya kowace na'ura a shafinta lokacin da aka zaɓi wannan bayanin: yana aiki da kansa idan shirin yana gaba.
+Ba a gano taga ba (duba README don kayan aikin da ake buƙata: a GNOME Wayland ana buƙatar ƙarin "Window Calls").
+Zaɓi shiri: bayanin yana aiki da kansa idan shirin yana gaba.
+— babu hanyar da ake da ita: bayanin Duniya kawai ake amfani da shi.
+(yana buƙatar ƙarin ganowa: "Window Calls" ko na Lumen Control)
+Danna maɓallin zahiri na pad da ya dace da wurin da aka nema. Daemon na sake taswira yana tsayawa yayin koyo, sannan ya sake farawa.
+Danna maɓallin zahiri da aka nema (daga gaba zuwa baya na linzamin). Daemon na sake taswira yana tsayawa yayin ganowa, sannan ya sake farawa.
+"{}" an riga an yi amfani da shi da "{}". Danna wani maɓalli.
+Babu linzamin da za a iya karantawa: tabbatar kana cikin rukunin "input" (fita sannan ka sake shiga bayan shigarwa).
+Ba a iya isa OpenRazer ba ({}). Shin openrazer-daemon yana gudana?
+An yi amfani: {}
+Danna ko ja murabba'i don zaɓar LED (Shift: ƙara). Launin da aka zaɓa yana shafar zaɓin.
+Ja na'urar zuwa inda kake so (bangon baya ma yana motsawa).
+Ana aika tasiri da launuka zuwa na'urar ne kawai idan ka danna "ADANA".
+An zaɓi LED {}
+Akwai layi ɗaya tsayayye kawai: yana adana launukan da ka fenti LED bayan LED.
+Farko da ƙarshe: ba su aiki tukuna (ana kunna tasirin a kai a kai).
+An adana. Visualizer yana gudana: za a yi amfani da shi idan ya tsaya.
+Na'urorin da aka tallafa za su yi aiki a matsayin allo mai ba da amsa ga sauti lokacin kunna kiɗa ko wasu kafofin watsa labarai.
+Bai samu ba tukuna: Visualizer yana bin duk sautin kwamfuta.
+Visualizer yana gudana: na'urar tana bin sautin.
+Visualizer yana buƙatar "parec" (kunshin pulseaudio-utils) don karanta sautin.
+Tabbatar na'urar tana yanayin HyperSpeed (2.4 G)
+Tabbatar ba a haɗa na'urar ta USB ba
+Cire dongle daga na'urar idan an haɗa ta da tsarin.
+Riƙe kowane maɓalli a na'urar don a gano ta.
+Haɗa na'urori biyu masu dacewa da Razer HyperPolling Wireless Dongle guda ɗaya don wurin wasanka ya zama mai tsabta kuma babu waya.
+Ana nema (kusan daƙiƙa 10)… Na'urorin da aka riga aka haɗa za su katse na ɗan lokaci.
+Yayin haɗawa, tabbatar da cika waɗannan sharuɗɗa:
+Ba a sami na'urar ba. Duba sharuɗɗan da ke sama sannan ka sake gwadawa (madannai: koma yanayin 2.4 G sannan ka riƙe maɓalli yayin nema).
+Yana nuna taken waƙa da sunan mawaƙi na kiɗa ko kafofin watsa labarai da ake kunnawa.
+Yana nuna siffar raƙuman sauti da ke ba da amsa ga sauti lokacin kunna kiɗa ko kafofin watsa labarai.
+Shawara: yi amfani da ƙaramin girman rubutu ko canja nau'in rubutu don nuna ƙarin rubutu.
+Bayanin da ya mai da hankali kan bass mai zurfi da amsa irin ta subwoofer. An tsara shi don ƙara jin bass ta hanyar ji na zahiri.
+Sautuka kan iya jawo haptics da wuya (har da tattaunawar wasa).
+Daidaitaccen bayani mai nutsarwa. An inganta shi don amsa mai laushi a wurare masu natsuwa da amsa mai ƙarfi a lokutan tsananin ƙarfi.
+Sautuka kan iya jawo haptics kaɗan (har da tattaunawar wasa).
+Bayani mai amsa da ke inganta nutsuwa da fahimtar sarari. Abubuwan da ke cike da aiki suna jin kamar masu rai kuma na gaske.
+Sautuka kan iya jawo haptics sau da yawa (har da tattaunawar wasa).
+Ana share harshen da ya gabata (kusan daƙiƙa 10)…
+Da fatan za a jira yayin ana sabunta allon na'urarka.
+Ci gaba da haɗa na'urar kuma Lumen Control yana gudana yayin sabuntawa.
+Danna ƙafa yana sauya tsakanin yanayin da ke aiki. Idan ƙara kaɗai ke aiki, zai rufe sauti.
+Sauya tushen sauti: 2.4 GHz > Bluetooth > Tushen gauraye.
+Kunna ko kashe yanayin wasa na Bluetooth (sauti mai ƙarancin jinkiri).
+An adana zaɓin a cikin aikace-aikacen. Aika wannan aiki zuwa na'urar kunne ba a tallafa masa ba tukuna: na'urar kunne tana riƙe aikinta na yanzu.
+Ana aika sel da aka zaɓa (sel marasa komai suna nan babu komai) da tazara zuwa na'urar kunne. Synapse ba ya aika raka'a da tsari zuwa na'urar kunne: ana adana su a nan.
+BAYANIN TSARIN  (danna bayanai don ƙara a wuri mara komai na farko)
+Shigo da samfoti daga hoton allo na Synapse…
+Ba a gane ƙaramin hoton ba: ɗauki dukan taga ta Synapse ba tare da zuƙowa ba.
+Daemon yana kama madannai/linzamai da sunansu ya ƙunshi ɗaya daga cikin waɗannan kalmomi (an raba da waƙafi):
+Ana sabuntawa (za a nemi kalmar sirri, ƴan mintuna)…
+Ba a shigar da OpenRazer ba. Ba tare da shi ba hasken, DPI da baturi ba su samu ba.
+Shigarwa ta atomatik tana samuwa da apt kawai (Ubuntu/Debian). In ba haka ba, bi jagorar da ke openrazer.github.io.
+● Daemon yana gudana — taga: {} — bayanin da ke aiki: {} — an kama na'urori {}
+○ Daemon na sake taswira ya tsaya — gudanar da "lumen-remap" a tasha (ko kunna shi a farawa). Saitunan har yanzu suna adana.
+Za a goge sanya maɓalli {} da ke amfani da wannan macro.
+Abubuwa {}
+A goge macro "{}"?{}
+Ba a gano taga ba (duba README don kayan aikin da ake buƙata).
+Hagu
+Dama
+Tushen na'urar kunne
+Kayan haɗi
+Layi
+Sama
+Ƙasa
+Bakan gizo (launuka)
+Taurari
+Bass (bugun jini)
+Ƙara (launin da aka zaɓa)
+Zagayen bakan gizo
+Mai ƙidayar sauti
+Tasirin muhalli
+Motsin hoto
+Hoto
+Dannawa (riƙewa)
+Mai canzawa
+Ƙofar murya
+Soke hayaniyar makirufo
+Daidaita ƙarar sauti
+Zaɓi launi
+Sunan kwafi:
+Bayanan wasanni
+Ana farawa…
+Pad na Tartarus
+Fara koya wa aikace-aikacen wannan maɓallin pad.
+Mahaɗin ƙarar sauti
+Ƙarin tattaunawa
+Ƙarin wasa
+Sake sunan bayanin
+Sake sunan layin
+Dakatar da tasirin
+(an kulle)
+Nemo na'urori
+Na kai (daga Synapse)
+Wurin hoto
+Nau'in rubutu
+Haruffa {}
+Batirin kwamfutar tafi-da-gidanka
+Maɓallin sarrafawa
+Tsarin lokaci
+Zaɓi motsin hoto
+Rubutunka…
+Hoton allo na Synapse
+Lambar ƙaramin hoto na farko
+Emoji: an aika zuwa na'urar kunne.
+Emoji mai motsi: ana aikawa zuwa na'urar kunne (kusan mintuna 2, kada ka taɓa akwatin)…
+Emoji: ana aikawa zuwa na'urar kunne (kusan daƙiƙa goma)…
+Yana daidaita ƙarar fitowar sauti ta asali ta tsarin (ba lasifika kaɗai ba).
+Ba a sami kayan aikin sauti ba (wpctl ko pactl): ba za a iya daidaita ƙara a nan ba.
+Babu na'urar da aka daidaita (ko ba a iya karanta mousepad). Yi amfani da kayan aikin daidaitawa.
+yanayi ba a sani ba
+Bayanan haske:
+Gano taga mai aiki: {}
+An gama.
+Ana amfani da harshe…
+Ana shirya allo…
+Kada ka taɓa na'urar kunne yayin aikawa (kusan mintuna 5).
+Sunan makro:
+Tsawon lokaci (ms):
+Maɓallin da aka nufa ba daidai ba ne.
+Ƙirƙiri makro tukuna (shafin Makro).
+Abu {}
+Sabuntawa ya kasa ko an soke shi.
+Sigar da aka shigar: <b>{}</b>  —  na zamani
+Sigar da aka shigar: <b>{}</b>
+An kunna matakin DPI {}.
+Mita: {} Hz.
+Haske: {} %.
+Iyakar da aka adana a mousepad: {} % (an kunna).
+Iyakar da aka adana a mousepad: {} % (an kashe).
+Tasirin gaggawa saiti ne da za a iya adanawa a bayanin na'ura. Ana adana tasirin hasken na'urar kunne a aikace-aikacen amma ba a aika su zuwa na'urar kunne ba tukuna.
+Ana dakatar da daidaita {}…
+Ba a iya karanta na'urori ba: {}
+An adana samfoti {} a cikin {}.
+An daidaita da <b>{}</b>
+Sabon bayanin haske «{}»
+Share «{}» (haske da bayanin na'ura)?
+An daina daidaita {}.
+{} har yanzu yana haɗe.
+{}: an aika, amma na'urar kunne ba ta tabbatar ba.
+An gano taga: {}
+Take: {}
+Ba a gano taga ba. A GNOME Wayland, shigar da ƙarin «Window Calls»; a X11, kunshin x11-utils (xprop).
+Haɗin maɓallai
+Danna maɓalli ko maɓallin linzamin kwamfuta…
+Ana rikodi: rubuta jerin naka a wannan taga,
+sannan danna «Gama».
+Bayanin Global: yana aiki koyaushe; bayanan manhaja ana ƙara su a sama kuma suna yin nasara idan an sami saɓani.
+Wannan bayanin yana aiki idan taga ta gaba ta dace. Bayanin da ba shi da manhaja ko take ba ya aiki ko kaɗan.
+Ana haɗa makro da maɓalli ko maɓallin linzamin kwamfuta daga shafin na'ura (danna maɓallin → «Gudanar da makro»). Rikodin yana ɗaukar maɓallan da aka danna a taga ta rikodi.
+A cikin Synapse, buɗe taga «Keɓance {}» ka ɗauki hoton allo na wannan taga (dole ne ƙananan hotuna su cika). Idan jerin yana zamewa, ɗauki hoto na biyu bayan ka zame.
+Sai ka zaɓi fayil ɗin.
+An gane ƙananan hotuna {}. Wane ne lambar na farko (sama a hagu) a wannan hoton allo? (1 idan jerin yana a sama gaba ɗaya)
+OpenRazer aikin al'umma ne, kyauta (GPLv2), wanda ba shi da alaƙa da Razer Inc.
+• Luca Weiss (z3ntu) — shugaban aikin
+• Terry Cain — mahaliccin daemon da direbobi na asali
+• Ƙungiyar OpenRazer da duk masu bayar da gudummawa da masu gwaji.
+Cikakken jerin masu bayar da gudummawa yana a GitHub.
+An shigar da OpenRazer / yana da sabon sigar. Sake shiga ko sake kunna kwamfuta idan shigarwa ta farko ce.
+A {} allon na'urar kunne?
+Aikawa yana ɗaukar kusan mintuna 5. Kada ka cire ko ka kashe na'urar kunne a wannan lokacin.
+da Faransanci
+da Turanci (na asali)
+da Sinanci
+Linzamin kwamfutarka yana da maɓallai uku a gefe. Idan maɓalli bai dace da hoton da ya dace ba, danna «Gano» sannan ka danna kowane maɓalli, daga gaba zuwa baya. Maɓallin da bai amsa gano ba ba ya aika wani abin da ya faru (misali clutch ɗin hankali da linzamin ke sarrafawa): ba za a iya sake saita shi a nan ba.
+Ana aika harshe: {} %
+Daidaita kai tsaye mai sauƙi
+Bayanin sauti zuwa haptic
+Shigar da Razer Chroma
+yana barci
+yana aiki
+ba a sani ba
+ba a sani ba
+tsohon bayani
+an gani na ƙarshe {}
+an karanta {}
+{} {} da suka wuce
+awa
+awanni
+minti
+mintuna
+daƙiƙa
+daƙiƙu
+rana
+kwanaki
+mako
+makonni
+Sigar da aka shigar: <b>{}</b>{}
+—  yana da sabuwar sigar
+—  sigar da ake da ita: <b>{}</b>

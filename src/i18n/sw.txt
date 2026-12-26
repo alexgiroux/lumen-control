@@ -1,0 +1,635 @@
+Makro
+Makro
+Michezo inayohusiana
+Vifaa vilivyogunduliwa
+Vifaa vya pembeni
+Mipangilio
+Shukrani
+Lugha
+Binafsisha
+Utendaji
+Mwanga
+Nguvu
+Sauti
+Uboreshaji
+Maikrofoni
+Haptiki
+Skrini ya OLED
+Kisawazishi
+Athari
+Studio
+Kawaida
+Wasifu
+Wasifu mpya…
+Nakili wasifu…
+Futa wasifu
+Dhibiti wasifu kwa kila programu…
+Unganisha na programu…
+Wasifu wa mwanga
+Hakuna (usibadilishe mwanga)
+Jina la wasifu:
+Jina hili tayari lipo.
+Wasifu kwa kila programu
+Tumia wasifu huu
+Unda wasifu wa programu hii
+Programu
+Programu
+Tafuta programu…
+Hifadhi
+Ghairi
+Tumia
+Futa
+Badilisha jina
+Nakili
+Weka upya
+Onyesha upya
+Anza
+Simamisha
+Zima
+Toka
+Fungua Lumen Control
+Ongeza
+Futa yote
+Rekebisha
+Maliza
+Sitisha
+Kibodi
+Kipanya
+Kibodi ndogo
+Zulia la kipanya
+Vipokea sauti
+Spika
+Betri
+Mwangaza
+Sauti
+Bofya kushoto
+Bofya kulia
+Bofya gurudumu
+Sogeza juu
+Sogeza chini
+Wasifu unaofuata
+Hali ya michezo
+Hali ya michezo inapowashwa:
+Zima kitufe cha Windows
+Zima kitufe cha Menyu
+Zima Alt + Tab
+Zima Alt + F4
+Thamani chaguomsingi
+Unyeti (DPI)
+Kiwango cha upigaji kura
+Inachaji
+Inatumia betri
+Maikrofoni
+Kisawazishi cha sauti
+Kiokoa skrini
+Lugha ya skrini ya OLED
+Usawazishaji
+Hakuna kifaa kilichogunduliwa
+Vitufe vya pembeni
+Kitufe asili
+Makro mpya
+Athari
+Rangi
+Mwelekeo
+Hali
+Kasi
+Muda
+Tuli
+Kupumua
+Mzunguko wa rangi
+Wimbi
+Duara
+Moto
+Inayoitikia
+Mawimbi madogo
+Mawimbi ya bahari
+Nasibu
+Nyekundu
+Kijani
+Bluu
+Imezimwa
+Joto
+Baridi
+Polepole
+Haraka
+Chini
+Juu
+Tabaka za athari
+Ongeza athari
+Uteuzi
+Penseli
+Jaza
+Hamisha
+Kifutio
+Chagua vyote
+Hakuna uteuzi
+Zima vyote
+Tendua (Ctrl+Z)
+Rudia (Ctrl+Y)
+Linganisha
+Sifa
+Hakikisho
+Taswira
+Mandharinyuma
+Mandharinyuma inayoitikia
+Kupungua
+Kipimo
+Michoro
+Vifaa
+Chagua vifaa husika.
+Hakuna tabaka
+Jaza vyote kwa rangi iliyochaguliwa
+Lugha ya programu
+Fuata lugha ya mfumo
+Lugha ya mfumo:
+Ikiwa lugha ya mfumo haipatikani, Kifaransa kinatumika.
+Jumla
+Onyesha orodha ya vitufe
+(hakuna)
+Weka
+Gundua vitufe vya pembeni
+Jifunze funguo zote
+Sahau mafunzo
+Tumia mwangaza huu kwa vifaa vyote
+Kiwango cha betri hakipatikani.
+Fungua zana ya usawazishaji
+Mzunguko wa upigaji kura:
+Visualizer imesimamishwa.
+Visualizer inafanya kazi…
+Chagua angalau kifaa kimoja.
+Tuma kwa vipokea sauti
+Sauti kuwa mtetemo (kifaa hiki)
+Chagua lugha
+Skrini ikiwa imezimwa
+Endapo hakuna shughuli kwa (dakika)
+Hakuna kifaa cha Razer kilichogunduliwa na OpenRazer.
+Mipangilio: vifaa vilivyonaswa, OpenRazer
+● Ugawaji upya umewashwa — zima
+Bofya dirisha unalotaka…
+Programu nyingine iliyofunguliwa (sekunde 3)…
+Unganisha na programu
+Jaribu ugunduzi (sekunde 3)
+Sakinisha kiendelezi cha ugunduzi cha GNOME
+Programu zilizosakinishwa
+Wasifu ulioamilishwa
+Darasa / app_id lina
+Kichwa cha dirisha kina
+Hamia dirisha lingine…
+Kujifunza funguo za pedi
+Ugunduzi wa vitufe vya pembeni
+Washa tena athari
+Wasifu na mpangilio
+Bado haipatikani
+Chaguo za haraka  ▾
+Futa safu iliyochaguliwa
+Acha kutuma kwa vifaa
+Weka upya safu
+Otomatiki (nguvu otomatiki)
+Washa kwa programu zilizochaguliwa
+Usawazishaji kwa vifaa vingi
+Chagua kifaa chako kinachooana:
+✔ Imesawazishwa
+Imeshindwa:
+Imeunganishwa:
+Badilisha kaunta ya sauti
+Weka upya kwa thamani chaguomsingi
+Badilisha bango
+Juu
+Chagua kikaragosi
+Tafuta
+Hakuna kikaragosi kinacholingana.
+Badilisha kulingana na
+Usasishaji wa skrini ya kwanza
+Inasasisha...
+Inaghairi...
+Badilisha kisawazishi cha sauti
+Badilisha taarifa za mfumo
+Chagua picha
+Picha hii haiwezi kusomwa.
+Tovuti ya OpenRazer
+Tazama wachangiaji wote (GitHub)
+Sakinisha OpenRazer
+Sasisha OpenRazer
+Hakuna ufunguo uliokabidhiwa.
+Nasa
+Bonyeza ufunguo
+Ukabidhi wa ufunguo
+Ufunguo / kitufe asili
+Kitendo
+Ufunguo hautafanya chochote tena.
+Maelezo
+Ondoa ukabidhi
+Ongeza ufunguo
+Aina
+Ufunguo
+Kurekodi makro
+Gundua dirisha (sekunde 3)
+Hali ya kuzindua
+Bado haipatikani katika programu hii.
+Bofya kushoto (imefungwa)
+Rudia kusogeza kushoto
+Klachi ya unyeti
+Kitufe cha kipanya 5
+Kitufe cha kipanya 4
+Rudia kusogeza kulia
+Badilisha hali ya kusogeza
+Pitia viwango vya unyeti
+Kuondoa usawazishaji
+Kiboreshaji cha hali ya betri
+Unyeti (%)
+Sifa za sauti
+Usawazishaji wa sauti
+Kuongeza besi
+Uwazi wa sauti
+Uboreshaji wa sauti
+Jaribio la maikrofoni
+Uboreshaji wa maikrofoni
+Kisawazishi cha maikrofoni
+Ufuatiliaji wa maikrofoni (athari ya ndani)
+Nguvu ya mtetemo
+Maudhui yenye Razer Sensa HD iliyojengewa ndani
+Wasifu wa mtetemo kwa michezo
+Onyesho la skrini ya kwanza
+Mwangaza wa skrini ya OLED
+Muda wa kuonyesha skrini ya kwanza
+Punguza mwangaza wa skrini ya OLED
+Chaguo za muda wa skrini kuisha
+Zima mwangaza
+Kuokoa nishati bila waya
+Hali za ufikiaji wa haraka
+Skrini ya kwanza
+Kuokoa nishati
+Wimbo uliopita
+Pedi
+Je, usahau funguo ulizofundisha pedi?
+Athari za mwangaza
+Wasifu wa Global hauwezi kufutwa.
+Kulia
+Kushoto
+Ondoa mipangilio ya vipokea sauti kwenye wasifu huu
+(Hakuna kilinda skrini)
+Stereo
+Maalum
+Usawa wa mchezo/gumzo
+Fungua mipangilio ya sauti ya mfumo
+Juu
+Lugha ya skrini
+Athari za hali ya juu
+Bado haipatikani kwenye Linux.
+Michezo inayohusiana — wasifu kwa kila programu
+Ugunduzi
+Chagua programu kutoka kwenye orodha.
+Kubofya gurudumu
+Bonyeza ufunguo huu wa pedi…
+Bonyeza kitufe hiki cha kipanya…
+Iliyotangulia
+Kupumua kwa nasibu
+Wigo (rangi kulingana na masafa)
+Msongamano
+Hupaka rangi kila LED unayopitia.
+Hubadilisha eneo la LED za rangi ile ile.
+Huzima kila LED unayopitia.
+Kutuma kumesimamishwa.
+Imehifadhiwa na kutumika kwenye vifaa.
+Wasifu mpya
+Rudufu wasifu
+Badilisha jina la wasifu…
+Panga vifaa kiotomatiki
+Hakuna kifaa kilichogunduliwa.
+Wasifu wa Global hauwezi kubadilishwa jina.
+Lazima ubaki na angalau wasifu mmoja.
+Jina ni tupu au linatumika tayari.
+Kuelekea nje / kutoka kushoto kwenda kulia
+Kuelekea ndani / kutoka kulia kwenda kushoto
+Mwanzo
+Wakati wa nasibu
+Kwa kila ufunguo unaobonyezwa
+Baada ya
+Imezimwa
+Kifaa chaguomsingi cha kucheza
+Mara moja
+Rudia ufunguo ukishikiliwa
+Badilisha washa / zima
+macho
+imeunganishwa
+haijaunganishwa
+haijabainishwa
+kupitia kipokezi
+sasa hivi
+Leta kifaa karibu na dongo ya HyperSpeed
+Ondoa usawazishaji
+Washa kifaa na ukilete karibu na dongo.
+Taarifa za vyombo vya habari
+Ukubwa wa fonti
+Mwelekeo wa kusogeza
+Kati ya juu
+Kudhibitiwa
+Sawia
+Sauti hadi mtetemo: wasifu maalum
+Hifadhi na funga
+Hali ya vipokea sauti
+Taarifa za mfumo
+Bango
+% ya CPU
+Joto la CPU
+% ya GPU
+Joto la GPU
+Kumbukumbu
+Betri ya vipokea sauti
+Chanzo cha ingizo
+Athari ya ndani ya maikrofoni
+Usawa wa gumzo
+Mwangaza wa taa
+Washa/zima ufuatiliaji wa maikrofoni
+Chaguomsingi
+↻  Mwelekeo wa saa
+↺  Kinyume cha saa
+Nyamazisha/Rudisha sauti
+Hali za ufikiaji wa haraka
+Shikilia (sekunde 2)
+Shikilia (sekunde 5)
+Washa hali ya usawazishaji.
+Muda kati ya slaidi (s)
+Onyesho la joto
+Muundo wa tarehe
+Kikaragosi
+Ingiza vionyesho vya awali
+Chagua modeli asili ya vipokea sauti.
+Vifaa vilivyonaswa
+Ufunguo wa vyombo vya habari
+Vitufe vyote
+Imekabidhiwa
+Kubonyeza + kuachia
+Kuachia
+Imezimwa
+Elekeza upya kwa ufunguo
+Endesha makro
+Zima ufunguo
+● Rekodi
+Unda au chagua makro kwanza.
+Mwinamo wa gurudumu bado hauwezi kupangiwa kazi kwenye Linux.
+Mzunguko wa gurudumu bado hauwezi kupangiwa kazi kwenye kipanya.
+"Wasifu unaofuata" unadhibitiwa na kipanya chenyewe.
+"Badilisha hali ya kusogeza" inadhibitiwa na kipanya chenyewe.
+"Zungusha viwango vya unyeti" inadhibitiwa na kipanya chenyewe.
+Bofya kitufe ili kukipanga upya; fremu ya kijani = kimepangiwa.
+Bofya kitufe cha pedi ili kukipanga upya (mara ya kwanza, bonyeza kitufe halisi ili programu ikijifunze); fremu ya kijani = kimepangiwa.
+Bofya kitufe ili kukipanga upya. Gurudumu, mwinamo, DPI na wasifu vinadhibitiwa na kipanya chenyewe.
+Mwanga wa mousepad bado haupatikani.
+Ulandanishi wa HyperSpeed kwa vifaa vingi
+Imelandanishwa na <b>{}</b> — {} — betri: {}
+Huongeza sauti ndogo kama nyayo au minong'ono.
+Huboresha sauti za masafa ya chini za kifaa chako.
+Huboresha ubora wa sauti ili mazungumzo yawe wazi na rahisi kueleweka.
+Kumbuka: kiwango cha besi kitapungua.
+Uboreshaji wa sauti umehifadhiwa kwenye programu (bado haujatumwa kwa vipokea sauti).
+Usawazishaji wa sauti hudumisha kiwango thabiti cha pato kwa kupunguza kelele kubwa za ghafla na kuongeza sauti ndogo.
+Uwazi wa sauti hutenga masafa ya sauti ya maikrofoni yako na kuongeza ukubwa wake.
+Kuzuia kelele kikamilifu kwa maikrofoni hutumia maikrofoni tofauti kuondoa kelele za mazingira na kuhakikisha mawasiliano safi kabisa.
+Rekebisha kizingiti cha ingizo la maikrofoni. Kizingiti cha chini hurekodi sauti nyingi zaidi.
+Bado haitumiki: tumia mipangilio ya sauti ya mfumo kujaribu maikrofoni.
+Maikrofoni: sauti na kunyamazisha vimetumika kwa mfumo; vingine vimehifadhiwa kwenye programu (bado havijatumwa kwa vipokea sauti).
+Wasifu wa mtetemo umehifadhiwa kwenye programu (bado haujatumwa kwa vipokea sauti).
+Mwanga umehifadhiwa kwenye programu (bado haujatumwa kwa vipokea sauti).
+Hali ya sauti imehifadhiwa kwenye programu (bado haijatumwa kwa vipokea sauti).
+Usawa wa mchezo/gumzo umehifadhiwa kwenye programu (bado haujatumwa kwa vipokea sauti).
+Kitufe cha vipokea sauti: kimehifadhiwa (bado hakijatumwa kwa vipokea sauti).
+Shikilia kitufe hiki ili kutumia safu ya Hypershift. Hunaswa tu ikiwa safu ina angalau mpangilio mmoja.
+Kubofya kushoto hakuwezi kubadilishwa ili usipoteze kubofya kwa bahati mbaya.
+Unda wasifu unaohusishwa na programu: huwashwa kiotomatiki unapotumia programu hiyo.
+Futa wasifu "{}"?
+Tumia zana ya kulandanisha vifaa vingi ili kulandanisha kifaa.
+Asilimia iliyowekwa ikifikiwa, mousepad huacha kuchaji kifaa.
+Kwa sasa hakuna kifaa kilichooanishwa na kipokezi.
+Mwanga hufuata sauti ya kompyuta (ukubwa wa sauti na masafa).
+Razer Kraken V4 Pro — mwanga bado haupatikani
+Visualizer inahitaji "parec" (kifurushi cha pulseaudio-utils) kusoma sauti ya kompyuta.
+Chagua mpangilio wa sauti uliowekwa tayari au ubinafsishe upendavyo.
+Kisawazishi chako cha sauti unachopenda hupakiwa kiotomatiki mchezo ukiwa juu ya orodha. Wasifu wa kila programu huwekwa kwenye kichupo cha "Michezo iliyounganishwa".
+Washa ili kujaribu mipangilio ya sauti ya maikrofoni
+Sikiliza maikrofoni yako moja kwa moja kwenye vipokea sauti bila kukuza sauti.
+Chaguo hili likiwashwa, maikrofoni hubaki hai na kifaa hakiingii hali ya kuokoa nishati isiyotumia waya.
+Hukuruhusu kurekebisha nguvu ya mtetemo wa kifaa.
+Sakinisha programu ya Razer Chroma ili kubinafsisha zaidi uzoefu wa mtetemo kwa moduli ya Sensa HD.
+Chagua jinsi Razer Sensa HD Haptics inavyobadilisha sauti kuwa mtetemo, kwa mipangilio iliyowekwa tayari au maalum.
+Wasifu wako unaopenda wa sauti-hadi-mtetemo hupakiwa kiotomatiki mchezo ukiwa mbele. Wasifu wa kila programu huwekwa kwenye kichupo cha "Michezo iliyounganishwa".
+Binafsisha skrini ya kwanza inayoonekana baada ya muda wa kutotumika. Picha na michoro ya kibinafsi bado haitumiki: violezo asili pekee vinapatikana.
+Kipengele hiki kinahusu skrini nzima ya OLED.
+Kusasisha lugha ya skrini ya OLED kunaweza kuchukua hadi dakika 5. Hakikisha kifaa kimeunganishwa na usiguse vipokea sauti wakati huu.
+Binafsisha ucheleweshaji (kwa sekunde) kabla skrini ya kwanza haijaonekana.
+Punguza mwangaza wa skrini ya OLED baada ya (dakika) za kutotumika.
+Weka kilinda skrini kitakachoonekana skrini ya OLED inapofifia.
+Lugha imetumwa. Skrini ikiendelea kuonyesha lugha ya zamani, zima kisha uwashe vipokea sauti tena.
+Imeshindwa: {}. Jaribu kutuma tena (au rudi kwenye Kiingereza asili).
+Kifaa huzima baada ya (dakika) za kutotumika kikitumia betri.
+{}: imetumwa kwa vipokea sauti.
+Emoji inatumwa tayari, subiri sekunde chache.
+Emoji: imeshindwa: {}
+Mipangilio ya vipokea sauti imeondolewa kwenye wasifu "{}".
+"{}" haipatikani: python-evdev haipo ({}). Isakinishe (kifurushi python3-evdev) kisha anzisha upya programu.
+Alt + Tab na Alt + F4 bado hazipatikani.
+Pedi hutuma vitufe vya kawaida: programu lazima ijue nafasi ipi ni kitufe kipi. Bofya nafasi ili kuifundisha, au fundisha zote kwa pamoja.
+Gurudumu (kusogeza na kubofya) huwekwa kwenye paneli ya kulia; vitendo hivi havihitaji kufundishwa.
+Kupanga upya vitufe hakupatikani: python-evdev haipo ({}). Isakinishe kisha anzisha upya programu.
+Mwanga wa mousepad bado haupatikani kwenye programu hii.
+Mpangilio haupatikani: {}
+Imeshindwa: {}
+Jina la wimbo halikutumwa: {}
+Kaunta ya sauti imetumwa kwa vipokea sauti pamoja na chaguo zake (maelezo ya midia, nafasi, kionyeshi, mtindo).
+Haiwezi kuhifadhi mwanga: {}
+OpenRazer haitoi mipangilio ya mwanga kwa kifaa hiki.
+Taarifa za mfumo hazikutumwa: {}
+mousepad ("Tuli" na "Zima" pekee ndizo zinapatikana)
+Programu hii haina darasa la dirisha linalojulikana: iandike kwenye kichupo cha "Michezo iliyounganishwa" ili wasifu uwake.
+Mipangilio ya kila kifaa huwekwa kwenye kichupo chake wasifu huu ukichaguliwa: huwaka kiotomatiki programu ikiwa mbele.
+Dirisha halikugunduliwa (angalia README kwa zana zinazohitajika: kwenye GNOME Wayland inahitajika kiendelezi cha "Window Calls").
+Chagua programu: wasifu huwaka kiotomatiki programu ikiwa mbele.
+— hakuna njia inayopatikana: wasifu wa Global pekee ndio unatumika.
+(inahitaji kiendelezi cha ugunduzi: "Window Calls" au cha Lumen Control)
+Bonyeza kitufe halisi cha pedi kinacholingana na nafasi iliyoombwa. Daemon ya kupanga upya husimama wakati wa kujifunza kisha huanza tena.
+Bonyeza kitufe halisi kilichoombwa (kutoka mbele hadi nyuma ya kipanya). Daemon ya kupanga upya husimama wakati wa ugunduzi kisha huanza tena.
+{} tayari inatumiwa na "{}". Bonyeza kitufe kingine.
+Hakuna kipanya kinachosomeka: hakikisha uko kwenye kundi la "input" (toka kisha ingia tena baada ya kusakinisha).
+OpenRazer haipatikani ({}). Je, daemon ya openrazer-daemon inaendeshwa?
+Imetumika: {}
+Bofya au chora mstatili kuchagua LED (Shift: ongeza). Rangi iliyochaguliwa hutumika kwenye uteuzi.
+Buruta kifaa hadi unapotaka (mandharinyuma husogea pamoja).
+Athari na rangi hutumwa kwa vifaa tu unapobofya "HIFADHI".
+LED {} zimechaguliwa
+Kuna safu moja tu tuli: hudumisha rangi ulizopaka LED kwa LED.
+Mwanzo na mwisho: bado havifanyi kazi (athari huchezwa mfululizo).
+Imehifadhiwa. Visualizer inaendeshwa: itatumika ikisimamishwa.
+Vifaa vinavyotumika vitafanya kazi kama onyesho linalojibu sauti wakati wa kucheza muziki au midia nyingine.
+Bado haipatikani: Visualizer hufuata sauti yote ya kompyuta.
+Visualizer inaendeshwa: vifaa vinafuata sauti.
+Visualizer inahitaji "parec" (kifurushi cha pulseaudio-utils) kusoma sauti.
+Hakikisha kifaa kiko katika hali ya HyperSpeed (2.4 G)
+Hakikisha kifaa hakijaunganishwa kwa USB
+Ondoa dongo kwenye kifaa ikiwa imeunganishwa kwenye mfumo.
+Shikilia kitufe chochote kwenye kifaa ili kigunduliwe.
+Oanisha vifaa viwili vinavyooana na Razer HyperPolling Wireless Dongle moja ili kuweka eneo lako la michezo nadhifu na bila waya.
+Inatafuta (takriban sekunde 10)… Vifaa vilivyooanishwa tayari vitakatika kwa muda mfupi.
+Unapooanisha, hakikisha masharti haya yametimizwa:
+Kifaa hakijapatikana. Angalia masharti yaliyo hapo juu kisha ujaribu tena (kibodi: badilisha hadi hali ya 2.4 G kisha shikilia kitufe wakati wa kutafuta).
+Huonyesha jina la wimbo na msanii wa muziki au midia inayochezwa.
+Huonyesha mawimbi yanayojibu sauti wakati wa kucheza muziki au midia.
+Kidokezo: tumia ukubwa mdogo wa fonti au badilisha aina ya fonti ili kuonyesha maandishi zaidi.
+Wasifu unaolenga besi nzito wenye mwitikio kama wa subwoofer. Umeundwa kuongeza uwepo wa besi kupitia hisia za mwili.
+Sauti mara chache huamsha mtetemo (pamoja na gumzo la mchezo).
+Wasifu wenye usawa unaokuzamisha. Umeboreshwa kwa mwitikio laini katika matukio tulivu na wenye nguvu katika matukio makali.
+Sauti inaweza kuamsha mtetemo kidogo (pamoja na gumzo la mchezo).
+Wasifu unaojibu haraka unaoboresha uzamivu na ufahamu wa nafasi. Matukio yaliyojaa vitendo huhisi hai na halisi zaidi.
+Sauti inaweza kuamsha mtetemo mara nyingi (pamoja na gumzo la mchezo).
+Inafuta lugha ya awali (takriban sekunde 10)…
+Tafadhali subiri skrini ya kifaa chako inaposasishwa.
+Weka kifaa kimeunganishwa na Lumen Control ikiendeshwa wakati wa kusasisha.
+Kubofya gurudumu hubadilisha kati ya hali zilizowashwa. Ikiwa sauti pekee imewashwa, hunyamazisha.
+Kubadilisha chanzo cha sauti: 2.4 GHz > Bluetooth > Vyanzo mchanganyiko.
+Washa au zima hali ya michezo ya Bluetooth (sauti yenye ucheleweshaji mdogo).
+Chaguo huhifadhiwa kwenye programu. Kutuma kazi hii kwa vipokea sauti bado hakutumiki: vipokea sauti hubaki na kazi yake ya sasa.
+Visanduku vilivyochaguliwa (visanduku tupu hubaki tupu) na nafasi hutumwa kwa vipokea sauti. Synapse haitumi vipimo na miundo kwa vipokea sauti: huhifadhiwa hapa.
+TAARIFA ZA MFUMO  (bofya data ili kuiongeza kwenye nafasi ya kwanza iliyo wazi)
+Leta onyesho la awali kutoka kwenye picha ya skrini ya Synapse…
+Vijipicha havikutambuliwa: nasa dirisha zima la Synapse bila kukuza.
+Daemon hunasa kibodi/vipanya vyenye moja ya maneno haya kwenye jina (yametenganishwa kwa koma):
+Inasasisha (nenosiri litaombwa, dakika chache)…
+OpenRazer haijasakinishwa. Bila hiyo, mwanga, DPI na betri havipatikani.
+Usakinishaji wa kiotomatiki unapatikana tu kwa apt (Ubuntu/Debian). Vinginevyo fuata maelekezo kwenye openrazer.github.io.
+● Daemon inaendeshwa — dirisha: {} — wasifu amilifu: {} — vifaa {} vimenaswa
+○ Daemon ya kupanga upya imesimama — endesha "lumen-remap" kwenye terminali (au iwashe wakati wa kuanza). Mipangilio bado huhifadhiwa.
+Mipangilio {} ya vitufe inayotumia makro hii itafutwa.
+Matukio {}
+Futa makro "{}"?{}
+Dirisha halikugunduliwa (angalia README kwa zana zinazohitajika).
+Kushoto
+Kulia
+Kituo cha kipaza sauti
+Kifaa cha ziada
+Safu
+Juu
+Chini
+Wigo wa rangi (upinde wa mvua)
+Nyota
+Besi (mpigo)
+Sauti (rangi iliyochaguliwa)
+Mzunguko wa wigo wa rangi
+Kihesabu cha sauti
+Athari ya mazingira
+Uhuishaji
+Picha
+Bonyeza (shikilia)
+Badilika
+Lango la sauti
+Kuondoa kelele ya maikrofoni
+Kusawazisha kiwango cha sauti
+Chagua rangi
+Jina la nakala:
+Wasifu wa michezo
+Inaanza…
+Pedi ya Tartarus
+Fundisha programu kitufe hiki cha pedi kwanza.
+Kichanganya sauti
+Mazungumzo zaidi
+Mchezo zaidi
+Badilisha jina la wasifu
+Badilisha jina la safu
+Simamisha athari
+(imefungwa)
+Tafuta vifaa
+Binafsi (kutoka Synapse)
+Mahali pa picha
+Aina ya fonti
+Herufi {}
+Betri ya kompyuta mpakato
+Kitufe cha kudhibiti
+Muundo wa saa
+Chagua uhuishaji
+Maandishi yako…
+Picha ya skrini ya Synapse
+Nambari ya picha ndogo ya kwanza
+Emoji: imetumwa kwenye vifaa vya sauti.
+Emoji ya uhuishaji: inatumwa kwenye vifaa vya sauti (takriban dakika 2, usiguse boksi)…
+Emoji: inatumwa kwenye vifaa vya sauti (takriban sekunde kumi)…
+Hurekebisha sauti ya pato la sauti chaguomsingi la mfumo (si spika pekee).
+Zana ya sauti haikupatikana (wpctl au pactl): sauti haiwezi kurekebishwa hapa.
+Hakuna kifaa kilichosawazishwa (au pedi ya kipanya haisomeki). Tumia zana ya kusawazisha.
+hali haijulikani
+Wasifu wa taa:
+Utambuzi wa dirisha linalotumika: {}
+Imekamilika.
+Inatumia lugha…
+Inaandaa skrini…
+Usiguse vifaa vya sauti wakati wa kutuma (takriban dakika 5).
+Jina la makro:
+Muda (ms):
+Kitufe lengwa si sahihi.
+Tengeneza makro kwanza (kichupo cha Makro).
+Tukio {}
+Usasishaji umeshindwa au umeghairiwa.
+Toleo lililosakinishwa: <b>{}</b>  —  la kisasa
+Toleo lililosakinishwa: <b>{}</b>
+Kiwango cha DPI {} kimewashwa.
+Masafa: {} Hz.
+Mwangaza: {} %.
+Kikomo kilichohifadhiwa kwenye pedi ya kipanya: {} % (kimewashwa).
+Kikomo kilichohifadhiwa kwenye pedi ya kipanya: {} % (kimezimwa).
+Athari za haraka ni mipangilio ya awali inayoweza kuhifadhiwa kwenye wasifu wa kifaa. Athari za taa za vifaa vya sauti huhifadhiwa kwenye programu lakini bado hazijatumwa kwenye vifaa vya sauti.
+Inaondoa usawazishaji wa {}…
+Imeshindwa kusoma vifaa: {}
+Hakikisho {} zimehifadhiwa katika {}.
+Imesawazishwa na <b>{}</b>
+Wasifu mpya wa taa "{}"
+Futa "{}" (taa na wasifu wa kifaa)?
+Usawazishaji wa {} umeondolewa.
+{} bado kimeoanishwa.
+{}: imetumwa, lakini vifaa vya sauti havikuthibitisha.
+Dirisha lililogunduliwa: {}
+Kichwa: {}
+Hakuna dirisha lililogunduliwa. Kwenye GNOME Wayland, sakinisha kiendelezi "Window Calls"; kwenye X11, kifurushi x11-utils (xprop).
+Mchanganyiko wa vitufe
+Bonyeza kitufe au kitufe cha kipanya…
+Inarekodi: andika mfuatano wako kwenye dirisha hili,
+kisha bofya "Maliza".
+Wasifu wa Kimataifa: unatumika kila wakati; wasifu wa programu huongezwa juu yake na hushinda kukiwa na mgongano.
+Wasifu huu huwashwa dirisha la mbele linapolingana. Wasifu usio na programu wala kichwa haiwashwi kamwe.
+Makro huunganishwa na kitufe au kitufe cha kipanya kutoka ukurasa wa kifaa (bofya kitufe → "Endesha makro"). Kurekodi hunasa vitufe vilivyoandikwa kwenye dirisha la kurekodi.
+Katika Synapse, fungua dirisha "Badilisha {}" na upige picha ya skrini ya dirisha hilo (picha ndogo lazima zionekane zote). Orodha ikisogea, piga picha ya pili baada ya kusogeza.
+Kisha chagua faili.
+Picha ndogo {} zimetambuliwa. Nambari ya ya kwanza (juu kushoto) kwenye picha hii ni ipi? (1 ikiwa orodha iko juu kabisa)
+OpenRazer ni mradi huru wa jamii (GPLv2) usiohusishwa na Razer Inc.
+• Luca Weiss (z3ntu) — msimamizi wa mradi
+• Terry Cain — muundaji wa huduma na viendeshi vya awali
+• Timu ya OpenRazer na wachangiaji na wajaribu wote.
+Orodha kamili ya wachangiaji iko kwenye GitHub.
+OpenRazer imesakinishwa / ni ya kisasa. Ingia tena au anzisha upya ikiwa ni usakinishaji wa kwanza.
+Weka skrini ya vifaa vya sauti {}?
+Kutuma huchukua takriban dakika 5. Usiondoe wala kuzima vifaa vya sauti wakati huu.
+kwa Kifaransa
+kwa Kiingereza (asili)
+kwa Kichina
+Kipanya chako kina vitufe vitatu vya pembeni. Kitufe kisipolingana na mchoro sahihi, bofya "Gundua" kisha bonyeza kila kitufe kutoka mbele hadi nyuma. Kitufe kisichoitikia wakati wa kugundua hakitumi tukio lolote (mf. kluchi ya unyeti, inayosimamiwa na kipanya chenyewe): hakiwezi kupangiwa upya hapa.
+Inatuma lugha: {} %
+Usawazishaji otomatiki rahisi
+Wasifu wa sauti kwenda haptiki
+Sakinisha Razer Chroma
+imelala
+inatumika
+haijulikani
+haijulikani
+data ya zamani
+ilionekana {}
+ilisomwa {}
+{} {} zilizopita
+saa
+saa
+dakika
+dakika
+sekunde
+sekunde
+siku
+siku
+wiki
+wiki
+Toleo lililosakinishwa: <b>{}</b>{}
+—  imesasishwa
+—  toleo linalopatikana: <b>{}</b>

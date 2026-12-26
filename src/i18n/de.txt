@@ -1,0 +1,635 @@
+Makro
+Makros
+Verknüpfte Spiele
+Erkannte Geräte
+Peripheriegeräte
+Einstellungen
+Danksagungen
+Sprache
+Anpassen
+Leistung
+Beleuchtung
+Energie
+Ton
+Verbesserung
+Mikrofon
+Haptik
+OLED-Display
+Equalizer
+Effekte
+Studio
+Standard
+Profil
+Neues Profil…
+Profil duplizieren…
+Profil löschen
+Profile pro Anwendung verwalten…
+Mit einem Programm verknüpfen…
+Beleuchtungsprofil
+Keines (Beleuchtung nicht ändern)
+Profilname:
+Dieser Name existiert bereits.
+Profile pro Anwendung
+Dieses Profil verwenden
+Profil für diese Anwendung erstellen
+Anwendung
+Programm
+Anwendung suchen…
+Speichern
+Abbrechen
+Anwenden
+Löschen
+Umbenennen
+Duplizieren
+Zurücksetzen
+Aktualisieren
+Starten
+Stoppen
+Ausschalten
+Beenden
+Lumen Control öffnen
+Hinzufügen
+Löschen
+Bearbeiten
+Fertig
+Pause
+Tastatur
+Maus
+Tastenfeld
+Mauspad
+Headset
+Lautsprecher
+Akku
+Helligkeit
+Lautstärke
+Linksklick
+Rechtsklick
+Mausradklick
+Nach oben scrollen
+Nach unten scrollen
+Nächstes Profil
+Gaming-Modus
+Wenn der Gaming-Modus aktiv ist:
+Windows-Taste deaktivieren
+Menütaste deaktivieren
+Alt + Tab deaktivieren
+Alt + F4 deaktivieren
+Standardwerte
+Empfindlichkeit (DPI)
+Abfragerate
+Wird geladen
+Im Akkubetrieb
+Mikrofon
+Audio-Equalizer
+Bildschirmschoner
+Sprache des OLED-Displays
+Synchronisierung
+Kein Gerät erkannt
+Seitentasten
+Ursprüngliche Taste
+Neues Makro
+Effekt
+Farbe
+Richtung
+Modus
+Geschwindigkeit
+Dauer
+Statisch
+Atmen
+Farbwechsel
+Welle
+Kreisförmig
+Feuer
+Reaktiv
+Wellenbewegung
+Gezeiten
+Zufällig
+Rot
+Grün
+Blau
+Aus
+Warm
+Kalt
+Langsam
+Schnell
+Niedrig
+Hoch
+Effektebenen
+Effekt hinzufügen
+Auswahl
+Stift
+Füllen
+Verschieben
+Radierer
+Alles auswählen
+Keine Auswahl
+Alles ausschalten
+Rückgängig (Strg+Z)
+Wiederholen (Strg+Y)
+Anpassen
+Eigenschaften
+Vorschau
+Visualisierung
+Hintergrund
+Reaktiver Hintergrund
+Abklingzeit
+Skalierung
+Muster
+Geräte
+Wähle die betroffenen Geräte aus.
+Keine Ebene
+Alles mit der gewählten Farbe füllen
+Sprache der Anwendung
+Der Systemsprache folgen
+Systemsprache:
+Ist die Systemsprache nicht verfügbar, wird Französisch verwendet.
+Allgemein
+Liste der Tasten anzeigen
+(keine)
+Festlegen
+Seitentasten erkennen
+Alle Tasten lernen
+Gelerntes zurücksetzen
+Diese Beleuchtung auf alle Geräte anwenden
+Akkustand nicht verfügbar.
+Synchronisierungs-Tool öffnen
+Abfragerate:
+Visualizer gestoppt.
+Visualizer läuft…
+Wähle mindestens ein Gerät.
+An Headset senden
+Audio zu Haptik (dieses Gerät)
+Sprache auswählen
+Wenn der Bildschirm aus ist
+Bei Inaktivität nach (Minuten)
+Kein Razer-Gerät von OpenRazer erkannt.
+Einstellungen: abgefangene Geräte, OpenRazer
+● Tastenbelegung aktiv — deaktivieren
+Klicke auf das gewünschte Fenster…
+Anderes geöffnetes Programm (3 s)…
+Mit einem Programm verknüpfen
+Erkennung testen (3 s)
+GNOME-Erkennungserweiterung installieren
+Installierte Anwendungen
+Aktives Profil
+Klasse / app_id enthält
+Fenstertitel enthält
+Wechsle zu einem anderen Fenster…
+Tasten des Pads lernen
+Erkennung der Seitentasten
+Effekt wieder aktivieren
+Profile und Layout
+Noch nicht verfügbar
+Schnellauswahl  ▾
+Ausgewählte Ebene löschen
+Senden an die Geräte stoppen
+Ebene zurücksetzen
+Auto (automatische Verstärkung)
+Für ausgewählte Anwendungen aktivieren
+Synchronisierung für mehrere Geräte
+Wähle dein kompatibles Gerät:
+✔ Synchronisiert
+Fehlgeschlagen:
+Gekoppelt:
+Audioanzeige anpassen
+Auf Standardwerte zurücksetzen
+Banner anpassen
+Oben
+Emoticon auswählen
+Suchen
+Kein Emoticon gefunden.
+Anpassen auf Basis von
+Startbildschirm-Update
+Aktualisierung läuft...
+Abbruch läuft...
+Sound-Equalizer ändern
+Systeminformationen anpassen
+Bild auswählen
+Dieses Bild kann nicht gelesen werden.
+OpenRazer-Website
+Alle Mitwirkenden anzeigen (GitHub)
+OpenRazer installieren
+OpenRazer aktualisieren
+Keine Taste zugewiesen.
+Erfassen
+Drücke die Taste
+Tastenzuweisung
+Ursprüngliche Taste / Schaltfläche
+Aktion
+Die Taste tut nichts mehr.
+Details
+Zuweisung entfernen
+Taste hinzufügen
+Typ
+Taste
+Makroaufzeichnung
+Fenster erkennen (3 s)
+Startmodus
+In dieser Anwendung noch nicht verfügbar.
+Linksklick (gesperrt)
+Nach links scrollen wiederholen
+Empfindlichkeitskupplung
+Maustaste 5
+Maustaste 4
+Nach rechts scrollen wiederholen
+Scrollmodus wechseln
+Empfindlichkeitsstufen durchschalten
+Synchronisierung aufheben
+Akku-Zustandsoptimierer
+Empfindlichkeit (%)
+Klangeigenschaften
+Klangnormalisierung
+Bassverstärkung
+Sprachklarheit
+Audioverbesserung
+Mikrofontest
+Mikrofonverbesserung
+Mikrofon-Equalizer
+Mikrofonüberwachung (lokaler Effekt)
+Haptische Intensität
+Inhalte mit integriertem Razer Sensa HD
+Haptikprofile für Spiele
+Anzeige des Startbildschirms
+OLED-Display-Helligkeit
+Anzeigedauer des Startbildschirms
+OLED-Helligkeit reduzieren
+Optionen für das Display-Timeout
+Beleuchtung ausschalten
+Funk-Energiesparen
+Schnellzugriffsmodi
+Startbildschirm
+Energiesparen
+Vorheriger Titel
+Pad
+Gelernte Tasten des Pads vergessen?
+Beleuchtungseffekte
+Das Profil Global kann nicht gelöscht werden.
+Nach rechts
+Nach links
+Headset-Einstellungen aus diesem Profil entfernen
+(Kein Bildschirmschoner)
+Stereo
+Benutzerdefiniert
+Spiel/Chat-Balance
+Systemklangeinstellungen öffnen
+Hoch
+Anzeigesprache
+Erweiterte Effekte
+Unter Linux noch nicht verfügbar.
+Zugeordnete Spiele — Profile pro Anwendung
+Erkennung
+Wähle ein Programm in der Liste aus.
+Mausradklick
+Drücke diese Taste des Pads…
+Drücke diese Maustaste…
+Zurück
+Zufälliges Atmen
+Spektrum (Farbe nach Frequenzen)
+Dichte
+Färbt jede überfahrene LED.
+Ersetzt den Bereich gleichfarbiger LEDs.
+Schaltet jede überfahrene LED aus.
+Senden gestoppt.
+Gespeichert und auf die Geräte angewendet.
+Neues Profil
+Profil duplizieren
+Profil umbenennen…
+Geräte automatisch anordnen
+Kein Gerät erkannt.
+Das Profil Global kann nicht umbenannt werden.
+Mindestens ein Profil muss erhalten bleiben.
+Name leer oder bereits vergeben.
+Nach außen / von links nach rechts
+Nach innen / von rechts nach links
+Anfang
+Zu zufälligen Zeitpunkten
+Bei jedem Tastendruck
+Nach
+Deaktiviert
+Standard-Wiedergabegerät
+Einmal
+Wiederholen, solange die Taste gehalten wird
+Ein / Aus umschalten
+aktiv
+verbunden
+getrennt
+nicht angegeben
+über den Empfänger
+gerade eben
+Halte das Gerät näher an den HyperSpeed-Dongle
+Synchronisierung aufheben
+Schalte das Gerät ein und halte es näher an den Dongle.
+Medieninformationen
+Schriftgröße
+Scrollrichtung
+Obere Mitte
+Gesteuert
+Ausgewogen
+Audio zu Haptik: benutzerdefiniertes Profil
+Speichern und schließen
+Headset-Status
+Systeminformationen
+Banner
+CPU-Auslastung in %
+CPU-Temperatur
+GPU-Auslastung in %
+GPU-Temperatur
+Speicher
+Headset-Akku
+Eingangsquelle
+Lokaler Mikrofoneffekt
+Chat-Balance
+Beleuchtungshelligkeit
+Mikrofonüberwachung ein-/ausschalten
+Standard
+↻  Im Uhrzeigersinn
+↺  Gegen den Uhrzeigersinn
+Ton stumm/laut schalten
+Schnellzugriffsmodi
+Gedrückt halten (2 s)
+Gedrückt halten (5 s)
+Synchronisierungsmodus aktivieren.
+Intervall zwischen den Folien (s)
+Temperaturanzeige
+Datumsformat
+Emoticon
+Vorschauen importieren
+Wähle ein Original-Headset-Modell.
+Abgefangene Geräte
+Medientaste
+Alle Tasten
+Zugewiesen
+Drücken + Loslassen
+Loslassen
+Deaktiviert
+Auf eine Taste umbelegen
+Makro starten
+Taste deaktivieren
+● Aufnehmen
+Erstelle oder wähle zuerst ein Makro.
+Das Neigen des Mausrads kann unter Linux noch nicht zugewiesen werden.
+Das Drehen des Mausrads kann auf der Maus noch nicht zugewiesen werden.
+„Nächstes Profil“ wird von der Maus selbst verwaltet.
+„Scrollmodus wechseln“ wird von der Maus selbst verwaltet.
+„Empfindlichkeitsstufen durchschalten“ wird von der Maus selbst verwaltet.
+Klicke auf eine Taste, um sie neu zu belegen; grüner Rand = zugewiesen.
+Klicke auf eine Taste des Pads, um sie neu zu belegen (beim ersten Mal drücke die physische Taste, damit die Anwendung sie lernt); grüner Rand = zugewiesen.
+Klicke auf eine Schaltfläche, um sie neu zu belegen. Mausrad, Neigung, DPI und Profil werden von der Maus selbst verwaltet.
+Die Beleuchtung der Matte ist noch nicht verfügbar.
+HyperSpeed-Synchronisierung für mehrere Geräte
+Synchronisiert mit <b>{}</b> — {} — Akku: {}
+Verstärkt leise Geräusche wie Schritte und leise Dialoge.
+Verbessert die niederfrequenten Töne deines Geräts.
+Verbessert die Audioqualität für klare und gut verständliche Gespräche.
+Hinweis: Die Basspegel werden reduziert.
+Audioverbesserung in der Anwendung gespeichert (noch nicht an das Headset gesendet).
+Die Lautstärkenormalisierung sorgt für gleichbleibende Audioausgabepegel, indem plötzliche laute Geräusche reduziert und leisere Töne verstärkt werden.
+Die Sprachklarheit isoliert den Sprachbereich für das Mikrofon und hebt seine Lautstärke an.
+Die aktive Mikrofon-Rauschunterdrückung nutzt ein separates Mikrofon, um Umgebungsgeräusche zu eliminieren und kristallklare Kommunikation zu gewährleisten.
+Steuere die Schwelle des Mikrofoneingangs. Eine niedrigere Schwelle nimmt mehr Geräusche auf.
+Noch nicht unterstützt: Nutze die Systemklangeinstellungen, um das Mikrofon zu testen.
+Mikrofon: Lautstärke und Stummschaltung werden auf das System angewendet; der Rest wird in der Anwendung gespeichert (noch nicht an das Headset gesendet).
+Haptikprofil in der Anwendung gespeichert (noch nicht an das Headset gesendet).
+Beleuchtung in der Anwendung gespeichert (noch nicht an das Headset gesendet).
+Audiomodus in der Anwendung gespeichert (noch nicht an das Headset gesendet).
+Spiel/Chat-Balance in der Anwendung gespeichert (noch nicht an das Headset gesendet).
+Headset-Taste: gespeichert (noch nicht an das Headset gesendet).
+Halte diese Taste gedrückt, um die Hypershift-Ebene zu verwenden. Sie wird nur abgefangen, wenn die Ebene mindestens eine Zuweisung enthält.
+Der Linksklick kann nicht geändert werden, damit er nicht versehentlich verloren geht.
+Erstelle ein mit einem Programm verknüpftes Profil: Es wird automatisch aktiviert, wenn du das Programm verwendest.
+Profil „{}“ löschen?
+Verwende das Synchronisierungs-Tool für mehrere Geräte, um dein Gerät zu synchronisieren.
+Wenn der eingestellte Prozentsatz erreicht ist, hört das Mauspad auf, das Gerät zu laden.
+Derzeit ist kein Gerät mit dem Empfänger gekoppelt.
+Die Beleuchtung folgt dem Computerklang (Lautstärke und Frequenzen).
+Razer Kraken V4 Pro — Beleuchtung noch nicht verfügbar
+Der Visualizer benötigt „parec“ (Paket pulseaudio-utils), um den Computerklang zu lesen.
+Wähle eine Audiovoreinstellung oder passe eine nach deinen Wünschen an.
+Dein bevorzugter Audio-Equalizer wird automatisch geladen, wenn ein Spiel ganz oben steht. Profile pro Anwendung werden im Tab „Zugeordnete Spiele“ eingestellt.
+Zum Testen der Mikrofon-Audioeinstellungen aktivieren
+Höre dein Mikrofon direkt über dein Headset ohne jegliche Verstärkung.
+Wenn diese Option aktiviert ist, bleibt das Mikrofon aktiv und das Gerät wechselt nicht in den kabellosen Energiesparmodus.
+Ermöglicht das Einstellen der Haptikstärke des Geräts.
+Installiere die Razer-Chroma-Anwendung, um dein Haptikerlebnis mit dem Sensa-HD-Haptikmodul weiter anzupassen.
+Wähle, wie Razer Sensa HD Haptics Audio in Haptik umwandelt, mithilfe von Voreinstellungen oder eigenen Anpassungen.
+Dein bevorzugtes Audio-zu-Haptik-Profil wird automatisch geladen, wenn ein Spiel im Vordergrund ist. Profile pro Anwendung werden im Tab „Zugeordnete Spiele“ eingestellt.
+Passe den Startbildschirm an, der nach einer Zeit der Inaktivität erscheint. Eigene Bilder und Animationen werden noch nicht unterstützt: Es werden nur die Originalvorlagen angeboten.
+Diese Funktion gilt für das gesamte OLED-Display.
+Die Aktualisierung der Sprache des OLED-Displays kann bis zu 5 Minuten dauern. Stelle sicher, dass dein Gerät verbunden ist, und berühre das Headset in dieser Zeit nicht.
+Passe die Verzögerung (Sekunden) vor der Anzeige des Startbildschirms an.
+Verringere die Helligkeit des OLED-Displays nach (Minuten) Inaktivität.
+Stelle den Bildschirmschoner ein, der erscheint, wenn das OLED-Display abdunkelt.
+Sprache gesendet. Wenn der Bildschirm noch die alte Sprache anzeigt, schalte das Headset aus und wieder ein.
+Fehlgeschlagen: {}. Starte das Senden erneut (oder kehre zum ursprünglichen Englisch zurück).
+Das Gerät schaltet sich nach (Minuten) Inaktivität aus, wenn es im Akkubetrieb läuft.
+{}: an das Headset gesendet.
+Ein Emoticon wird bereits gesendet, warte ein paar Sekunden.
+Emoticon: fehlgeschlagen: {}
+Headset-Einstellungen aus dem Profil „{}“ entfernt.
+„{}“ ist nicht verfügbar: python-evdev fehlt ({}). Installiere es (Paket python3-evdev) und starte die Anwendung neu.
+Alt + Tab und Alt + F4 sind noch nicht verfügbar.
+Das Pad sendet normale Tasten: Die Anwendung muss wissen, welche zu welcher Position gehört. Klicke eine Position, um sie zu lernen, oder lerne alle auf einmal.
+Das Mausrad (Scrollen und Klick) wird im rechten Bereich eingestellt; diese Aktionen müssen nicht gelernt werden.
+Die Tastenumbelegung ist nicht verfügbar: python-evdev fehlt ({}). Installiere es und starte die Anwendung neu.
+Die Beleuchtung der Matte ist in dieser Anwendung noch nicht verfügbar.
+Einstellung nicht verfügbar: {}
+Fehlgeschlagen: {}
+Titel des Stücks nicht gesendet: {}
+Audiozähler mit deinen Optionen an das Headset gesendet (Medieninformationen, Position, Visualizer, Stil).
+Beleuchtung kann nicht gespeichert werden: {}
+OpenRazer stellt für dieses Gerät keine Beleuchtungseinstellung bereit.
+Systeminformationen nicht gesendet: {}
+Matte (nur „Statisch“ und „Aus“ sind verfügbar)
+Dieses Programm hat keine bekannte Fensterklasse: Trage sie im Tab „Zugeordnete Spiele“ ein, damit das Profil aktiviert wird.
+Die Zuweisungen jedes Geräts werden in dessen Tab bei ausgewähltem Profil eingestellt: Es wird automatisch aktiviert, wenn das Programm im Vordergrund ist.
+Kein Fenster erkannt (siehe erforderliche Werkzeuge in der README: Unter GNOME Wayland ist die Erweiterung „Window Calls“ nötig).
+Wähle das Programm: Das Profil wird automatisch aktiviert, wenn es im Vordergrund ist.
+— keine Methode verfügbar: Nur das Profil Global wird angewendet.
+(erfordert die Erkennungserweiterung: „Window Calls“ oder die von Lumen Control)
+Drücke die physische Taste des Pads, die der angeforderten Position entspricht. Der Umbelegungsdienst wird während des Lernens angehalten und danach neu gestartet.
+Drücke die angeforderte physische Taste (von vorne nach hinten an der Maus). Der Umbelegungsdienst wird während der Erkennung angehalten und danach neu gestartet.
+{} wird bereits von „{}“ verwendet. Drücke eine andere Taste.
+Keine lesbare Maus: Prüfe, ob du in der Gruppe „input“ bist (nach der Installation abmelden und neu anmelden).
+OpenRazer ist nicht erreichbar ({}). Läuft der Dienst openrazer-daemon?
+Angewendet: {}
+Klicke oder ziehe ein Rechteck, um LEDs auszuwählen (Umschalt: hinzufügen). Die gewählte Farbe gilt für die Auswahl.
+Ziehe ein Gerät an die gewünschte Stelle (der Hintergrund bewegt sich mit).
+Effekte und Farben werden erst an die Geräte gesendet, wenn du auf SPEICHERN klickst.
+{} LED(s) ausgewählt
+Es gibt nur eine statische Ebene: Sie enthält die LED für LED gemalten Farben.
+Anfang und Ende: noch nicht aktiv (der Effekt läuft durchgehend).
+Gespeichert. Der Visualizer läuft: Es wird beim Beenden angewendet.
+Unterstützte Geräte funktionieren wie ein audioreaktives Display, wenn Musik oder andere Medien abgespielt werden.
+Noch nicht verfügbar: Der Visualizer folgt dem gesamten Computerklang.
+Visualizer läuft: Die Geräte folgen dem Klang.
+Der Visualizer benötigt „parec“ (Paket pulseaudio-utils), um den Klang zu lesen.
+Stelle sicher, dass das Gerät im HyperSpeed-Modus (2,4 G) ist
+Stelle sicher, dass das Gerät nicht per USB verbunden ist
+Entferne den Dongle vom Gerät, wenn er mit dem System verbunden ist.
+Halte eine beliebige Taste am Gerät gedrückt, damit es erkannt werden kann.
+Koppelt zwei kompatible Geräte mit einem einzigen Razer HyperPolling Wireless Dongle und hält deinen Gaming-Platz sauber und kabellos.
+Suche läuft (etwa 10 s)… Bereits gekoppelte Geräte trennen sich kurz.
+Stelle sicher, dass diese Bedingungen beim Koppeln erfüllt sind:
+Kein Gerät gefunden. Prüfe die obigen Bedingungen und versuche es erneut (Tastatur: 2,4-G-Modus, dann während der Suche eine Taste gedrückt halten).
+Zeigt den Titel und den Künstlernamen der gerade wiedergegebenen Musik oder Medien an.
+Zeigt audioreaktive Wellenformen bei der Wiedergabe von Musik oder Medien an.
+Tipp: Nutze eine kleinere Schriftgröße oder ändere die Schriftart, um mehr Text anzuzeigen.
+Tiefes, bassbetontes Profil mit einer Subwoofer-ähnlichen Reaktion. Entwickelt, um die Präsenz der Bässe durch körperliche Empfindungen zu verstärken.
+Sprache löst die Haptik nur selten aus (auch im Spiel-Chat).
+Ausgewogenes Profil mit Immersion. Optimiert für sanfte Reaktion bei ruhigen Szenen und kräftige Reaktionen bei intensiven Ereignissen.
+Sprache kann die Haptik leicht auslösen (auch im Spiel-Chat).
+Reaktives Profil für Immersion und räumliches Bewusstsein. Actionreiche Ereignisse wirken lebendiger und präsenter.
+Sprache kann die Haptik häufig auslösen (auch im Spiel-Chat).
+Vorherige Sprache wird gelöscht (etwa 10 Sekunden)…
+Bitte warte, während der Bildschirm deines Geräts aktualisiert wird.
+Lass dein Gerät verbunden und Lumen Control während der Aktualisierung laufen.
+Ein Klick auf das Mausrad schaltet durch die aktiven Modi. Bei reiner Lautstärke schaltet er den Ton stumm.
+Zwischen Audioquellen wechseln: 2,4 GHz > Bluetooth > Gemischte Quellen.
+Bluetooth-Gaming-Modus (Audio mit geringer Latenz) ein- oder ausschalten.
+Die Auswahl wird in der Anwendung gespeichert. Das Senden dieser Funktion an das Headset wird noch nicht unterstützt: Das Headset behält seine aktuelle Funktion.
+Die gewählten Felder (leere Felder bleiben leer) und das Intervall werden an das Headset gesendet. Synapse sendet nichts an das Headset für Einheit und Formate: Sie werden hier gespeichert.
+SYSTEMINFORMATIONEN  (klicke einen Wert, um ihn auf dem ersten freien Platz hinzuzufügen)
+Vorschauen aus einem Synapse-Screenshot importieren…
+Keine Vorschaubilder erkannt: Mache einen Screenshot des gesamten Synapse-Fensters, ohne Zoom.
+Der Dienst fängt Tastaturen/Mäuse ab, deren Name eines dieser Wörter enthält (durch Kommas getrennt):
+Aktualisierung läuft (Passwort wird abgefragt, einige Minuten)…
+OpenRazer ist nicht installiert. Ohne es sind Beleuchtung, DPI und Akku nicht verfügbar.
+Automatische Installation nur mit apt verfügbar (Ubuntu/Debian). Andernfalls folge den Anweisungen auf openrazer.github.io.
+● Dienst aktiv — Fenster: {} — aktive Profile: {} — {} abgefangene(s) Gerät(e)
+○ Umbelegungsdienst gestoppt — starte „lumen-remap“ in einem Terminal (oder aktiviere es beim Start). Die Einstellungen werden trotzdem gespeichert.
+{} Tastenzuweisung(en), die dieses Makro verwenden, werden entfernt.
+{} Ereignis(se)
+Makro „{}“ löschen?{}
+Kein Fenster erkannt (siehe erforderliche Werkzeuge in der README).
+Links
+Rechts
+Headset-Basis
+Zubehör
+Ebene
+Oben
+Unten
+Spektrum (Regenbogen)
+Sterne
+Bässe (Pulsieren)
+Lautstärke (gewählte Farbe)
+Spektrumzyklus
+Audiozähler
+Umgebungseinfluss
+Animation
+Bild
+Drücken (halten)
+Dynamisch
+Voice-Gate
+Mikrofon-Geräuschunterdrückung
+Lautstärkenormalisierung
+Farbe wählen
+Name der Kopie:
+Spieleprofile
+Start…
+Tartarus-Pad
+Lerne zuerst diese Taste des Pads an.
+Lautstärkemixer
+Mehr Chat
+Mehr Spiel
+Profil umbenennen
+Ebene umbenennen
+Effekt stoppen
+(gesperrt)
+Nach Geräten suchen
+Persönlich (von Synapse)
+Bildposition
+Schriftart
+{} Zeichen
+Laptop-Akku
+Steuertaste
+Uhrzeitformat
+Animation wählen
+Dein Text…
+Synapse-Screenshot
+Nummer der ersten Vorschau
+Emoji: an das Headset gesendet.
+Animiertes Emoji: Übertragung zum Headset (etwa 2 Minuten, berühre das Gehäuse nicht)…
+Emoji: Übertragung zum Headset (etwa zehn Sekunden)…
+Stellt die Lautstärke des standardmäßigen Audioausgangs des Systems ein (nicht nur der Lautsprecher).
+Kein Audiotool gefunden (wpctl oder pactl): Die Lautstärke kann hier nicht eingestellt werden.
+Kein synchronisiertes Gerät (oder Mauspad nicht lesbar). Nutze das Synchronisierungsprogramm.
+Status unbekannt
+Beleuchtungsprofile:
+Erkennung des aktiven Fensters: {}
+Fertig.
+Sprache wird angewendet…
+Bildschirm wird vorbereitet…
+Berühre das Headset während der Übertragung nicht (etwa 5 Minuten).
+Name des Makros:
+Dauer (ms):
+Ungültige Zieltaste.
+Erstelle zuerst ein Makro (Tab Makro).
+{} Ereignis
+Das Update ist fehlgeschlagen oder wurde abgebrochen.
+Installierte Version: <b>{}</b>  —  aktuell
+Installierte Version: <b>{}</b>
+DPI-Stufe {} aktiviert.
+Frequenz: {} Hz.
+Helligkeit: {} %.
+Im Mauspad gespeichertes Limit: {} % (aktiviert).
+Im Mauspad gespeichertes Limit: {} % (deaktiviert).
+Schnelleffekte sind Voreinstellungen, die im Profil eines Geräts gespeichert werden können. Die Beleuchtungseffekte des Headsets werden in der Anwendung gespeichert, aber noch nicht an das Headset gesendet.
+Synchronisierung von {} wird aufgehoben…
+Geräte können nicht gelesen werden: {}
+{} Vorschau(en) gespeichert in {}.
+Synchronisiert mit <b>{}</b>
+Neues Beleuchtungsprofil „{}“
+„{}“ löschen (Beleuchtung und Geräteprofil)?
+{} wurde entkoppelt.
+{} ist weiterhin gekoppelt.
+{}: gesendet, aber das Headset hat nicht bestätigt.
+Erkanntes Fenster: {}
+Titel: {}
+Kein Fenster erkannt. Unter GNOME Wayland installiere die Erweiterung „Window Calls“; unter X11 das Paket x11-utils (xprop).
+Tastenkombination
+Drücke die Taste oder die Maustaste…
+Aufnahme läuft: Tippe deine Sequenz in dieses Fenster,
+dann klicke auf „Beenden“.
+Globales Profil: immer aktiv; Anwendungsprofile werden darübergelegt und gewinnen bei Konflikten.
+Dieses Profil wird aktiviert, wenn das Vordergrundfenster passt. Ein Profil ohne Anwendung und ohne Titel wird nie aktiviert.
+Ein Makro wird von der Seite eines Geräts aus mit einer Taste oder einer Maustaste verknüpft (klicke auf die Taste → „Makro ausführen“). Die Aufnahme erfasst die Tasten, die im Aufnahmefenster getippt werden.
+Öffne in Synapse das Fenster „{} anpassen“ und mache einen Screenshot dieses Fensters (die Vorschaubilder müssen vollständig sein). Wenn die Liste scrollt, mache nach dem Scrollen einen zweiten Screenshot.
+Wähle anschließend die Datei aus.
+{} Vorschaubilder erkannt. Welche Nummer hat das erste (oben links) auf diesem Screenshot? (1, wenn die Liste ganz oben steht)
+OpenRazer ist ein freies Community-Projekt (GPLv2) und nicht mit Razer Inc. verbunden.
+• Luca Weiss (z3ntu) — Projektleiter
+• Terry Cain — Schöpfer des Daemons und der ursprünglichen Treiber
+• Das OpenRazer-Team sowie alle Mitwirkenden und Tester.
+Die vollständige Liste der Mitwirkenden findest du auf GitHub.
+OpenRazer ist installiert / aktuell. Melde dich neu an oder starte neu, falls es die erste Installation ist.
+Bildschirm des Headsets {} einstellen?
+Die Übertragung dauert etwa 5 Minuten. Trenne das Headset in dieser Zeit nicht und schalte es nicht aus.
+auf Französisch
+auf Englisch (Original)
+auf Chinesisch
+Deine Maus hat drei Seitentasten. Wenn eine Taste nicht zur richtigen Zeichnung passt, klicke auf „Erkennen“ und drücke dann jede Taste von vorne nach hinten. Eine Taste, die bei der Erkennung nicht reagiert, sendet kein Ereignis (z. B. die Empfindlichkeitskupplung, die von der Maus selbst verwaltet wird): Sie kann hier nicht neu belegt werden.
+Sprache wird gesendet: {} %
+Einfache automatische Synchronisierung
+Profil Audio zu Haptik
+Razer Chroma installieren
+im Ruhezustand
+aktiv
+unbekannt
+unbekannt
+veraltete Daten
+zuletzt gesehen {}
+gelesen {}
+vor {} {}
+Stunde
+Stunden
+Minute
+Minuten
+Sekunde
+Sekunden
+Tag
+Tagen
+Woche
+Wochen
+Installierte Version: <b>{}</b>{}
+—  aktuell
+—  verfügbare Version: <b>{}</b>

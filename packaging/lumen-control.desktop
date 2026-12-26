@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Lumen Control
+Comment=Lighting, key remapping, macros and profiles for Razer devices
+Comment[fr]=Éclairage, remappage, macros et profils pour les appareils Razer
+Exec=lumen-control
+Icon=lumen-control
+StartupWMClass=lumen-control
+Terminal=false
+Categories=Utility;Settings;HardwareSettings;
+Keywords=razer;chroma;keyboard;mouse;macro;rgb;kraken;openrazer;

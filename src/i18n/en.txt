@@ -1,0 +1,700 @@
+Macro
+Macros
+Linked games
+Detected devices
+Devices
+Settings
+Credits
+Language
+Customize
+Performance
+Lighting
+Power
+Sound
+Enhancement
+Mic
+Haptics
+OLED screen
+Equalizer
+Effects
+Studio
+Standard
+Profile
+New profile…
+Duplicate profile…
+Delete profile
+Manage per-application profiles…
+Link to a program…
+Lighting profile
+None (keep the current lighting)
+Profile name:
+This name already exists.
+Per-application profiles
+Use this profile
+Create a profile for this application
+Application
+Program
+Search for an application…
+Save
+Cancel
+Apply
+Delete
+Rename
+Duplicate
+Reset
+Refresh
+Start
+Stop
+Turn off
+Quit
+Open Lumen Control
+Add
+Clear
+Edit
+Finish
+Pause
+Keyboard
+Mouse
+Keypad
+Mouse mat
+Headset
+Speakers
+Battery
+Brightness
+Volume
+Left click
+Right click
+Scroll click
+Scroll up
+Scroll down
+Next profile
+Gaming mode
+When Gaming mode is on:
+Disable the Windows key
+Disable the Menu key
+Disable Alt + Tab
+Disable Alt + F4
+Default values
+Sensitivity (DPI)
+Polling rate
+Charging
+On battery
+Microphone
+Audio equalizer
+Screensaver
+OLED screen language
+Sync
+No device detected
+Side buttons
+Original key
+New macro
+Effect
+Color
+Direction
+Mode
+Speed
+Duration
+Static
+Breathing
+Color cycle
+Wave
+Circular
+Fire
+Reactive
+Ripple
+Tidal
+Random
+Red
+Green
+Blue
+Off
+Warm
+Cold
+Slow
+Fast
+Low
+High
+Effect layers
+Add an effect
+Selection
+Pencil
+Fill
+Move
+Eraser
+Select all
+Select none
+Turn everything off
+Undo (Ctrl+Z)
+Redo (Ctrl+Y)
+Fit
+Properties
+Preview
+Visualization
+Background
+Reactive background
+Decay
+Scale
+Patterns
+Devices
+Choose which devices are affected.
+No layer
+Fill everything with the chosen color
+Application language
+Follow the system language
+System language:
+If the system language is not available, French is used.
+General
+Show the button list
+(none)
+Set
+Detect the side buttons
+Learn all keys
+Forget learned keys
+Apply this lighting to all devices
+Battery level unavailable.
+Open the pairing utility
+Polling rate:
+Visualizer stopped.
+Visualizer running…
+Choose at least one device.
+Send to headset
+Audio to haptics (this device)
+Select a language
+When the screen is off
+After being idle for (minutes)
+No Razer device detected by OpenRazer.
+Settings: intercepted devices, OpenRazer
+● Remapping active — turn off
+Click the window you want…
+Another open program (3 s)…
+Link to a program
+Test detection (3 s)
+Install the GNOME detection extension
+Installed applications
+Profile enabled
+Class / app_id contains
+Window title contains
+Switch to another window…
+Learning the keypad keys
+Side button detection
+Turn the effect back on
+Profiles and layout
+Not available yet
+Quick selections  ▾
+Delete the selected layer
+Stop sending to devices
+Reset the layer
+Auto (automatic gain)
+Enable for the selected applications
+Multi-device pairing
+Select your compatible device:
+✔ Paired
+Failed:
+Paired:
+Customize the audio meter
+Reset to default values
+Customize the banner
+Top
+Select an emote
+Search
+No emote matches.
+Customize based on
+Updating the home screen
+Updating...
+Canceling...
+Change the sound equalizer
+Customize system information
+Choose an image
+This image cannot be read.
+OpenRazer website
+See all contributors (GitHub)
+Install OpenRazer
+Update OpenRazer
+No key assigned.
+Capture
+Press the key
+Key assignment
+Original key / button
+Action
+The key will no longer do anything.
+Detail
+Remove the assignment
+Add a key
+Type
+Key
+Macro recording
+Detect the window (3 s)
+Launch mode
+Not available in this application yet.
+Left click (locked)
+Repeat scroll left
+Sensitivity clutch
+Mouse button 5
+Mouse button 4
+Repeat scroll right
+Change scroll mode
+Cycle sensitivity stages
+UNPAIR
+Battery health optimizer
+Sensitivity (%)
+Sound properties
+SOUND NORMALIZATION
+BASS BOOST
+VOICE CLARITY
+Audio enhancement
+MIC TEST
+Mic enhancement
+Mic equalizer
+Mic monitoring (sidetone)
+Haptic intensity
+Content with built-in Razer Sensa HD
+Haptic profiles for games
+Home screen display
+OLED screen brightness
+Home screen delay
+Dim the OLED screen
+Screen timeout options
+Turn off the lighting
+Wireless power saving
+Quick access modes
+Home screen
+Power saving
+Previous track
+Keypad
+Forget the learned keypad keys?
+Lighting effects
+The Global profile cannot be deleted.
+To the right
+To the left
+Remove the headset settings from this profile
+(No screensaver)
+STEREO
+CUSTOM
+GAME/CHAT BALANCE
+Open the system sound settings
+HIGH
+Screen language
+Advanced effects
+Not available on Linux yet.
+LINKED GAMES — PER-APPLICATION PROFILES
+Detection
+Select a program in the list.
+Wheel click
+Press this key on the keypad…
+Press this button on the mouse…
+Previous
+Random breathing
+Spectrum (color follows frequencies)
+Density
+Colors each LED you drag over.
+Replaces the area of LEDs of the same color.
+Turns off each LED you drag over.
+Sending stopped.
+Saved and applied to the devices.
+New profile
+Duplicate the profile
+Rename the profile…
+Arrange devices automatically
+No device detected.
+The Global profile cannot be renamed.
+At least one profile must remain.
+Name empty or already in use.
+Outward / left to right
+Inward / right to left
+Start
+At random moments
+On any key press
+After
+Disabled
+Default playback device
+Once
+Repeat while the key is held
+Toggle on / off
+awake
+connected
+disconnected
+not reported
+through the receiver
+just now
+Move the device closer to the HyperSpeed dongle
+UNPAIR
+Turn the device on and move it closer to the dongle.
+MEDIA INFORMATION
+FONT SIZE
+SCROLL DIRECTION
+ABOVE AVERAGE
+CONTROLLED
+BALANCED
+Audio to haptics: custom profile
+SAVE AND CLOSE
+Headset status
+System information
+Banner
+CPU %
+CPU TEMPERATURE
+GPU %
+GPU TEMPERATURE
+MEMORY
+HEADSET BATTERY
+Input source
+Sidetone
+Chat balance
+Lighting brightness
+Turn mic monitoring on/off
+DEFAULT
+↻  CLOCKWISE
+↺  COUNTERCLOCKWISE
+Mute/unmute
+QUICK ACCESS MODES
+PRESS AND HOLD (2 SEC.)
+PRESS AND HOLD (5 SEC.)
+Enter pairing mode.
+TIME BETWEEN SLIDES (s)
+TEMPERATURE DISPLAY
+DATE FORMAT
+Emote
+Import the previews
+Choose one of the headset's built-in models.
+INTERCEPTED DEVICES
+MEDIA KEY
+All buttons
+ASSIGNED
+Press + release
+Release
+Disabled
+Remap to a key
+Run a macro
+Disable the key
+● Record
+Create or select a macro first.
+Wheel tilt cannot be assigned on Linux yet.
+Wheel rotation cannot be assigned on the mouse yet.
+"Next profile" is handled by the mouse itself.
+"Change scroll mode" is handled by the mouse itself.
+"Cycle sensitivity stages" is handled by the mouse itself.
+Click a key to remap it; green outline = assigned.
+Click a keypad key to remap it (the first time, press the physical key so the application can learn it); green outline = assigned.
+Click a button to remap it. Wheel, tilt, DPI and profile are handled by the mouse itself.
+Mat lighting is not available yet.
+HyperSpeed multi-device pairing
+Paired with <b>{}</b> — {} — battery: {}
+Amplifies quiet sounds such as footsteps and whispered dialogue.
+Improves your device's low-frequency sounds.
+Improves audio quality for clear, easy-to-understand conversations.
+Note: bass levels will be reduced.
+Audio enhancement saved in the application (not sent to the headset yet).
+Volume normalization keeps the output level steady by reducing sudden loud noises and raising softer sounds.
+Voice clarity isolates and raises the voice range for the mic.
+Active mic noise cancellation uses a discreet microphone to remove surrounding noise and keep communication crystal clear.
+Controls the microphone input threshold. A lower threshold records more sounds.
+Not supported yet: use the system sound settings to test the mic.
+Mic: volume and mute applied to the system; the rest is saved in the application (not sent to the headset yet).
+Haptic profile saved in the application (not sent to the headset yet).
+Lighting saved in the application (not sent to the headset yet).
+Audio mode saved in the application (not sent to the headset yet).
+Game/chat balance saved in the application (not sent to the headset yet).
+Headset button: saved (not sent to the headset yet).
+Hold this key to use the Hypershift layer. It is only intercepted if the layer contains at least one assignment.
+The left click cannot be changed, so you never lose it by mistake.
+Creates a profile linked to a program: it turns on by itself when you use it.
+Delete the profile "{}"?
+Use the multi-device pairing utility to pair your device.
+When the set percentage is reached, the mouse mat stops charging the device.
+No device paired with the receiver yet.
+The lighting follows the computer's sound (volume and frequencies).
+Razer Kraken V4 Pro — lighting not available yet
+The Visualizer needs "parec" (pulseaudio-utils package) to read the computer's sound.
+Select an audio preset or make your own.
+Your favorite audio equalizer loads by itself when a game comes to the front. Per-application profiles are set in the "Linked games" tab.
+Turn on to test the mic's audio settings
+Listen to your microphone directly through your headset, without amplification.
+When this option is on, the microphone stays active and the device does not enter wireless power saving.
+Sets the strength of the device's haptics.
+Install the Razer Chroma application to customize your haptic experience further with the Sensa HD haptic module.
+Choose how Razer Sensa HD Haptics turns audio into haptics, using presets or your own settings.
+Your favorite audio-to-haptics profile loads by itself when a game is in the foreground. Per-application profiles are set in the "Linked games" tab.
+Customize the home screen shown after a period of inactivity. Personal images and animations are not supported yet: only the built-in models are offered.
+This applies to the whole OLED screen.
+Updating the OLED screen language can take up to 5 minutes. Make sure your device is connected and do not touch the headset during that time.
+Set the delay (seconds) before the home screen appears.
+Dim the OLED screen after (minutes) of inactivity.
+Set the screensaver shown when the OLED screen dims.
+Language sent. If the screen still shows the previous language, turn the headset off and on again.
+Failed: {}. Send it again (or go back to the original English).
+The device turns off after (minutes) of inactivity when running on battery.
+{}: sent to the headset.
+An emote is already being sent, please wait a few seconds.
+Emote: failed: {}
+Headset settings removed from the profile "{}".
+"{}" is unavailable: python-evdev is missing ({}). Install it (python3-evdev package) and restart the application.
+Alt + Tab and Alt + F4 are not available yet.
+The keypad sends normal keys: the application needs to know which one matches each position. Click a position to learn it, or learn them all at once.
+The wheel (scroll and click) is set in the right-hand panel; these actions need no learning.
+Remapping is unavailable: python-evdev is missing ({}). Install it and restart the application.
+Mat lighting is not available in this application yet.
+Setting unavailable: {}
+Failed: {}
+Track title not sent: {}
+Audio meter sent to the headset with your options (media information, position, visualizer, style).
+The lighting could not be saved: {}
+OpenRazer exposes no lighting setting for this device.
+System information not sent: {}
+mat (only "Static" and "Off" are available)
+This program has no known window class: enter it in the "Linked games" tab so the profile can turn on.
+Each device's assignments are set in its own tab, with this profile selected: it turns on by itself when the program is in the foreground.
+No window detected (see the required tools in the README: on GNOME Wayland, the "Window Calls" extension is needed).
+Choose the program: the profile turns on by itself when it is in the foreground.
+— no method available: only the Global profile applies.
+(needs the detection extension: "Window Calls" or the one from Lumen Control)
+Press the physical keypad key that matches the requested position. The remapping daemon is stopped while learning, then restarted.
+Press the requested physical button (from the front to the back of the mouse). The remapping daemon is stopped during detection, then restarted.
+{} is already used by "{}". Press another button.
+No readable mouse: check the device permissions (log out and back in after installing).
+OpenRazer cannot be reached ({}). Is openrazer-daemon running?
+Applied: {}
+Click or drag a rectangle to choose LEDs (Shift: add). The chosen color applies to the selection.
+Drag a device to place it where you want (the background moves too).
+Effects and colors are only sent to the devices when you click SAVE.
+{} LED(s) selected
+There is only one Static layer: it holds the colors painted LED by LED.
+Start and end: not active yet (the effect plays continuously).
+Saved. The Visualizer is running: it applies when it stops.
+Supported devices act as an audio-reactive display while music or other media plays.
+Not available yet: the Visualizer follows all of the computer's sound.
+Visualizer running: the devices follow the sound.
+The Visualizer needs "parec" (pulseaudio-utils package) to read the sound.
+Make sure the device is set to HyperSpeed mode (2.4 GHz)
+Make sure the device is not connected over USB
+Remove the device's dongle if it is plugged into the system.
+Hold down any key on the device so it can be detected.
+Pairs two compatible devices with a single Razer HyperPolling Wireless Dongle, for a clean, cable-free desk.
+Searching (about 10 s)… Devices that are already paired disconnect for a moment.
+Make sure these conditions are met when pairing:
+No device found. Check the conditions above and try again (keyboard: 2.4 GHz mode, then hold a key down during the search).
+Shows the track title and artist of the music or media being played.
+Shows audio-reactive waveforms while music or media plays.
+Tip: use a smaller font size or another font to show more text.
+Deep, bass-focused profile with a subwoofer-like response. Designed to reinforce bass with physical sensations.
+Voice rarely triggers the haptics (including in-game chat).
+Balanced, immersive profile. Tuned for a gentle response in light scenes and a strong one for intense events.
+Voice may lightly trigger the haptics (including in-game chat).
+Responsive profile for immersion and spatial awareness. Action-packed events feel livelier and more present.
+Voice may often trigger the haptics (including in-game chat).
+Erasing the previous language (about 10 seconds)…
+Please wait while your device's screen is updated.
+Keep your device connected and Lumen Control running during the update.
+A wheel click cycles through the active modes. With volume alone, it mutes the sound.
+Switch between audio sources: 2.4 GHz > Bluetooth > Mixed sources.
+Turn Bluetooth Gaming mode (low-latency audio) on or off.
+The choice is kept in the application. Sending this function to the headset is not supported yet: the headset keeps its current function.
+The chosen slots (empty slots stay empty) and the interval are sent to the headset. Synapse sends nothing to the headset for the unit and formats: they are kept here.
+SYSTEM INFORMATION  (click an item to add it to the first free slot)
+Import the previews from a Synapse screenshot…
+No thumbnail recognized: capture the whole Synapse window, without zoom.
+The daemon intercepts keyboards/mice whose name contains one of these words (separated by commas):
+Updating (password required, a few minutes)…
+OpenRazer is not installed. Without it, lighting, DPI and battery are unavailable.
+Automatic installation only works with apt (Ubuntu/Debian). Otherwise, follow the instructions on openrazer.github.io.
+● Daemon active — window: {} — active profiles: {} — {} device(s) intercepted
+○ Remapping daemon stopped — run "lumen-remap" in a terminal (or enable it at startup). Settings are saved anyway.
+{} key assignment(s) using this macro will be removed.
+{} event(s)
+Delete the macro "{}"?{}
+No window detected (see the required tools in the README).
+Left
+Right
+Headset stand
+Accessory
+Layer
+Up​
+Down​
+Spectrum (rainbow)
+Starlight
+Bass (pulse)
+Volume (chosen color)
+Spectrum cycle
+Audio meter
+Ambient awareness
+Animation
+Image
+Press (hold)
+Dynamic
+Voice gate
+Mic noise cancellation
+Volume normalization
+Choose a color
+Name of the copy:
+Game profiles
+Starting…
+Tartarus keypad
+Learn this keypad key first.
+Volume mixer
+More chat
+More game
+Rename the profile
+Rename the layer
+Stop the effect
+(locked)
+Search for devices
+Personal (from Synapse)
+Image position
+Font
+{} character(s)
+Laptop battery
+Control button
+Time format
+Choose an animation
+Your text…
+Synapse screenshot
+Number of the first thumbnail
+Emote: sent to the headset.
+Animated emote: sending to the headset (about 2 minutes, do not touch the hub)…
+Emote: sending to the headset (about ten seconds)…
+Sets the volume of the system's default audio output (not only the speakers).
+No audio tool found (wpctl or pactl): the volume cannot be set here.
+No paired device (or the mat cannot be read). Use the pairing utility.
+unknown state
+Lighting profiles:
+Active window detection: {}
+Done.
+Applying the language…
+Preparing the screen…
+Do not touch the headset while sending (about 5 minutes).
+Macro name:
+Duration (ms):
+Invalid destination key.
+Create a macro first (Macro tab).
+{} event
+The update failed or was canceled.
+Installed version: <b>{}</b>  —  up to date
+Installed version: <b>{}</b>
+DPI stage {} activated.
+Polling rate: {} Hz.
+Brightness: {} %.
+Limit saved in the mat: {} % (on).
+Limit saved in the mat: {} % (off).
+Quick effects are presets that can be saved in a device's profile. The headset's lighting effects are saved in the application but not sent to the headset yet.
+Unpairing {}…
+Devices could not be read: {}
+{} preview(s) saved in {}.
+Paired with <b>{}</b>
+New lighting profile "{}"
+Delete "{}" (lighting and device profile)?
+{} unpaired.
+{} is still paired.
+{}: sent, but the headset did not confirm.
+Window detected: {}
+Title: {}
+No window detected. On GNOME Wayland, install the "Window Calls" extension; on X11, the x11-utils package (xprop).
+Key combination
+Press the key or mouse button…
+Recording: type your sequence in this window,
+then click "Finish".
+Global profile: always active; application profiles are added on top and win if they conflict.
+This profile turns on when the foreground window matches. A profile without an application or title never turns on.
+A macro is linked to a key or mouse button from a device's page (click the key → "Run a macro"). Recording captures the keys typed in the recording window.
+In Synapse, open the "Customize {}" window and take a screenshot of it (the thumbnails must be complete). If the list scrolls, take a second screenshot after scrolling.
+Then choose the file.
+{} thumbnails recognized. What is the number of the first one (top left) in this screenshot? (1 if the list is at the very top)
+OpenRazer is a free community project (GPLv2), not affiliated with Razer Inc.
+• Luca Weiss (z3ntu) — project maintainer
+• Terry Cain — author of the original daemon and drivers
+• The OpenRazer team and all contributors and testers.
+The full list of contributors is on GitHub.
+OpenRazer is installed / up to date. Log out and back in, or restart if this is a first installation.
+Set the headset screen {}?
+Sending takes about 5 minutes. Do not unplug or turn off the headset during that time.
+to French
+to English (original)
+to Chinese
+Your mouse has three side buttons. If a button does not match the right drawing, click "Detect" and press each button, from front to back. A button that does not react sends no event (e.g. the sensitivity clutch, handled by the mouse): it cannot be remapped here.
+Sending the language: {} %
+Easy automatic sync
+Audio to haptics profile
+Install Razer Chroma
+asleep
+active
+unknown
+unknown
+old data
+seen {}
+read {}
+{} {} ago
+hour
+hours
+minute
+minutes
+second
+seconds
+day
+days
+week
+weeks
+Installed version: <b>{}</b>{}
+—  up to date
+—  available version: <b>{}</b>
+Limit saved in the mat: {} % ({}).
+Based on: preset {}
+Studio: detection failed — {}: {} — {}
+The headset's colors and effects are set in the Chroma tab, with the other devices.
+A GNOME extension has just been installed so per-application profiles can detect the program you are using.
+Log out and back in once to turn it on (required on Wayland).
+Sensitivity clutch: the mouse handles it itself; to assign a key to it, enter the clutch DPI here (the one set in Synapse, 400 by default).
+Applied:
+○ Remapping stopped — turn on
+Visualizer stopped: {}
+LEDs in pairs: the same LED on both earcups changes together
+both speakers receive the same LEDs
+a single color for the whole device
+through the mat
+Updating OpenRazer (a few minutes)…
+A terminal has opened: type your password there (it stays hidden as you type).
+No password window? Close this window and type in a terminal:
+Found, but pairing got no answer: {}
+Device already paired: {}
+mat interface not found (/dev/hidraw)
+unexpected answer from the mat (status {})
+the mat did not confirm (status {})
+exchange with the mat refused: {}
+headset interface not found (/dev/hidraw): is the headset off, or taken by a virtual machine?
+headset interface not found (/dev/hidraw)
+access to {} denied (the headset's udev rule is missing: reinstall the package)
+write refused: {}
+The extension could not be written: {}
+Then check with "Test detection" in the Linked games tab.
+the headset did not accept the start of the transfer
+the headset did not answer the language header
+the headset stopped answering at packet {} of {}
+'openrazer' module not found: install OpenRazer (openrazer.github.io) for lighting, DPI and battery.
+incomplete image: {} of {} packets confirmed
+transfer canceled
+the headset did not answer the start of the image transfer
+Kraken hub not found (/dev/hidraw)
+access to the Kraken hub denied: {}
+mat not found (no hidraw)
+Sending failed — {}: {}
+Sending: {} frames ({}).
+headset: reports written to {}
+mat answer {}
+B A N N E R
+Low
+Medium
+Game/chat balance
+Haptic profile
+left
+right
+L
+R
+GAME
+MOVIE
+MUSIC
+{} application(s)
+e.g. firefox, steam_app_1234
+(optional) e.g. YouTube
+e.g. firefox, code, steam_app_1234
+e.g. KEY_LEFTCTRL+KEY_C
+Active window detection: {} — no method available: only the Global profile applies.
+AUDIO INPUT RANGE  — Min. (Hz) 20   Max. (Hz)
+choose…
+Orb
+Razer logo

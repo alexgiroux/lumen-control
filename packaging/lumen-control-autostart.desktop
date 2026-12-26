@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Lumen Control
+Comment=Restores lighting and profiles at login
+Comment[fr]=Remet l'éclairage et les profils à l'ouverture de session
+Exec=lumen-control --background
+Icon=lumen-control
+Terminal=false
+X-GNOME-Autostart-Delay=5
+NoDisplay=true

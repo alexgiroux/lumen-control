@@ -1,0 +1,4 @@
+#!/bin/sh
+# Updates OpenRazer from the distribution's (signed) repositories. Takes no arguments on purpose.
+export DEBIAN_FRONTEND=noninteractive
+apt-get update && apt-get install -y openrazer-meta openrazer-daemon openrazer-driver-dkms python3-openrazer

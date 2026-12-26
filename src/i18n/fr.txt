@@ -1,0 +1,700 @@
+Macro
+Macros
+Jeux associés
+Appareils détectés
+Périphériques
+Paramètres
+Crédits
+Langue
+Personnaliser
+Performances
+Éclairage
+Alimentation
+Son
+Amélioration
+Micro
+Haptiques
+Écran OLED
+Égaliseur
+Effets
+Studio
+Standard
+Profil
+Nouveau profil…
+Dupliquer le profil…
+Supprimer le profil
+Gérer les profils par application…
+Associer à un programme…
+Profil d'éclairage
+Aucun (ne pas changer l'éclairage)
+Nom du profil :
+Ce nom existe déjà.
+Profils par application
+Utiliser ce profil
+Créer un profil pour cette application
+Application
+Programme
+Rechercher une application…
+Enregistrer
+Annuler
+Appliquer
+Supprimer
+Renommer
+Dupliquer
+Réinitialiser
+Actualiser
+Démarrer
+Arrêter
+Éteindre
+Quitter
+Ouvrir Lumen Control
+Ajouter
+Effacer
+Modifier
+Terminer
+Pause
+Clavier
+Souris
+Pavé de touches
+Tapis de souris
+Casque
+Enceintes
+Batterie
+Luminosité
+Volume
+Clic gauche
+Clic droit
+Clic de défilement
+Défiler vers le haut
+Défiler vers le bas
+Profil suivant
+Mode gaming
+Lorsque le mode Gaming est activé :
+Désactiver la touche Windows
+Désactiver la touche Menu
+Désactiver Alt + Tab
+Désactiver Alt + F4
+Valeurs par défaut
+Sensibilité (DPI)
+Taux d'interrogation
+En charge
+Sur batterie
+Microphone
+Égaliseur audio
+Économiseur d'écran
+Langue de l'écran OLED
+Synchronisation
+Aucun appareil détecté
+Boutons latéraux
+Touche d'origine
+Nouvelle macro
+Effet
+Couleur
+Direction
+Mode
+Vitesse
+Durée
+Statique
+Respiration
+Cycle de couleurs
+Vague
+Circulaire
+Feu
+Réactif
+Ondulation
+Marée
+Aléatoire
+Rouge
+Vert
+Bleu
+Éteint
+Chaud
+Froid
+Lent
+Rapide
+Bas
+Élevé
+Couches d'effet
+Ajouter un effet
+Sélection
+Crayon
+Remplir
+Déplacer
+Gomme
+Tout sélectionner
+Aucune sélection
+Tout éteindre
+Annuler (Ctrl+Z)
+Rétablir (Ctrl+Y)
+Ajuster
+Propriétés
+Aperçu
+Visualisation
+Arrière-plan
+Arrière-plan réactif
+Affaiblissement
+Mettre à l'échelle
+Motifs
+Appareils
+Choisis les appareils concernés.
+Aucune couche
+Tout remplir de la couleur choisie
+Langue de l'application
+Suivre la langue du système
+Langue du système :
+Si la langue du système n'est pas disponible, le français est utilisé.
+Général
+Afficher la liste des boutons
+(aucune)
+Définir
+Détecter les boutons latéraux
+Apprendre toutes les touches
+Oublier l'apprentissage
+Appliquer cet éclairage à tous les appareils
+Niveau de batterie indisponible.
+Ouvrir l'utilitaire de synchronisation
+Fréquence d'interrogation :
+Visualizer arrêté.
+Visualizer en cours…
+Choisis au moins un appareil.
+Envoyer au casque
+Audio en haptique (cet appareil)
+Sélectionnez une langue
+Lorsque l'écran est éteint
+En cas d'inactivité pendant (minutes)
+Aucun appareil Razer détecté par OpenRazer.
+Paramètres : périphériques interceptés, OpenRazer
+● Remappage actif — désactiver
+Clique dans la fenêtre voulue…
+Autre programme ouvert (3 s)…
+Associer à un programme
+Tester la détection (3 s)
+Installer l'extension de détection GNOME
+Applications installées
+Profil activé
+Classe / app_id contient
+Titre de fenêtre contient
+Passe sur une autre fenêtre…
+Apprentissage des touches du pavé
+Détection des boutons latéraux
+Réactiver l'effet
+Profils et disposition
+Pas encore disponible
+Sélections rapides  ▾
+Supprimer la couche sélectionnée
+Arrêter l'envoi aux appareils
+Réinitialiser la couche
+Auto (gain automatique)
+Activer pour les applications sélectionnées
+Synchronisation pour plusieurs appareils
+Sélectionnez votre appareil compatible :
+✔ Synchronisé
+Échec :
+Jumelé :
+Personnaliser le compteur audio
+Réinitialiser aux valeurs par défaut
+Personnaliser la bannière
+Haut
+Sélectionner une émoticône
+Rechercher
+Aucune émoticône ne correspond.
+Personnaliser sur la base de
+Mise à jour de l'écran d'accueil
+Mise à jour en cours...
+Annulation en cours...
+Changer l'égaliseur de son
+Personnaliser les informations sur le système
+Choisir une image
+Impossible de lire cette image.
+Site d'OpenRazer
+Voir tous les contributeurs (GitHub)
+Installer OpenRazer
+Mettre à jour OpenRazer
+Aucune touche assignée.
+Capture
+Appuie sur la touche
+Assignation de touche
+Touche / bouton d'origine
+Action
+La touche ne fera plus rien.
+Détail
+Retirer l'assignation
+Ajouter une touche
+Type
+Touche
+Enregistrement de macro
+Détecter la fenêtre (3 s)
+Mode de lancement
+Pas encore disponible dans cette application.
+Clic gauche (verrouillé)
+Répéter Défiler vers la gauche
+Embrayage De Sensibilité
+Bouton 5 De La Souris
+Bouton 4 De La Souris
+Répéter Défiler vers la droite
+Changer le mode défilement
+Défiler Niveaux De Sensibilité
+DÉSYNCHRONISATION
+Optimiseur d'état de la batterie
+Sensibilité (%)
+Propriétés du son
+NORMALISATION DU SON
+BOOST DES BASSES
+CLARTÉ VOCALE
+Amélioration de l'audio
+TEST DU MICRO
+Amélioration du micro
+Égaliseur du micro
+Surveillance du micro (effet local)
+Intensité haptique
+Contenu avec Razer Sensa HD intégré
+Profils haptiques pour les jeux
+Affichage de l'écran d'accueil
+Luminosité de l'écran OLED
+Délai d'affichage de l'écran d'accueil
+Réduire la luminosité de l'écran OLED
+Options de temporisation de l'écran
+Éteindre l'éclairage
+Économie d'énergie sans fil
+Modes d'accès rapide
+Écran d'accueil
+Économie d'énergie
+Titre Précédent
+Pavé
+Oublier les touches apprises du pavé ?
+Effets d'éclairage
+Le profil Global ne peut pas être supprimé.
+Vers la droite
+Vers la gauche
+Retirer les réglages du casque de ce profil
+(Pas d'économiseur d'écran)
+STÉRÉO
+PERSONNALISÉ
+ÉQUILIBRE JEU/CHAT
+Ouvrir les paramètres de son du système
+ÉLEVÉE
+Langue de l'écran
+Effets avancés
+Pas encore disponible sous Linux.
+JEUX ASSOCIÉS — PROFILS PAR APPLICATION
+Détection
+Sélectionne un programme dans la liste.
+Clic de la molette
+Appuie sur cette touche du pavé…
+Appuie sur ce bouton de la souris…
+Précédent
+Respiration aléatoire
+Spectre (couleur selon les fréquences)
+Densité
+Colore chaque LED sur laquelle on passe.
+Remplace la zone de LED de même couleur.
+Éteint chaque LED sur laquelle on passe.
+Envoi arrêté.
+Enregistré et appliqué aux appareils.
+Nouveau profil
+Dupliquer le profil
+Renommer le profil…
+Disposer les appareils automatiquement
+Aucun appareil détecté.
+Le profil Global ne peut pas être renommé.
+Il faut garder au moins un profil.
+Nom vide ou déjà utilisé.
+Vers l'extérieur / de gauche à droite
+Vers l'intérieur / de droite à gauche
+Début
+À des moments aléatoires
+Sur toute touche appuyée
+Après
+Désactivé
+Périphérique de lecture par défaut
+Une fois
+Répéter tant que la touche est tenue
+Basculer marche / arrêt
+éveillé
+connecté
+déconnecté
+non indiqué
+via le récepteur
+à l'instant
+Rapprochez l'appareil du dongle HyperSpeed
+DÉSYNCHRONISER
+Allumez l'appareil et rapprochez-le du dongle.
+INFORMATIONS MULTIMÉDIA
+TAILLE DE LA POLICE
+SENS DE DÉFILEMENT
+MOYENNE SUPÉRIEURE
+CONTRÔLÉ
+ÉQUILIBRÉE
+Audio en haptique : profil personnalisé
+ENREGISTRER ET FERMER
+Statut du casque
+Informations sur le système
+Bannière
+% DU CPU
+TEMPÉRATURE DU CPU
+% DU GPU
+TEMPÉRATURE DU GPU
+MÉMOIRE
+BATTERIE DU CASQUE
+Source d'entrée
+Effet local du micro
+Équilibre chat
+Luminosité de l'éclairage
+Activer/désactiver la surveillance du micro
+PAR DÉFAUT
+↻  DANS LE SENS HORAIRE
+↺  DANS LE SENS ANTIHORAIRE
+Couper/Rétablir le son
+MODES ACCÈS RAPIDE
+MAINTENIR APPUYÉ (2 SEC.)
+MAINTENIR APPUYÉ (5 SEC.)
+Activer le mode synchronisation.
+INTERVALLE ENTRE LES DIAPOSITIVES (s)
+AFFICHAGE DE LA TEMPÉRATURE
+FORMAT DE LA DATE
+Émoticône
+Importer les aperçus
+Choisis un modèle d'origine du casque.
+PÉRIPHÉRIQUES INTERCEPTÉS
+TOUCHE MULTIMÉDIA
+Tous les boutons
+ASSIGNÉE
+Appui + relâchement
+Relâchement
+Désactivée
+Remapper vers une touche
+Lancer une macro
+Désactiver la touche
+● Enregistrer
+Crée ou sélectionne d'abord une macro.
+L'inclinaison de la molette n'est pas encore assignable sous Linux.
+La rotation de la molette n'est pas encore assignable sur la souris.
+« Profil suivant » est géré par la souris elle-même.
+« Changer le mode défilement » est géré par la souris elle-même.
+« Défiler niveaux de sensibilité » est géré par la souris elle-même.
+Clique sur une touche pour la reprogrammer ; contour vert = assignée.
+Clique sur une touche du pavé pour la reprogrammer (la première fois, appuie sur la touche physique pour que l'application l'apprenne) ; contour vert = assignée.
+Clique sur un bouton pour le reprogrammer. Molette, inclinaison, DPI et profil sont gérés par la souris elle-même.
+L'éclairage du tapis n'est pas encore disponible.
+Synchronisation HyperSpeed pour plusieurs appareils
+Synchronisé avec <b>{}</b> — {} — batterie : {}
+Amplifie les sons faibles tels que les pas et les dialogues à voix basse.
+Améliore les sons basse fréquence de votre appareil.
+Améliore la qualité audio pour des discussions claires et facilement compréhensibles.
+Remarque : les niveaux de basse seront réduits.
+Amélioration de l'audio enregistrée dans l'application (pas encore envoyée au casque).
+La Normalisation du volume garantit des niveaux de sortie audio constants en réduisant les bruits forts soudains et en augmentant les sons plus doux.
+La Clarté vocale isole et augmente le volume de la plage vocale pour le micro.
+L'annulation active du bruit du micro utilise un microphone discret pour éliminer le bruit environnant et assurer des communications claires comme de l'eau de roche.
+Contrôler le seuil de l'entrée microphone. Un seuil plus bas permettra d'enregistrer plus de sons.
+Pas encore géré : utilise les paramètres de son du système pour tester le micro.
+Micro : volume et coupure appliqués au système ; le reste est enregistré dans l'application (pas encore envoyé au casque).
+Profil haptique enregistré dans l'application (pas encore envoyé au casque).
+Éclairage enregistré dans l'application (pas encore envoyé au casque).
+Mode audio enregistré dans l'application (pas encore envoyé au casque).
+Équilibre jeu/chat enregistré dans l'application (pas encore envoyé au casque).
+Bouton du casque : enregistré (pas encore envoyé au casque).
+Maintiens cette touche pour utiliser la couche Hypershift. Elle n'est interceptée que si la couche contient au moins une assignation.
+Le clic gauche ne peut pas être modifié, pour éviter de perdre le clic par erreur.
+Crée un profil lié à un programme : il s'active tout seul quand tu l'utilises.
+Supprimer le profil « {} » ?
+Utilisez l'utilitaire de synchronisation pour plusieurs appareils pour synchroniser votre appareil.
+Lorsque le pourcentage défini est atteint, le tapis de souris arrête de charger l'appareil.
+Aucun appareil appairé au récepteur pour le moment.
+L'éclairage suit le son de l'ordinateur (volume et fréquences).
+Razer Kraken V4 Pro — éclairage pas encore disponible
+Le Visualizer a besoin de « parec » (paquet pulseaudio-utils) pour lire le son de l'ordinateur.
+Sélectionnez un préréglage audio ou personnalisez-en un selon vos préférences.
+Votre égaliseur audio préféré se charge automatiquement lorsqu'un jeu est en tête de liste. Les profils par application se règlent dans l'onglet « Jeux associés ».
+À activer pour tester les paramètres audio du micro
+Écoutez votre microphone directement par le biais de votre casque sans aucune amplification.
+Lorsque cette option est activée, le microphone reste actif et l'appareil ne passe pas en mode Économie d'énergie sans fil.
+Permet de régler la force de l'haptique de l'appareil.
+Installez l'application Razer Chroma pour personnaliser davantage votre expérience haptique avec le module haptique Sensa HD.
+Sélectionnez la façon dont Haptiques HD Razer Sensa convertit l'audio en haptique en utilisant des préréglages ou en personnalisant les vôtres.
+Votre profil Audio en haptique préféré se chargera automatiquement lorsqu'un jeu sera au premier plan. Les profils par application se règlent dans l'onglet « Jeux associés ».
+Personnalisez l'affichage de l'écran d'accueil qui apparaît après une période d'inactivité. Les images et animations personnelles ne sont pas encore gérées : seuls les modèles d'origine sont proposés.
+Cette fonction s'applique à l'ensemble de l'écran OLED.
+La mise à jour de la langue de l'écran OLED peut prendre jusqu'à 5 minutes. Assurez-vous que votre appareil est connecté et ne touchez pas au casque pendant ce temps.
+Personnalisez le délai (secondes) avant l'affichage de l'écran d'accueil.
+Réduire la luminosité de l'écran OLED après (minutes) d'inactivité.
+Réglez l'économiseur d'écran qui apparaîtra lorsque l'écran OLED s'estompera.
+Langue envoyée. Si l'écran affiche encore l'ancienne langue, éteins puis rallume le casque.
+Échec : {}. Relance l'envoi (ou reviens à l'anglais d'origine).
+L'appareil s'éteint après (minutes) d'inactivité lorsqu'il fonctionne sur batterie.
+{} : envoyé au casque.
+Une émoticône est déjà en cours d'envoi, patiente quelques secondes.
+Émoticône : échec : {}
+Réglages du casque retirés du profil « {} ».
+« {} » est indisponible : python-evdev est manquant ({}). Installe-le (paquet python3-evdev) puis relance l'application.
+Alt + Tab et Alt + F4 ne sont pas encore disponibles.
+Le pavé envoie des touches normales : l'application doit savoir laquelle correspond à chaque position. Clique une position pour l'apprendre, ou apprends-les toutes d'un coup.
+La molette (défilement et clic) se règle dans le panneau de droite ; ces actions n'ont pas besoin d'apprentissage.
+Le remappage est indisponible : python-evdev est manquant ({}). Installe-le puis relance l'application.
+L'éclairage du tapis n'est pas encore disponible dans cette application.
+Réglage indisponible : {}
+Échec : {}
+Titre du morceau non envoyé : {}
+Compteur audio envoyé au casque avec vos options (informations multimédia, position, visualiseur, style).
+Sauvegarde de l'éclairage impossible : {}
+OpenRazer n'expose aucun réglage d'éclairage pour cet appareil.
+Informations système non envoyées : {}
+tapis (seuls « Statique » et « Éteint » sont disponibles)
+Ce programme n'a pas de classe de fenêtre connue : renseigne-la dans l'onglet « Jeux associés » pour que le profil s'active.
+Les assignations de chaque appareil se règlent dans son onglet, avec ce profil sélectionné : il s'active tout seul quand le programme est au premier plan.
+Aucune fenêtre détectée (voir les outils requis dans le README : sous GNOME Wayland, l'extension « Window Calls » est nécessaire).
+Choisis le programme : le profil s'activera tout seul quand il sera au premier plan.
+— aucune méthode disponible : seul le profil Global s'applique.
+(nécessite l'extension de détection : « Window Calls » ou celle de Lumen Control)
+Appuie sur la touche physique du pavé qui correspond à la position demandée. Le démon de remappage est arrêté pendant l'apprentissage, puis relancé.
+Appuie sur le bouton physique demandé (de l'avant vers l'arrière de la souris). Le démon de remappage est arrêté pendant la détection, puis relancé.
+{} est déjà utilisé(e) par « {} ». Appuie sur un autre bouton.
+Aucune souris lisible : vérifie que tu es dans le groupe « input » (déconnexion/reconnexion après l'installation).
+OpenRazer est inaccessible ({}). Le démon openrazer-daemon est-il lancé ?
+Appliqué: {}
+Clic ou rectangle pour choisir des LED (Maj : ajouter). La couleur choisie s'applique à la sélection.
+Glisse un appareil pour le placer où tu veux (le fond se déplace aussi).
+Les effets et couleurs ne sont envoyés aux appareils que quand tu cliques sur ENREGISTRER.
+{} LED sélectionnée(s)
+Il n'y a qu'une couche Statique : elle porte les couleurs peintes LED par LED.
+Début et fin : pas encore actifs (l'effet joue en continu).
+Enregistré. Le Visualizer est en cours : il s'applique à son arrêt.
+Les appareils pris en charge fonctionneront comme un écran audio-réactif lors de la lecture de musique ou d'autres contenus multimédias.
+Pas encore disponible : le Visualizer suit tout le son de l'ordinateur.
+Visualizer en cours : les appareils suivent le son.
+Le Visualizer a besoin de « parec » (paquet pulseaudio-utils) pour lire le son.
+Assurez-vous que l'appareil est réglé sur le mode HyperSpeed (2,4 G)
+Assurez-vous que l'appareil n'est pas connecté via USB
+Retirez le dongle du périphérique s'il est connecté au système.
+Maintenez n'importe quelle touche enfoncée sur l'appareil afin qu'il soit détectable.
+Associe deux appareils compatibles avec un seul Razer HyperPolling Wireless Dongle, et garde ton poste de combat propre et sans câble.
+Recherche en cours (environ 10 s)… Les appareils déjà jumelés se déconnectent un instant.
+Assure-toi que ces conditions sont remplies lors du jumelage :
+Aucun appareil trouvé. Vérifie les conditions ci-dessus et réessaie (clavier : mode 2,4 G, puis maintiens une touche enfoncée pendant la recherche).
+Affiche le titre de la piste et le nom de l'artiste de la musique ou du contenu multimédia en cours de lecture.
+Affiche des formes d'ondes sensibles à l'audio lors de la lecture de musique ou de contenu multimédia.
+Astuce : utilisez une taille de police plus petite ou modifiez le type de police pour afficher plus de texte.
+Profil profond, axé sur les basses, avec une réponse semblable à celle d'un caisson de basse. Conçu pour renforcer la présence des basses par des sensations physiques.
+La voix déclenche rarement les haptiques (y compris dans le chat du jeu).
+Profil équilibré avec immersion. Optimisé pour avoir une réponse en douceur pour les scènes légères, et des réponses fortes pour les événements de haute intensité.
+La voix peut déclencher légèrement les haptiques (y compris dans le chat du jeu).
+Profil réactif optimisant l'immersion et la conscience spatiale. Les événements chargés d'action paraîtront plus vivants et plus présents.
+La voix peut souvent déclencher les haptiques (y compris dans le chat du jeu).
+Effacement de la langue précédente (environ 10 secondes)…
+Veuillez patienter pendant la mise à jour de l'écran de votre appareil.
+Laissez votre appareil connecté et Lumen Control en cours d'exécution pendant la mise à jour.
+Un clic sur la molette fait défiler les modes actifs. Avec le volume seul, il coupe le son.
+Passer d'une source audio à l'autre : 2,4 GHz > Bluetooth > Sources mixtes.
+Activer ou désactiver le mode Gaming Bluetooth (audio à faible latence).
+Le choix est gardé dans l'application. L'envoi de cette fonction au casque n'est pas encore géré : le casque garde sa fonction actuelle.
+Les cases choisies (les cases vides restent vides) et l'intervalle sont envoyés au casque. Synapse n'envoie rien au casque pour l'unité et les formats : ils sont gardés ici.
+INFORMATIONS SUR LE SYSTÈME  (clique une donnée pour l'ajouter à la première place libre)
+Importer les aperçus depuis une capture de Synapse…
+Aucune vignette reconnue : fais une capture de toute la fenêtre de Synapse, sans zoom.
+Le démon intercepte les claviers/souris dont le nom contient l'un de ces mots (séparés par des virgules) :
+Mise à jour en cours (mot de passe demandé, quelques minutes)…
+OpenRazer n'est pas installé. Sans lui, l'éclairage, le DPI et la batterie sont indisponibles.
+Installation automatique disponible seulement avec apt (Ubuntu/Debian). Sinon, suis les instructions sur openrazer.github.io.
+● Démon actif — fenêtre : {} — profils actifs : {} — {} périphérique(s) intercepté(s)
+○ Démon de remappage arrêté — lance « lumen-remap » dans un terminal (ou active-le au démarrage). Les réglages sont quand même enregistrés.
+{} assignation(s) de touche utilisant cette macro seront supprimées.
+{} événement(s)
+Supprimer la macro « {} » ?{}
+Aucune fenêtre détectée (voir les outils requis dans le README).
+Gauche
+Droite
+Base de casque
+Accessoire
+Couche
+Haut​
+Bas​
+Spectre (arc-en-ciel)
+Étoiles
+Basses (pulsation)
+Volume (couleur choisie)
+Cycle de spectre
+Compteur audio
+Influence de l'environnement
+Animation
+Image
+Appui (maintenir)
+Dynamique
+Portail vocal
+Annulation du bruit du micro
+Normalisation du volume
+Choisir une couleur
+Nom de la copie :
+Profils de jeu
+Démarrage…
+Pavé Tartarus
+Apprends d'abord cette touche du pavé.
+Mixeur de volume
+Plus de chat
+Plus de jeu
+Renommer le profil
+Renommer la couche
+Arrêter l'effet
+(verrouillé)
+Rechercher des appareils
+Personnelle (de Synapse)
+Position de l'image
+Type de police
+{} caractère(s)
+Batterie de l'ordinateur portable
+Bouton de commande
+Format de l'heure
+Choisir une animation
+Ton texte…
+Capture de Synapse
+Numéro de la première vignette
+Émoticône : envoyée au casque.
+Émoticône animée : envoi au casque (environ 2 minutes, ne touche pas au boîtier)…
+Émoticône : envoi au casque (une dizaine de secondes)…
+Règle le volume de la sortie audio par défaut du système (pas seulement les enceintes).
+Aucun outil audio trouvé (wpctl ou pactl) : le volume ne peut pas être réglé ici.
+Aucun appareil synchronisé (ou tapis non lisible). Utilise l'utilitaire de synchronisation.
+état inconnu
+Profils d'éclairage :
+Détection de la fenêtre active : {}
+Terminé.
+Application de la langue…
+Préparation de l'écran…
+Ne touche pas au casque pendant l'envoi (environ 5 minutes).
+Nom de la macro :
+Durée (ms) :
+Touche de destination invalide.
+Crée d'abord une macro (onglet Macro).
+{} événement
+La mise à jour a échoué ou a été annulée.
+Version installée : <b>{}</b>  —  à jour
+Version installée : <b>{}</b>
+Étage de DPI {} activé.
+Fréquence : {} Hz.
+Luminosité : {} %.
+Limite enregistrée dans le tapis : {} % (activée).
+Limite enregistrée dans le tapis : {} % (désactivée).
+Les effets rapides sont des préréglages qui peuvent être enregistrés dans le profil d'un appareil. Les effets d'éclairage du casque sont enregistrés dans l'application mais pas encore envoyés au casque.
+Désynchronisation de {}…
+Lecture des appareils impossible : {}
+{} aperçu(s) enregistré(s) dans {}.
+Synchronisé avec <b>{}</b>
+Nouveau profil d'éclairage « {} »
+Supprimer « {} » (éclairage et profil d'appareil) ?
+{} désynchronisé.
+{} est toujours jumelé.
+{} : envoyé, mais le casque n'a pas confirmé.
+Fenêtre détectée : {}
+Titre : {}
+Aucune fenêtre détectée. Sous GNOME Wayland, installe l'extension « Window Calls » ; sous X11, le paquet x11-utils (xprop).
+Combinaison de touches
+Appuie sur la touche ou le bouton de souris…
+Enregistrement en cours : tape ta séquence dans cette fenêtre,
+puis clique sur « Terminer ».
+Profil Global : toujours actif ; les profils d'application s'ajoutent par-dessus et gagnent en cas de conflit.
+Ce profil s'active quand la fenêtre au premier plan correspond. Un profil sans application ni titre ne s'active jamais.
+Une macro se lie à une touche ou à un bouton de souris depuis la page d'un appareil (clique sur la touche → « Lancer une macro »). L'enregistrement capte les touches tapées dans la fenêtre d'enregistrement.
+Dans Synapse, ouvre la fenêtre « Personnaliser {} » et fais une capture d'écran de cette fenêtre (les vignettes doivent être entières). Si la liste défile, fais une deuxième capture après avoir défilé.
+Choisis ensuite le fichier.
+{} vignettes reconnues. Quel est le numéro de la première (en haut à gauche) sur cette capture ? (1 si la liste est tout en haut)
+OpenRazer est un projet communautaire, libre (GPLv2), qui n'est pas affilié à Razer Inc.
+• Luca Weiss (z3ntu) — responsable du projet
+• Terry Cain — créateur du démon et des pilotes d'origine
+• L'équipe OpenRazer et tous les contributeurs et testeurs.
+La liste complète des contributeurs se trouve sur GitHub.
+OpenRazer est installé / à jour. Reconnecte-toi ou redémarre si c'est une première installation.
+Mettre l'écran du casque {} ?
+L'envoi dure environ 5 minutes. Ne débranche pas et n'éteins pas le casque pendant ce temps.
+en français
+en anglais (d'origine)
+en chinois
+Ta souris a trois boutons sur le côté. Si un bouton ne correspond pas au bon dessin, clique « Détecter » puis appuie sur chaque bouton, de l'avant vers l'arrière. Un bouton qui ne réagit pas à la détection n'envoie aucun événement (par ex. l'embrayage de sensibilité, géré par la souris) : il ne peut pas être remappé ici.
+Envoi de la langue : {} %
+Synchronisation automatique facile
+Profil audio en haptique
+Installer Razer Chroma
+en veille
+actif
+inconnu
+inconnue
+donnée ancienne
+vue {}
+lue {}
+il y a {} {}
+heure
+heures
+minute
+minutes
+seconde
+secondes
+jour
+jours
+semaine
+semaines
+Version installée : <b>{}</b>{}
+—  à jour
+—  version disponible : <b>{}</b>
+Limite enregistrée dans le tapis : {} % ({}).
+Sur la base du : préréglage {}
+Studio : détection impossible — {}: {} — {}
+Les couleurs et les effets du casque se règlent dans l'onglet Chroma, avec les autres appareils.
+Pour que les profils par application détectent le programme que tu utilises, une extension GNOME vient d'être installée.
+Déconnecte-toi puis reconnecte-toi une seule fois pour l'activer (obligatoire sous Wayland).
+Embrayage de sensibilité : la souris le gère elle-même ; pour lui assigner une touche, indique ici le DPI de l'embrayage (celui réglé dans Synapse, 400 par défaut).
+Appliqué :
+○ Remappage arrêté — activer
+Visualizer arrêté : {}
+LED par paires : la même LED des deux écouteurs change ensemble
+les deux enceintes reçoivent les mêmes LED
+une seule couleur pour tout l'appareil
+via le tapis
+Mise à jour d'OpenRazer en cours (quelques minutes)…
+Un terminal s'est ouvert : tape ton mot de passe dedans (il ne s'affiche pas pendant la saisie).
+Pas de fenêtre de mot de passe ? Ferme cette fenêtre et tape dans un terminal :
+Trouvé mais jumelage sans réponse : {}
+Appareil déjà synchronisé : {}
+interface du tapis introuvable (/dev/hidraw)
+réponse inattendue du tapis (état {})
+le tapis n'a pas confirmé (état {})
+échange avec le tapis refusé : {}
+interface du casque introuvable (/dev/hidraw) : casque éteint, ou pris par la machine virtuelle ?
+interface du casque introuvable (/dev/hidraw)
+accès refusé à {} (règle udev du casque manquante : relance l'installateur)
+écriture refusée : {}
+Impossible d'écrire l'extension : {}
+Vérifie ensuite avec « Tester la détection » dans l'onglet Jeux associés.
+le casque n'a pas accepté le début de l'envoi
+le casque n'a pas répondu à l'en-tête de la langue
+le casque a cessé de répondre au paquet {} sur {}
+Module 'openrazer' introuvable : installe OpenRazer (openrazer.github.io) pour l'éclairage, le DPI et la batterie.
+image incomplète : {} accusés sur {}
+transfert annulé
+le casque n'a pas répondu au début du transfert de l'image
+boîtier Kraken introuvable (/dev/hidraw)
+accès au boîtier Kraken refusé : {}
+tapis introuvable (aucun hidraw)
+Envoi impossible — {} : {}
+Envoi en cours : {} images ({}).
+casque : rapports écrits sur {}
+réponse du tapis {}
+B A N N I È R E
+Basse
+Moyen
+Équilibre jeu/chat
+Profil haptique
+gauche
+droite
+G
+D
+JEU
+FILM
+MUSIQUE
+{} application(s)
+ex. firefox, steam_app_1234
+(optionnel) ex. YouTube
+ex. firefox, code, steam_app_1234
+ex. KEY_LEFTCTRL+KEY_C
+Détection de la fenêtre active : {} — aucune méthode disponible : seul le profil Global s'applique.
+PLAGE D'ENTRÉE AUDIO  — Min. (Hz) 20   Max. (Hz)
+choisir…
+Orbe
+Logo Razer

@@ -1,0 +1,635 @@
+Macro
+Mga macro
+Mga kaugnay na laro
+Mga natukoy na device
+Mga peripheral
+Mga setting
+Mga kredito
+Wika
+I-customize
+Performance
+Ilaw
+Power
+Tunog
+Pagpapahusay
+Mikropono
+Haptics
+OLED display
+Equalizer
+Mga epekto
+Studio
+Standard
+Profile
+Bagong profile…
+I-duplicate ang profile…
+Burahin ang profile
+Pamahalaan ang mga profile bawat app…
+Iugnay sa isang programa…
+Profile ng ilaw
+Wala (huwag baguhin ang ilaw)
+Pangalan ng profile:
+Umiiral na ang pangalang ito.
+Mga profile bawat app
+Gamitin ang profile na ito
+Gumawa ng profile para sa app na ito
+Application
+Programa
+Maghanap ng app…
+I-save
+Kanselahin
+Ilapat
+Burahin
+Palitan ang pangalan
+I-duplicate
+I-reset
+I-refresh
+Simulan
+Ihinto
+Patayin
+Lumabas
+Buksan ang Lumen Control
+Idagdag
+I-clear
+Baguhin
+Tapos na
+I-pause
+Keyboard
+Mouse
+Keypad
+Mouse pad
+Headset
+Mga speaker
+Baterya
+Liwanag
+Volume
+Kaliwang click
+Kanang click
+Click ng gulong
+Mag-scroll pataas
+Mag-scroll pababa
+Susunod na profile
+Gaming mode
+Kapag naka-on ang Gaming mode:
+I-disable ang Windows key
+I-disable ang Menu key
+I-disable ang Alt + Tab
+I-disable ang Alt + F4
+Mga default na halaga
+Sensitivity (DPI)
+Polling rate
+Nagcha-charge
+Gumagamit ng baterya
+Mikropono
+Audio equalizer
+Screensaver
+Wika ng OLED display
+Pag-sync
+Walang natukoy na device
+Mga side button
+Orihinal na key
+Bagong macro
+Epekto
+Kulay
+Direksyon
+Mode
+Bilis
+Tagal
+Static
+Paghinga
+Siklo ng kulay
+Alon
+Pabilog
+Apoy
+Reactive
+Along maliit
+Tubig-pagtaas
+Random
+Pula
+Berde
+Asul
+Patay
+Mainit
+Malamig
+Mabagal
+Mabilis
+Mababa
+Mataas
+Mga layer ng epekto
+Magdagdag ng epekto
+Pagpili
+Lapis
+Punan
+Ilipat
+Pambura
+Piliin lahat
+Walang napili
+Patayin lahat
+I-undo (Ctrl+Z)
+I-redo (Ctrl+Y)
+I-fit
+Mga katangian
+Preview
+Visualization
+Background
+Reactive na background
+Pagbaba
+Sukat
+Mga pattern
+Mga device
+Piliin ang mga kinauukulang device.
+Walang layer
+Punan ang lahat ng napiling kulay
+Wika ng app
+Sundin ang wika ng system
+Wika ng system:
+Kung hindi available ang wika ng system, French ang gagamitin.
+Pangkalahatan
+Ipakita ang listahan ng mga button
+(wala)
+Itakda
+Tuklasin ang mga side button
+Alamin ang lahat ng key
+Kalimutan ang pagkatuto
+Ilapat ang ilaw na ito sa lahat ng device
+Hindi available ang antas ng baterya.
+Buksan ang utility ng pag-sync
+Dalas ng polling:
+Natigil ang Visualizer.
+Tumatakbo ang Visualizer…
+Pumili ng kahit isang device.
+Ipadala sa headset
+Audio patungong haptic (ang device na ito)
+Pumili ng wika
+Kapag nakapatay ang screen
+Kapag walang aktibidad sa loob ng (minuto)
+Walang Razer device na natukoy ng OpenRazer.
+Mga setting: mga na-intercept na device, OpenRazer
+● Aktibo ang remapping — i-disable
+I-click ang gustong window…
+Ibang bukas na programa (3 s)…
+Iugnay sa isang programa
+Subukan ang pagtuklas (3 s)
+I-install ang GNOME detection extension
+Mga naka-install na application
+Na-activate na profile
+Naglalaman ang class / app_id ng
+Naglalaman ang pamagat ng window ng
+Lumipat sa ibang window…
+Pagkatuto ng mga key ng pad
+Pagtuklas ng mga side button
+I-enable muli ang effect
+Mga profile at layout
+Hindi pa available
+Mabilis na pagpili  ▾
+Burahin ang napiling layer
+Itigil ang pagpapadala sa mga device
+I-reset ang layer
+Auto (awtomatikong gain)
+I-enable para sa mga napiling application
+Pag-sync para sa maraming device
+Piliin ang iyong compatible na device:
+✔ Naka-sync
+Nabigo:
+Na-pair:
+I-customize ang audio counter
+I-reset sa mga default na halaga
+I-customize ang banner
+Itaas
+Pumili ng emoticon
+Maghanap
+Walang tugmang emoticon.
+I-customize batay sa
+Update ng home screen
+Kasalukuyang nag-a-update...
+Kasalukuyang kinakansela...
+Baguhin ang sound equalizer
+I-customize ang impormasyon ng system
+Pumili ng larawan
+Hindi mabasa ang larawang ito.
+Website ng OpenRazer
+Tingnan ang lahat ng contributor (GitHub)
+I-install ang OpenRazer
+I-update ang OpenRazer
+Walang nakatalagang key.
+Kunin
+Pindutin ang key
+Pagtatalaga ng key
+Orihinal na key / button
+Aksyon
+Wala nang gagawin ang key.
+Detalye
+Alisin ang pagtatalaga
+Magdagdag ng key
+Uri
+Key
+Pag-record ng macro
+Tuklasin ang window (3 s)
+Mode ng paglulunsad
+Hindi pa available sa application na ito.
+Kaliwang click (naka-lock)
+Ulitin ang pag-scroll pakaliwa
+Sensitivity clutch
+Mouse button 5
+Mouse button 4
+Ulitin ang pag-scroll pakanan
+Baguhin ang scroll mode
+Ikutin ang mga antas ng sensitivity
+Pagkansela ng pag-sync
+Optimizer ng estado ng baterya
+Sensitivity (%)
+Mga katangian ng tunog
+Normalisasyon ng tunog
+Bass boost
+Linaw ng boses
+Pagpapahusay ng audio
+Pagsubok ng mikropono
+Pagpapahusay ng mikropono
+Equalizer ng mikropono
+Pagmo-monitor ng mikropono (lokal na epekto)
+Lakas ng haptic
+Nilalaman na may built-in na Razer Sensa HD
+Mga haptic profile para sa mga laro
+Display ng home screen
+Liwanag ng OLED screen
+Tagal ng pagpapakita ng home screen
+Bawasan ang liwanag ng OLED screen
+Mga opsyon sa screen timeout
+Patayin ang ilaw
+Wireless na pagtitipid ng enerhiya
+Mga mode ng mabilis na access
+Home screen
+Pagtitipid ng enerhiya
+Nakaraang track
+Pad
+Kalimutan ang mga natutunang key ng pad?
+Mga epekto ng ilaw
+Hindi maaaring burahin ang profile na Global.
+Pakanan
+Pakaliwa
+Alisin ang mga setting ng headset sa profile na ito
+(Walang screensaver)
+Stereo
+Custom
+Balanse ng laro/chat
+Buksan ang mga setting ng tunog ng system
+Mataas
+Wika ng screen
+Mga advanced na epekto
+Hindi pa available sa Linux.
+Mga nauugnay na laro — mga profile kada application
+Pagtuklas
+Pumili ng programa mula sa listahan.
+Click ng wheel
+Pindutin ang key na ito ng pad…
+Pindutin ang button na ito ng mouse…
+Nakaraan
+Random na paghinga
+Spectrum (kulay ayon sa mga frequency)
+Densidad
+Kinukulayan ang bawat LED na daraanan mo.
+Pinapalitan ang lugar ng LED na may parehong kulay.
+Pinapatay ang bawat LED na daraanan mo.
+Huminto ang pagpapadala.
+Na-save at nailapat sa mga device.
+Bagong profile
+I-duplicate ang profile
+Palitan ang pangalan ng profile…
+Ayusin nang awtomatiko ang mga device
+Walang natukoy na device.
+Hindi mapapalitan ang pangalan ng profile na Global.
+Dapat magtira ng kahit isang profile.
+Walang laman ang pangalan o ginagamit na.
+Palabas / mula kaliwa pakanan
+Papasok / mula kanan pakaliwa
+Simula
+Sa mga random na oras
+Sa bawat key na pinindot
+Pagkatapos
+Naka-disable
+Default na playback device
+Isang beses
+Ulitin habang hawak ang key
+I-toggle ang bukas / patay
+gising
+nakakonekta
+hindi nakakonekta
+hindi tinukoy
+sa pamamagitan ng receiver
+ngayon lang
+Ilapit ang device sa HyperSpeed dongle
+Kanselahin ang pag-sync
+I-on ang device at ilapit ito sa dongle.
+Impormasyon ng media
+Laki ng font
+Direksyon ng pag-scroll
+Itaas na katamtaman
+Kontrolado
+Balanse
+Audio patungong haptic: custom na profile
+I-save at isara
+Katayuan ng headset
+Impormasyon ng system
+Banner
+% ng CPU
+Temperatura ng CPU
+% ng GPU
+Temperatura ng GPU
+Memorya
+Baterya ng headset
+Pinagmulan ng input
+Lokal na epekto ng mikropono
+Balanse ng chat
+Liwanag ng ilaw
+I-enable/i-disable ang pagmo-monitor ng mikropono
+Default
+↻  Pakanan na pag-ikot
+↺  Pakaliwang pag-ikot
+I-mute/I-unmute ang tunog
+Mga mode ng mabilis na access
+Pindutin nang matagal (2 s)
+Pindutin nang matagal (5 s)
+I-activate ang sync mode.
+Pagitan ng mga slide (s)
+Display ng temperatura
+Format ng petsa
+Emoji
+I-import ang mga preview
+Pumili ng orihinal na modelo ng headset.
+Mga na-intercept na device
+Media key
+Lahat ng button
+Nakatalaga
+Pindot + bitaw
+Bitaw
+Naka-disable
+I-remap sa isang key
+Magpatakbo ng macro
+I-disable ang key
+● I-record
+Gumawa o pumili muna ng macro.
+Hindi pa maitatalaga ang pagtagilid ng gulong sa Linux.
+Hindi pa maitatalaga ang pag-ikot ng gulong sa mouse.
+Ang "Susunod na profile" ay pinamamahalaan ng mismong mouse.
+Ang "Palitan ang scroll mode" ay pinamamahalaan ng mismong mouse.
+Ang "Paikutin ang mga antas ng sensitivity" ay pinamamahalaan ng mismong mouse.
+I-click ang isang key para i-reprogram ito; berdeng balangkas = nakatalaga.
+I-click ang isang key ng pad para i-reprogram ito (sa unang beses, pindutin ang pisikal na key para matutunan ito ng app); berdeng balangkas = nakatalaga.
+I-click ang isang button para i-reprogram ito. Ang gulong, pagtagilid, DPI at profile ay pinamamahalaan ng mismong mouse.
+Hindi pa available ang ilaw ng mousepad.
+HyperSpeed sync para sa maraming device
+Naka-sync sa <b>{}</b> — {} — baterya: {}
+Pinalalakas ang maliliit na tunog tulad ng yabag o bulong.
+Pinapabuti ang mga tunog na mababa ang frequency ng iyong device.
+Pinapabuti ang kalidad ng tunog para malinaw at madaling maintindihan ang mga usapan.
+Tandaan: bababa ang antas ng bass.
+Naka-save sa app ang pagpapahusay ng audio (hindi pa naipapadala sa headset).
+Pinananatili ng volume normalization ang pare-parehong antas ng output sa pamamagitan ng pagbabawas ng biglaang malalakas na tunog at pagtataas ng mahihina.
+Inihihiwalay ng voice clarity ang saklaw ng boses ng iyong mikropono at pinalalakas ang volume nito.
+Gumagamit ang active noise cancellation ng mikropono ng hiwalay na mikropono para alisin ang ingay sa paligid at magbigay ng napakalinaw na komunikasyon.
+I-adjust ang threshold ng input ng mikropono. Mas maraming tunog ang marerekord kapag mas mababa ang threshold.
+Hindi pa suportado: gamitin ang mga setting ng tunog ng system para subukan ang mikropono.
+Mikropono: nailapat sa system ang volume at mute; ang iba ay naka-save sa app (hindi pa naipapadala sa headset).
+Naka-save sa app ang haptic profile (hindi pa naipapadala sa headset).
+Naka-save sa app ang ilaw (hindi pa naipapadala sa headset).
+Naka-save sa app ang audio mode (hindi pa naipapadala sa headset).
+Naka-save sa app ang balanse ng laro/chat (hindi pa naipapadala sa headset).
+Button ng headset: naka-save (hindi pa naipapadala sa headset).
+Pindutin nang matagal ang key na ito para magamit ang Hypershift layer. Ito ay sasaluhin lamang kung may kahit isang pagtatalaga ang layer.
+Hindi mababago ang kaliwang click para hindi ka aksidenteng mawalan ng click.
+Gumawa ng profile na naka-link sa isang program: kusa itong aaktibo kapag ginamit mo ang program na iyon.
+Tanggalin ang profile na "{}"?
+Gamitin ang multi-device sync utility para i-sync ang device.
+Kapag naabot ang itinakdang porsyento, ihihinto ng mousepad ang pag-charge sa device.
+Wala ngayong device na naka-pair sa receiver.
+Sinusundan ng ilaw ang tunog ng computer (volume at mga frequency).
+Razer Kraken V4 Pro — hindi pa available ang ilaw
+Kailangan ng Visualizer ang "parec" (package na pulseaudio-utils) para mabasa ang tunog ng computer.
+Pumili ng audio preset o i-customize ayon sa gusto mo.
+Awtomatikong nilo-load ang paborito mong audio equalizer kapag nasa itaas ng listahan ang laro. Itinatakda ang mga profile bawat app sa tab na "Mga naka-link na laro".
+I-enable para subukan ang mga setting ng audio ng mikropono
+Pakinggan ang iyong mikropono nang direkta sa headset nang walang anumang amplification.
+Kapag naka-enable ang opsyong ito, mananatiling aktibo ang mikropono at hindi papasok ang device sa wireless power-saving mode.
+Hinahayaan kang i-adjust ang lakas ng haptic ng device.
+I-install ang Razer Chroma app para mas ma-customize ang haptic experience gamit ang Sensa HD haptic module.
+Piliin kung paano gagawing haptics ng Razer Sensa HD Haptics ang audio, gamit ang mga preset o custom na setting.
+Awtomatikong nilo-load ang paborito mong audio-to-haptic profile kapag nasa harapan ang laro. Itinatakda ang mga profile bawat app sa tab na "Mga naka-link na laro".
+I-customize ang home screen na lumalabas pagkatapos ng ilang sandaling walang aktibidad. Hindi pa suportado ang mga personal na larawan at animation: mga orihinal na template lamang ang available.
+Naaangkop ang feature na ito sa buong OLED screen.
+Maaaring abutin ng hanggang 5 minuto ang pag-update ng wika ng OLED screen. Tiyaking nakakonekta ang device at huwag hawakan ang headset sa panahong ito.
+I-customize ang pagkaantala (sa segundo) bago lumabas ang home screen.
+Bawasan ang liwanag ng OLED screen pagkatapos ng (minuto) na walang aktibidad.
+Itakda ang screensaver na lalabas kapag dumilim ang OLED screen.
+Naipadala na ang wika. Kung luma pa rin ang wikang ipinapakita ng screen, i-off at i-on muli ang headset.
+Nabigo: {}. Subukang ipadala muli (o bumalik sa orihinal na Ingles).
+Nagsasara ang device pagkatapos ng (minuto) na walang aktibidad kapag nasa baterya.
+{}: naipadala sa headset.
+Ipinapadala na ang emoji, maghintay ng ilang segundo.
+Emoji: nabigo: {}
+Inalis ang mga setting ng headset sa profile na "{}".
+Hindi available ang "{}": kulang ang python-evdev ({}). I-install ito (package na python3-evdev) at i-restart ang app.
+Hindi pa available ang Alt + Tab at Alt + F4.
+Nagpapadala ang pad ng mga karaniwang key: kailangang malaman ng app kung aling posisyon ang aling key. I-click ang isang posisyon para ituro ito, o ituro ang lahat nang sabay.
+Itinatakda ang gulong (scroll at click) sa kanang panel; hindi na kailangang ituro ang mga aksyong ito.
+Hindi available ang remapping: kulang ang python-evdev ({}). I-install ito at i-restart ang app.
+Hindi pa available sa app na ito ang ilaw ng mousepad.
+Hindi available ang setting: {}
+Nabigo: {}
+Hindi naipadala ang pamagat ng track: {}
+Naipadala sa headset ang audio counter kasama ang mga opsyon nito (impormasyon ng media, posisyon, visualizer, estilo).
+Hindi ma-save ang ilaw: {}
+Hindi nagbibigay ang OpenRazer ng mga setting ng ilaw para sa device na ito.
+Hindi naipadala ang impormasyon ng system: {}
+mousepad ("Static" at "Naka-off" lamang ang available)
+Walang kilalang window class ang program na ito: ilagay ito sa tab na "Mga naka-link na laro" para umaktibo ang profile.
+Itinatakda ang mga pagtatalaga ng bawat device sa sarili nitong tab habang napili ang profile na ito: kusa itong aaktibo kapag nasa harapan ang program.
+Walang natukoy na window (tingnan ang README para sa mga kinakailangang tool: sa GNOME Wayland kailangan ang extension na "Window Calls").
+Pumili ng program: kusang aaktibo ang profile kapag nasa harapan ito.
+— walang available na paraan: ang Global profile lamang ang nailalapat.
+(kailangan ng detection extension: "Window Calls" o ang sa Lumen Control)
+Pindutin ang pisikal na key ng pad na tumutugma sa hiniling na posisyon. Humihinto ang remapping daemon habang natututo, saka muling magsisimula.
+Pindutin ang hiniling na pisikal na button (mula harap hanggang likod ng mouse). Humihinto ang remapping daemon habang nagde-detect, saka muling magsisimula.
+Ginagamit na ng "{}" ang {}. Pumindot ng ibang button.
+Walang nababasang mouse: tiyaking kasama ka sa grupong "input" (mag-log out at mag-log in muli pagkatapos mag-install).
+Hindi maabot ang OpenRazer ({}). Tumatakbo ba ang openrazer-daemon daemon?
+Nailapat: {}
+Mag-click o mag-drag ng parihaba para pumili ng mga LED (Shift: magdagdag). Nalalapat sa napili ang piniling kulay.
+I-drag ang device saan mo gusto (sumasama ring gumalaw ang background).
+Ipinapadala lamang sa mga device ang mga effect at kulay kapag nag-click ka sa "I-SAVE".
+{} LED ang napili
+Isa lamang ang static layer: pinananatili nito ang mga kulay na ipininta mo bawat LED.
+Simula at wakas: hindi pa aktibo (tuloy-tuloy na nagpe-play ang effect).
+Na-save. Tumatakbo ang Visualizer: ilalapat kapag itinigil.
+Gagana ang mga suportadong device bilang display na tumutugon sa audio kapag nagpe-play ng musika o iba pang media.
+Hindi pa available: sinusundan ng Visualizer ang lahat ng tunog ng computer.
+Tumatakbo ang Visualizer: sinusundan ng mga device ang tunog.
+Kailangan ng Visualizer ang "parec" (package na pulseaudio-utils) para mabasa ang tunog.
+Tiyaking nasa HyperSpeed mode (2.4 G) ang device
+Tiyaking hindi nakakonekta ang device sa pamamagitan ng USB
+Tanggalin ang dongle sa device kung nakasaksak ito sa system.
+Pindutin nang matagal ang anumang key sa device para ma-detect ito.
+Mag-pair ng dalawang compatible na device sa isang Razer HyperPolling Wireless Dongle para manatiling maayos at walang kable ang iyong gaming space.
+Naghahanap (humigit-kumulang 10 seg)… Pansamantalang madidiskonekta ang mga device na naka-pair na.
+Kapag nagpa-pair, tiyaking natutugunan ang mga kondisyong ito:
+Hindi nahanap ang device. Suriin ang mga kondisyon sa itaas at subukang muli (keyboard: lumipat sa 2.4 G mode at pindutin nang matagal ang isang key habang naghahanap).
+Ipinapakita ang pamagat ng track at pangalan ng artist ng musika o media na pinapatugtog.
+Nagpapakita ng mga waveform na tumutugon sa audio habang nagpe-play ng musika o media.
+Tip: gumamit ng mas maliit na laki ng font o palitan ang uri ng font para mas maraming teksto ang maipakita.
+Profile na nakatuon sa malalim na bass na may tugong parang subwoofer. Dinisenyo para palakasin ang presensya ng bass sa pamamagitan ng pisikal na pakiramdam.
+Bihirang mag-trigger ng haptics ang boses (kasama ang game chat).
+Immersive at balanseng profile. Na-optimize para sa banayad na tugon sa mapayapang eksena at malakas sa mga matinding pangyayari.
+Maaaring bahagyang mag-trigger ng haptics ang boses (kasama ang game chat).
+Tumutugong profile na nag-o-optimize ng immersion at spatial awareness. Mas buhay at totoo ang pakiramdam ng mga pangyayaring puno ng aksyon.
+Maaaring madalas mag-trigger ng haptics ang boses (kasama ang game chat).
+Binubura ang nakaraang wika (humigit-kumulang 10 segundo)…
+Mangyaring maghintay habang ina-update ang screen ng iyong device.
+Panatilihing nakakonekta ang device at tumatakbo ang Lumen Control habang nag-a-update.
+Ang pag-click sa gulong ay nagpapalit-palit ng mga aktibong mode. Kung volume lang ang aktibo, magmu-mute ito.
+Pagpapalit ng audio source: 2.4 GHz > Bluetooth > Halong source.
+I-enable o i-disable ang Bluetooth gaming mode (audio na mababa ang latency).
+Sine-save sa app ang pagpili. Hindi pa suportado ang pagpapadala ng function na ito sa headset: pinananatili ng headset ang kasalukuyang function nito.
+Ipinapadala sa headset ang mga napiling cell (nananatiling walang laman ang mga walang laman) at ang espasyo. Hindi nagpapadala ang Synapse ng mga unit at format sa headset: iniimbak ang mga ito rito.
+IMPORMASYON NG SYSTEM  (i-click ang isang datos para idagdag ito sa unang bakanteng posisyon)
+Mag-import ng preview mula sa screenshot ng Synapse…
+Hindi nakilala ang mga thumbnail: kunan ang buong window ng Synapse nang walang zoom.
+Sinasalo ng daemon ang mga keyboard/mouse na may isa sa mga salitang ito sa pangalan (pinaghiwalay ng kuwit):
+Ina-update (hihingin ang password, ilang minuto)…
+Hindi naka-install ang OpenRazer. Kung wala ito, hindi available ang ilaw, DPI at baterya.
+Available lamang ang awtomatikong pag-install sa apt (Ubuntu/Debian). Kung hindi, sundin ang mga tagubilin sa openrazer.github.io.
+● Aktibo ang daemon — window: {} — mga aktibong profile: {} — {} device ang nasalo
+○ Huminto ang remapping daemon — patakbuhin ang "lumen-remap" sa terminal (o i-enable sa startup). Nase-save pa rin ang mga setting.
+Buburahin ang {} pagtatalaga ng key na gumagamit ng macro na ito.
+{} event
+Tanggalin ang macro na "{}"?{}
+Walang natukoy na window (tingnan ang README para sa mga kinakailangang tool).
+Kaliwa
+Kanan
+Base ng headset
+Aksesorya
+Patong
+Itaas
+Baba
+Spectrum (bahaghari)
+Mga bituin
+Bass (pintig)
+Volume (napiling kulay)
+Siklo ng spectrum
+Audio counter
+Impluwensya ng kapaligiran
+Animation
+Larawan
+Pindot (hawakan)
+Dynamic
+Voice gate
+Pag-cancel ng ingay ng mikropono
+Normalization ng volume
+Pumili ng kulay
+Pangalan ng kopya:
+Mga profile ng laro
+Sinisimulan…
+Tartarus pad
+Ituro muna sa app ang key na ito ng pad.
+Volume mixer
+Mas maraming chat
+Mas maraming laro
+Palitan ang pangalan ng profile
+Palitan ang pangalan ng layer
+Ihinto ang effect
+(naka-lock)
+Maghanap ng mga device
+Personal (mula sa Synapse)
+Posisyon ng larawan
+Uri ng font
+{} karakter
+Baterya ng laptop
+Control button
+Format ng oras
+Pumili ng animation
+Ang teksto mo…
+Screenshot ng Synapse
+Numero ng unang thumbnail
+Emoji: naipadala sa headset.
+Animated na emoji: ipinapadala sa headset (mga 2 minuto, huwag hawakan ang kahon)…
+Emoji: ipinapadala sa headset (mga sampung segundo)…
+Inaayos ang volume ng default na audio output ng system (hindi lang ng mga speaker).
+Walang nakitang audio tool (wpctl o pactl): hindi maaayos ang volume dito.
+Walang naka-sync na device (o hindi mabasa ang mousepad). Gamitin ang sync utility.
+hindi alam ang estado
+Mga profile ng ilaw:
+Pagtukoy sa aktibong window: {}
+Tapos na.
+Ina-apply ang wika…
+Inihahanda ang screen…
+Huwag hawakan ang headset habang nagpapadala (mga 5 minuto).
+Pangalan ng macro:
+Tagal (ms):
+Di-wastong target na key.
+Gumawa muna ng macro (tab na Macro).
+{} event
+Nabigo o nakansela ang update.
+Naka-install na bersyon: <b>{}</b>  —  napapanahon
+Naka-install na bersyon: <b>{}</b>
+Na-activate ang antas ng DPI {}.
+Frequency: {} Hz.
+Liwanag: {} %.
+Limitasyong naka-save sa mousepad: {} % (naka-enable).
+Limitasyong naka-save sa mousepad: {} % (naka-disable).
+Ang mga mabilisang effect ay mga preset na maaaring i-save sa profile ng device. Ang mga lighting effect ng headset ay nase-save sa app ngunit hindi pa naipapadala sa headset.
+Inaalis ang sync ng {}…
+Hindi mabasa ang mga device: {}
+{} preview ang na-save sa {}.
+Naka-sync sa <b>{}</b>
+Bagong profile ng ilaw "{}"
+Burahin ang "{}" (ilaw at profile ng device)?
+Naalis ang sync ng {}.
+Naka-pair pa rin ang {}.
+{}: naipadala, pero hindi nakumpirma ng headset.
+Natukoy na window: {}
+Pamagat: {}
+Walang natukoy na window. Sa GNOME Wayland, i-install ang extension na "Window Calls"; sa X11, ang package na x11-utils (xprop).
+Kombinasyon ng key
+Pindutin ang key o ang button ng mouse…
+Nagre-record: i-type ang sequence mo sa window na ito,
+pagkatapos i-click ang "Tapusin".
+Global na profile: laging aktibo; idinaragdag sa ibabaw nito ang mga profile ng app at sila ang mananaig kapag may salungatan.
+Naa-activate ang profile na ito kapag tumugma ang window sa harapan. Hindi kailanman maa-activate ang profile na walang app at walang pamagat.
+Ikinakabit ang macro sa isang key o button ng mouse mula sa page ng device (i-click ang key → "Magpatakbo ng macro"). Kinukuha ng recording ang mga key na tina-type sa recording window.
+Sa Synapse, buksan ang window na "I-customize ang {}" at kumuha ng screenshot nito (dapat buo ang mga thumbnail). Kung nag-i-scroll ang listahan, kumuha ng pangalawang screenshot pagkatapos mag-scroll.
+Pagkatapos piliin ang file.
+{} thumbnail ang nakilala. Ano ang numero ng una (kaliwang itaas) sa screenshot na ito? (1 kung nasa pinakataas ang listahan)
+Ang OpenRazer ay isang malayang proyekto ng komunidad (GPLv2) na hindi kaakibat ng Razer Inc.
+• Luca Weiss (z3ntu) — namamahala ng proyekto
+• Terry Cain — lumikha ng daemon at ng orihinal na mga driver
+• Ang team ng OpenRazer at lahat ng contributor at tester.
+Nasa GitHub ang kumpletong listahan ng mga contributor.
+Naka-install / napapanahon ang OpenRazer. Mag-log in muli o mag-restart kung ito ang unang pag-install.
+Itakda ang screen ng headset {}?
+Tumatagal ng mga 5 minuto ang pagpapadala. Huwag tanggalin o patayin ang headset habang nangyayari ito.
+sa Pranses
+sa Ingles (orihinal)
+sa Tsino
+May tatlong side button ang mouse mo. Kung hindi tumutugma sa tamang drowing ang isang button, i-click ang "Tuklasin" at pindutin ang bawat button mula sa harap pabalik. Ang button na hindi tumutugon sa pagtuklas ay hindi nagpapadala ng anumang event (hal. ang sensitivity clutch, na pinamamahalaan ng mouse mismo): hindi ito maaaring i-remap dito.
+Ipinapadala ang wika: {} %
+Madaling awtomatikong pag-sync
+Profile ng audio sa haptic
+I-install ang Razer Chroma
+natutulog
+aktibo
+hindi alam
+hindi alam
+lumang datos
+huling nakita {}
+nabasa {}
+{} {} ang nakalipas
+oras
+oras
+minuto
+minuto
+segundo
+segundo
+araw
+araw
+linggo
+linggo
+Naka-install na bersyon: <b>{}</b>{}
+—  napapanahon
+—  available na bersyon: <b>{}</b>

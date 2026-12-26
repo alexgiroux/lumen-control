@@ -1,0 +1,635 @@
+Makro
+Makro
+Game terkait
+Perangkat terdeteksi
+Periferal
+Pengaturan
+Kredit
+Bahasa
+Sesuaikan
+Kinerja
+Pencahayaan
+Daya
+Suara
+Peningkatan
+Mikrofon
+Haptik
+Layar OLED
+Ekualiser
+Efek
+Studio
+Standar
+Profil
+Profil baru…
+Duplikat profil…
+Hapus profil
+Kelola profil per aplikasi…
+Kaitkan dengan program…
+Profil pencahayaan
+Tidak ada (jangan ubah pencahayaan)
+Nama profil:
+Nama ini sudah ada.
+Profil per aplikasi
+Gunakan profil ini
+Buat profil untuk aplikasi ini
+Aplikasi
+Program
+Cari aplikasi…
+Simpan
+Batal
+Terapkan
+Hapus
+Ganti nama
+Duplikat
+Setel ulang
+Segarkan
+Mulai
+Hentikan
+Matikan
+Keluar
+Buka Lumen Control
+Tambah
+Bersihkan
+Ubah
+Selesai
+Jeda
+Keyboard
+Mouse
+Tombol numerik
+Alas mouse
+Headset
+Speaker
+Baterai
+Kecerahan
+Volume
+Klik kiri
+Klik kanan
+Klik roda
+Gulir ke atas
+Gulir ke bawah
+Profil berikutnya
+Mode gaming
+Saat mode Gaming aktif:
+Nonaktifkan tombol Windows
+Nonaktifkan tombol Menu
+Nonaktifkan Alt + Tab
+Nonaktifkan Alt + F4
+Nilai default
+Sensitivitas (DPI)
+Laju polling
+Mengisi daya
+Memakai baterai
+Mikrofon
+Ekualiser audio
+Penghemat layar
+Bahasa layar OLED
+Sinkronisasi
+Tidak ada perangkat terdeteksi
+Tombol samping
+Tombol asli
+Makro baru
+Efek
+Warna
+Arah
+Mode
+Kecepatan
+Durasi
+Statis
+Bernapas
+Siklus warna
+Gelombang
+Melingkar
+Api
+Reaktif
+Riak
+Pasang surut
+Acak
+Merah
+Hijau
+Biru
+Mati
+Hangat
+Dingin
+Lambat
+Cepat
+Rendah
+Tinggi
+Lapisan efek
+Tambah efek
+Pilihan
+Pensil
+Isi
+Pindah
+Penghapus
+Pilih semua
+Tidak ada pilihan
+Matikan semua
+Urungkan (Ctrl+Z)
+Ulangi (Ctrl+Y)
+Sesuaikan
+Properti
+Pratinjau
+Visualisasi
+Latar belakang
+Latar belakang reaktif
+Peredaman
+Skala
+Pola
+Perangkat
+Pilih perangkat yang dimaksud.
+Tidak ada lapisan
+Isi semuanya dengan warna yang dipilih
+Bahasa aplikasi
+Ikuti bahasa sistem
+Bahasa sistem:
+Jika bahasa sistem tidak tersedia, bahasa Prancis digunakan.
+Umum
+Tampilkan daftar tombol
+(tidak ada)
+Atur
+Deteksi tombol samping
+Pelajari semua tombol
+Lupakan pembelajaran
+Terapkan pencahayaan ini ke semua perangkat
+Level baterai tidak tersedia.
+Buka utilitas sinkronisasi
+Frekuensi polling:
+Visualizer dihentikan.
+Visualizer berjalan…
+Pilih setidaknya satu perangkat.
+Kirim ke headset
+Audio ke haptik (perangkat ini)
+Pilih bahasa
+Saat layar mati
+Jika tidak aktif selama (menit)
+Tidak ada perangkat Razer yang terdeteksi oleh OpenRazer.
+Pengaturan: perangkat yang dicegat, OpenRazer
+● Pemetaan ulang aktif — nonaktifkan
+Klik jendela yang diinginkan…
+Program lain yang terbuka (3 dtk)…
+Kaitkan dengan program
+Uji deteksi (3 dtk)
+Pasang ekstensi deteksi GNOME
+Aplikasi terpasang
+Profil diaktifkan
+Kelas / app_id berisi
+Judul jendela berisi
+Beralih ke jendela lain…
+Pembelajaran tombol pad
+Deteksi tombol samping
+Aktifkan kembali efek
+Profil dan tata letak
+Belum tersedia
+Pilihan cepat  ▾
+Hapus lapisan yang dipilih
+Hentikan pengiriman ke perangkat
+Atur ulang lapisan
+Otomatis (gain otomatis)
+Aktifkan untuk aplikasi yang dipilih
+Sinkronisasi untuk beberapa perangkat
+Pilih perangkat Anda yang kompatibel:
+✔ Tersinkron
+Gagal:
+Terpasang:
+Sesuaikan penghitung audio
+Atur ulang ke nilai default
+Sesuaikan banner
+Atas
+Pilih emotikon
+Cari
+Tidak ada emotikon yang cocok.
+Sesuaikan berdasarkan
+Pembaruan layar beranda
+Pembaruan sedang berlangsung...
+Pembatalan sedang berlangsung...
+Ubah ekualiser suara
+Sesuaikan informasi sistem
+Pilih gambar
+Gambar ini tidak dapat dibaca.
+Situs OpenRazer
+Lihat semua kontributor (GitHub)
+Pasang OpenRazer
+Perbarui OpenRazer
+Tidak ada tombol yang ditetapkan.
+Tangkap
+Tekan tombol
+Penetapan tombol
+Tombol / tombol asal
+Aksi
+Tombol tidak akan melakukan apa pun lagi.
+Detail
+Hapus penetapan
+Tambah tombol
+Tipe
+Tombol
+Perekaman makro
+Deteksi jendela (3 dtk)
+Mode peluncuran
+Belum tersedia di aplikasi ini.
+Klik kiri (terkunci)
+Ulangi gulir ke kiri
+Kopling sensitivitas
+Tombol mouse 5
+Tombol mouse 4
+Ulangi gulir ke kanan
+Ubah mode gulir
+Putar tingkat sensitivitas
+Batalkan sinkronisasi
+Pengoptimal kondisi baterai
+Sensitivitas (%)
+Properti suara
+Normalisasi suara
+Penguat bass
+Kejernihan suara
+Peningkatan audio
+Tes mikrofon
+Peningkatan mikrofon
+Ekualiser mikrofon
+Pemantauan mikrofon (efek lokal)
+Intensitas haptik
+Konten dengan Razer Sensa HD terintegrasi
+Profil haptik untuk game
+Tampilan layar beranda
+Kecerahan layar OLED
+Durasi tampilan layar beranda
+Kurangi kecerahan layar OLED
+Opsi batas waktu layar
+Matikan pencahayaan
+Penghemat daya nirkabel
+Mode akses cepat
+Layar beranda
+Penghemat daya
+Lagu sebelumnya
+Pad
+Lupakan tombol pad yang telah dipelajari?
+Efek pencahayaan
+Profil Global tidak dapat dihapus.
+Ke kanan
+Ke kiri
+Hapus pengaturan headset dari profil ini
+(Tanpa screensaver)
+Stereo
+Kustom
+Keseimbangan game/chat
+Buka pengaturan suara sistem
+Tinggi
+Bahasa layar
+Efek lanjutan
+Belum tersedia di Linux.
+Game terkait — profil per aplikasi
+Deteksi
+Pilih sebuah program dari daftar.
+Klik roda
+Tekan tombol pad ini…
+Tekan tombol mouse ini…
+Sebelumnya
+Napas acak
+Spektrum (warna sesuai frekuensi)
+Kerapatan
+Mewarnai setiap LED yang Anda lewati.
+Mengganti area LED dengan warna yang sama.
+Mematikan setiap LED yang Anda lewati.
+Pengiriman dihentikan.
+Disimpan dan diterapkan ke perangkat.
+Profil baru
+Duplikat profil
+Ganti nama profil…
+Atur perangkat secara otomatis
+Tidak ada perangkat terdeteksi.
+Profil Global tidak dapat diganti namanya.
+Setidaknya satu profil harus dipertahankan.
+Nama kosong atau sudah digunakan.
+Ke luar / dari kiri ke kanan
+Ke dalam / dari kanan ke kiri
+Awal
+Pada waktu acak
+Pada setiap tombol yang ditekan
+Setelah
+Dinonaktifkan
+Perangkat pemutaran default
+Sekali
+Ulangi selama tombol ditahan
+Alihkan nyala / mati
+aktif
+terhubung
+terputus
+tidak disebutkan
+melalui penerima
+baru saja
+Dekatkan perangkat ke dongle HyperSpeed
+Batalkan sinkronisasi
+Nyalakan perangkat dan dekatkan ke dongle.
+Informasi media
+Ukuran font
+Arah gulir
+Menengah atas
+Terkontrol
+Seimbang
+Audio ke haptik: profil kustom
+Simpan dan tutup
+Status headset
+Informasi sistem
+Banner
+% CPU
+Suhu CPU
+% GPU
+Suhu GPU
+Memori
+Baterai headset
+Sumber input
+Efek lokal mikrofon
+Keseimbangan chat
+Kecerahan pencahayaan
+Aktifkan/nonaktifkan pemantauan mikrofon
+Default
+↻  Searah jarum jam
+↺  Berlawanan arah jarum jam
+Bisukan/Aktifkan suara
+Mode akses cepat
+Tahan (2 dtk)
+Tahan (5 dtk)
+Aktifkan mode sinkronisasi.
+Jeda antar slide (dtk)
+Tampilan suhu
+Format tanggal
+Emotikon
+Impor pratinjau
+Pilih model headset asli.
+Perangkat yang dicegat
+Tombol media
+Semua tombol
+Ditetapkan
+Tekan + lepas
+Lepas
+Dinonaktifkan
+Petakan ulang ke tombol
+Jalankan makro
+Nonaktifkan tombol
+● Rekam
+Buat atau pilih makro terlebih dahulu.
+Kemiringan roda belum bisa ditetapkan di Linux.
+Putaran roda belum bisa ditetapkan pada mouse.
+"Profil berikutnya" dikelola oleh mouse itu sendiri.
+"Ganti mode gulir" dikelola oleh mouse itu sendiri.
+"Beralih antar tingkat sensitivitas" dikelola oleh mouse itu sendiri.
+Klik sebuah tombol untuk memprogramnya ulang; bingkai hijau = sudah ditetapkan.
+Klik sebuah tombol pada pad untuk memprogramnya ulang (pertama kali, tekan tombol fisiknya agar aplikasi mempelajarinya); bingkai hijau = sudah ditetapkan.
+Klik sebuah tombol untuk memprogramnya ulang. Roda, kemiringan, DPI, dan profil dikelola oleh mouse itu sendiri.
+Pencahayaan mousepad belum tersedia.
+Sinkronisasi HyperSpeed untuk beberapa perangkat
+Tersinkron dengan <b>{}</b> — {} — baterai: {}
+Memperkuat suara kecil seperti langkah kaki atau bisikan.
+Meningkatkan suara frekuensi rendah pada perangkat Anda.
+Meningkatkan kualitas suara agar percakapan jelas dan mudah dipahami.
+Catatan: level bass akan berkurang.
+Peningkatan audio disimpan di aplikasi (belum dikirim ke headset).
+Normalisasi volume menjaga level keluaran tetap konsisten dengan mengurangi suara keras mendadak dan menaikkan suara pelan.
+Kejernihan suara memisahkan rentang suara mikrofon Anda dan menaikkan volumenya.
+Peredam bising aktif mikrofon menggunakan mikrofon terpisah untuk menghilangkan bising sekitar dan menghasilkan komunikasi yang jernih.
+Atur ambang masukan mikrofon. Ambang yang lebih rendah akan merekam lebih banyak suara.
+Belum didukung: gunakan pengaturan suara sistem untuk menguji mikrofon.
+Mikrofon: volume dan senyap diterapkan ke sistem; sisanya disimpan di aplikasi (belum dikirim ke headset).
+Profil haptik disimpan di aplikasi (belum dikirim ke headset).
+Pencahayaan disimpan di aplikasi (belum dikirim ke headset).
+Mode audio disimpan di aplikasi (belum dikirim ke headset).
+Keseimbangan game/obrolan disimpan di aplikasi (belum dikirim ke headset).
+Tombol headset: tersimpan (belum dikirim ke headset).
+Tahan tombol ini untuk menggunakan lapisan Hypershift. Tombol hanya dicegat jika lapisan memiliki setidaknya satu penetapan.
+Klik kiri tidak dapat diubah agar Anda tidak kehilangan klik secara tidak sengaja.
+Buat profil yang terhubung ke sebuah program: profil aktif otomatis saat Anda menggunakan program itu.
+Hapus profil "{}"?
+Gunakan utilitas sinkronisasi multi-perangkat untuk menyinkronkan perangkat.
+Saat persentase yang ditentukan tercapai, mousepad berhenti mengisi daya perangkat.
+Saat ini tidak ada perangkat yang dipasangkan ke penerima.
+Pencahayaan mengikuti suara komputer (volume dan frekuensi).
+Razer Kraken V4 Pro — pencahayaan belum tersedia
+Visualizer memerlukan "parec" (paket pulseaudio-utils) untuk membaca suara komputer.
+Pilih preset audio atau sesuaikan sesuai selera Anda.
+Equalizer audio favorit Anda dimuat otomatis saat game berada di urutan teratas daftar. Profil per aplikasi diatur di tab "Game terkait".
+Aktifkan untuk menguji pengaturan audio mikrofon
+Dengarkan mikrofon Anda langsung melalui headset tanpa penguatan.
+Saat opsi ini aktif, mikrofon tetap menyala dan perangkat tidak masuk mode hemat daya nirkabel.
+Memungkinkan Anda mengatur intensitas haptik perangkat.
+Pasang aplikasi Razer Chroma untuk menyesuaikan lebih lanjut pengalaman haptik dengan modul haptik Sensa HD.
+Pilih cara Razer Sensa HD Haptics mengubah audio menjadi haptik, dengan preset atau pengaturan kustom.
+Profil audio-ke-haptik favorit Anda dimuat otomatis saat game berada di depan. Profil per aplikasi diatur di tab "Game terkait".
+Sesuaikan layar beranda yang muncul setelah beberapa waktu tidak aktif. Gambar dan animasi pribadi belum didukung: hanya templat asli yang tersedia.
+Fitur ini berlaku untuk seluruh layar OLED.
+Pembaruan bahasa layar OLED bisa memakan waktu hingga 5 menit. Pastikan perangkat tersambung dan jangan sentuh headset selama proses.
+Atur jeda (detik) sebelum layar beranda muncul.
+Kurangi kecerahan layar OLED setelah (menit) tidak aktif.
+Atur screensaver yang tampil saat layar OLED meredup.
+Bahasa terkirim. Jika layar masih menampilkan bahasa lama, matikan lalu nyalakan kembali headset.
+Gagal: {}. Coba kirim ulang (atau kembali ke bahasa Inggris asli).
+Perangkat mati setelah (menit) tidak aktif saat menggunakan baterai.
+{}: terkirim ke headset.
+Emoji sedang dikirim, tunggu beberapa detik.
+Emoji: gagal: {}
+Pengaturan headset dihapus dari profil "{}".
+"{}" tidak tersedia: python-evdev tidak ada ({}). Pasang (paket python3-evdev) lalu mulai ulang aplikasi.
+Alt + Tab dan Alt + F4 belum tersedia.
+Pad mengirim tombol biasa: aplikasi perlu tahu posisi mana adalah tombol apa. Klik sebuah posisi untuk mengajarkannya, atau ajarkan semuanya sekaligus.
+Roda (gulir dan klik) diatur di panel kanan; tindakan ini tidak perlu dipelajari.
+Pemetaan ulang tidak tersedia: python-evdev tidak ada ({}). Pasang lalu mulai ulang aplikasi.
+Pencahayaan mousepad belum tersedia di aplikasi ini.
+Pengaturan tidak tersedia: {}
+Gagal: {}
+Judul lagu tidak terkirim: {}
+Penghitung audio dikirim ke headset beserta opsinya (info media, posisi, visualizer, gaya).
+Tidak dapat menyimpan pencahayaan: {}
+OpenRazer tidak menyediakan pengaturan pencahayaan untuk perangkat ini.
+Info sistem tidak terkirim: {}
+mousepad (hanya "Statis" dan "Mati" yang tersedia)
+Program ini tidak memiliki kelas jendela yang dikenal: masukkan di tab "Game terkait" agar profil aktif.
+Penetapan tiap perangkat diatur di tab masing-masing dengan profil ini dipilih: aktif otomatis saat program berada di depan.
+Jendela tidak terdeteksi (lihat README untuk alat yang diperlukan: di GNOME Wayland perlu ekstensi "Window Calls").
+Pilih sebuah program: profil aktif otomatis saat program berada di depan.
+— tidak ada metode tersedia: hanya profil Global yang diterapkan.
+(perlu ekstensi deteksi: "Window Calls" atau milik Lumen Control)
+Tekan tombol fisik pad yang sesuai dengan posisi yang diminta. Daemon pemetaan ulang dihentikan selama pembelajaran, lalu dimulai ulang.
+Tekan tombol fisik yang diminta (dari depan ke belakang mouse). Daemon pemetaan ulang dihentikan selama deteksi, lalu dimulai ulang.
+{} sudah digunakan oleh "{}". Tekan tombol lain.
+Tidak ada mouse yang dapat dibaca: pastikan Anda berada di grup "input" (keluar lalu masuk lagi setelah instalasi).
+OpenRazer tidak dapat diakses ({}). Apakah daemon openrazer-daemon berjalan?
+Diterapkan: {}
+Klik atau seret persegi untuk memilih LED (Shift: tambah). Warna yang dipilih diterapkan pada pilihan.
+Seret perangkat ke tempat yang Anda inginkan (latar ikut bergerak).
+Efek dan warna hanya dikirim ke perangkat saat Anda mengklik "SIMPAN".
+{} LED dipilih
+Hanya ada satu lapisan statis: lapisan ini menyimpan warna yang Anda lukis per LED.
+Mulai dan akhir: belum aktif (efek diputar terus-menerus).
+Tersimpan. Visualizer sedang berjalan: akan diterapkan saat dihentikan.
+Perangkat yang didukung akan berfungsi sebagai layar reaktif audio saat memutar musik atau media lain.
+Belum tersedia: Visualizer mengikuti semua suara komputer.
+Visualizer berjalan: perangkat mengikuti suara.
+Visualizer memerlukan "parec" (paket pulseaudio-utils) untuk membaca suara.
+Pastikan perangkat dalam mode HyperSpeed (2,4 G)
+Pastikan perangkat tidak tersambung melalui USB
+Cabut dongle dari perangkat jika terhubung ke sistem.
+Tahan sembarang tombol pada perangkat agar dapat terdeteksi.
+Pasangkan dua perangkat yang kompatibel dengan satu Razer HyperPolling Wireless Dongle agar ruang gaming Anda rapi dan bebas kabel.
+Mencari (sekitar 10 dtk)… Perangkat yang sudah dipasangkan akan terputus sebentar.
+Saat memasangkan, pastikan kondisi berikut terpenuhi:
+Perangkat tidak ditemukan. Periksa kondisi di atas lalu coba lagi (keyboard: ubah ke mode 2,4 G, lalu tahan sebuah tombol saat pencarian).
+Menampilkan judul lagu dan nama artis dari musik atau media yang sedang diputar.
+Menampilkan bentuk gelombang yang bereaksi terhadap audio saat memutar musik atau media.
+Tips: gunakan ukuran font lebih kecil atau ganti jenis font untuk menampilkan lebih banyak teks.
+Profil berfokus bass dalam dengan respons seperti subwoofer. Dirancang untuk meningkatkan kehadiran bass melalui sensasi fisik.
+Suara jarang memicu haptik (termasuk obrolan game).
+Profil seimbang dan imersif. Dioptimalkan agar halus pada adegan tenang dan kuat pada kejadian berintensitas tinggi.
+Suara dapat sedikit memicu haptik (termasuk obrolan game).
+Profil responsif yang mengoptimalkan imersi dan kesadaran spasial. Kejadian penuh aksi terasa lebih hidup dan nyata.
+Suara dapat sering memicu haptik (termasuk obrolan game).
+Menghapus bahasa sebelumnya (sekitar 10 detik)…
+Harap tunggu selagi layar perangkat Anda diperbarui.
+Biarkan perangkat tersambung dan Lumen Control tetap berjalan selama pembaruan.
+Mengklik roda berpindah antar mode yang aktif. Jika hanya volume yang aktif, roda membisukan suara.
+Ganti sumber audio: 2,4 GHz > Bluetooth > Sumber campuran.
+Aktifkan atau nonaktifkan mode gaming Bluetooth (audio latensi rendah).
+Pilihan disimpan di aplikasi. Pengiriman fungsi ini ke headset belum didukung: headset mempertahankan fungsinya saat ini.
+Sel yang dipilih (sel kosong tetap kosong) dan jarak dikirim ke headset. Synapse tidak mengirim satuan dan format ke headset: keduanya disimpan di sini.
+INFO SISTEM  (klik data untuk menambahkannya ke posisi kosong pertama)
+Impor pratinjau dari tangkapan layar Synapse…
+Gambar mini tidak dikenali: tangkap seluruh jendela Synapse tanpa pembesaran.
+Daemon mencegat keyboard/mouse yang namanya mengandung salah satu kata ini (dipisahkan koma):
+Memperbarui (kata sandi diminta, beberapa menit)…
+OpenRazer belum terpasang. Tanpanya, pencahayaan, DPI, dan baterai tidak tersedia.
+Instalasi otomatis hanya tersedia dengan apt (Ubuntu/Debian). Jika tidak, ikuti petunjuk di openrazer.github.io.
+● Daemon aktif — jendela: {} — profil aktif: {} — {} perangkat dicegat
+○ Daemon pemetaan ulang berhenti — jalankan "lumen-remap" di terminal (atau aktifkan saat mulai). Pengaturan tetap tersimpan.
+{} penetapan tombol yang memakai makro ini akan dihapus.
+{} peristiwa
+Hapus makro "{}"?{}
+Jendela tidak terdeteksi (lihat README untuk alat yang diperlukan).
+Kiri
+Kanan
+Dudukan headset
+Aksesori
+Lapisan
+Atas
+Bawah
+Spektrum (pelangi)
+Bintang
+Bass (denyut)
+Volume (warna terpilih)
+Siklus spektrum
+Penghitung audio
+Pengaruh lingkungan
+Animasi
+Gambar
+Tekan (tahan)
+Dinamis
+Gerbang suara
+Peredam bising mikrofon
+Normalisasi volume
+Pilih warna
+Nama salinan:
+Profil game
+Memulai…
+Pad Tartarus
+Ajari aplikasi tombol pad ini terlebih dahulu.
+Mixer volume
+Lebih banyak chat
+Lebih banyak game
+Ganti nama profil
+Ganti nama lapisan
+Hentikan efek
+(terkunci)
+Cari perangkat
+Pribadi (dari Synapse)
+Posisi gambar
+Jenis font
+{} karakter
+Baterai laptop
+Tombol kontrol
+Format jam
+Pilih animasi
+Teks Anda…
+Tangkapan layar Synapse
+Nomor thumbnail pertama
+Emoji: terkirim ke headset.
+Emoji animasi: mengirim ke headset (sekitar 2 menit, jangan sentuh kotaknya)…
+Emoji: mengirim ke headset (sekitar sepuluh detik)…
+Mengatur volume keluaran audio bawaan sistem (bukan hanya speaker).
+Alat audio tidak ditemukan (wpctl atau pactl): volume tidak dapat diatur di sini.
+Tidak ada perangkat yang disinkronkan (atau mousepad tidak terbaca). Gunakan utilitas sinkronisasi.
+status tidak diketahui
+Profil pencahayaan:
+Deteksi jendela aktif: {}
+Selesai.
+Menerapkan bahasa…
+Menyiapkan layar…
+Jangan sentuh headset saat pengiriman (sekitar 5 menit).
+Nama makro:
+Durasi (ms):
+Tombol tujuan tidak valid.
+Buat makro terlebih dahulu (tab Makro).
+{} peristiwa
+Pembaruan gagal atau dibatalkan.
+Versi terpasang: <b>{}</b>  —  terbaru
+Versi terpasang: <b>{}</b>
+Tingkat DPI {} diaktifkan.
+Frekuensi: {} Hz.
+Kecerahan: {} %.
+Batas yang tersimpan di mousepad: {} % (aktif).
+Batas yang tersimpan di mousepad: {} % (nonaktif).
+Efek cepat adalah preset yang dapat disimpan di profil perangkat. Efek pencahayaan headset disimpan di aplikasi tetapi belum dikirim ke headset.
+Membatalkan sinkronisasi {}…
+Tidak dapat membaca perangkat: {}
+{} pratinjau disimpan di {}.
+Tersinkron dengan <b>{}</b>
+Profil pencahayaan baru "{}"
+Hapus "{}" (pencahayaan dan profil perangkat)?
+{} tidak lagi tersinkron.
+{} masih terpasang.
+{}: terkirim, tetapi headset tidak mengonfirmasi.
+Jendela terdeteksi: {}
+Judul: {}
+Tidak ada jendela terdeteksi. Di GNOME Wayland, pasang ekstensi "Window Calls"; di X11, paket x11-utils (xprop).
+Kombinasi tombol
+Tekan tombol atau tombol mouse…
+Sedang merekam: ketik urutan Anda di jendela ini,
+lalu klik "Selesai".
+Profil Global: selalu aktif; profil aplikasi ditambahkan di atasnya dan menang jika terjadi konflik.
+Profil ini aktif saat jendela di depan cocok. Profil tanpa aplikasi dan tanpa judul tidak pernah aktif.
+Makro dikaitkan dengan tombol atau tombol mouse dari halaman perangkat (klik tombol → "Jalankan makro"). Perekaman menangkap tombol yang diketik di jendela perekaman.
+Di Synapse, buka jendela "Sesuaikan {}" dan ambil tangkapan layar jendela itu (thumbnail harus terlihat utuh). Jika daftar bergulir, ambil tangkapan kedua setelah digulir.
+Lalu pilih file.
+{} thumbnail dikenali. Berapa nomor yang pertama (kiri atas) pada tangkapan ini? (1 jika daftar paling atas)
+OpenRazer adalah proyek komunitas bebas (GPLv2) yang tidak berafiliasi dengan Razer Inc.
+• Luca Weiss (z3ntu) — penanggung jawab proyek
+• Terry Cain — pembuat daemon dan driver awal
+• Tim OpenRazer serta semua kontributor dan penguji.
+Daftar lengkap kontributor ada di GitHub.
+OpenRazer terpasang / terbaru. Masuk ulang atau mulai ulang jika ini pemasangan pertama.
+Atur layar headset {}?
+Pengiriman memakan waktu sekitar 5 menit. Jangan cabut atau matikan headset selama itu.
+ke bahasa Prancis
+ke bahasa Inggris (asli)
+ke bahasa Tionghoa
+Mouse Anda memiliki tiga tombol samping. Jika sebuah tombol tidak sesuai gambar yang benar, klik "Deteksi" lalu tekan setiap tombol dari depan ke belakang. Tombol yang tidak bereaksi saat deteksi tidak mengirim event apa pun (mis. kopling sensitivitas, dikelola mouse sendiri): tidak dapat dipetakan ulang di sini.
+Mengirim bahasa: {} %
+Sinkronisasi otomatis mudah
+Profil audio ke haptik
+Instal Razer Chroma
+dalam mode tidur
+aktif
+tidak diketahui
+tidak diketahui
+data lama
+terakhir terlihat {}
+dibaca {}
+{} {} yang lalu
+jam
+jam
+menit
+menit
+detik
+detik
+hari
+hari
+minggu
+minggu
+Versi terpasang: <b>{}</b>{}
+—  terbaru
+—  versi tersedia: <b>{}</b>

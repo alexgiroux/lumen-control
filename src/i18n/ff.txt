@@ -1,0 +1,635 @@
+Makro
+Makro
+Ceede jokkaaɗe
+Kuutiniraaɗe tawaaɗe
+Kuutiniraaɗe goɗɗe
+Teeltirɗe
+Jaaraama
+Ɗemngal
+Cannju
+Gollirde
+Annduɗe
+Doole
+Sawru
+Ɓeydaare
+Mikorofoon
+Haptik
+Ekraan OLED
+Ekilibreer
+Sellooji
+Studio
+Nde kala
+Profil
+Profil kesum…
+Fotto profil…
+Ittu profil
+Hooreeji profil kala aplikaasiyoŋ…
+Jokkondir e programme…
+Profil annduɗe
+Walaa (wala cannju annduɗe)
+Innde profil:
+Innde ndee woodi ɗum.
+Profil kala aplikaasiyoŋ
+Huutoro profil ngoo
+Waɗ profil ngam aplikaasiyoŋ ndee
+Aplikaasiyoŋ
+Programme
+Ɗaɓɓit aplikaasiyoŋ…
+Mooftu
+Sooynu
+Huutinir
+Ittu
+Cannju innde
+Fotto
+Hesɗitin
+Hesɗitin
+Fuɗɗo
+Ɗoftu
+Tuumu
+Yaltu
+Uddit Lumen Control
+Ɓeydu
+Wolwu fuu
+Cannju
+Gaɗa
+Ɗoftaa seɗɗa
+Kiiboor
+Mawsi
+Kipaad
+Mawsi paad
+Haɗiraaɗe
+Lawɗe
+Batiri
+Nuurugo
+Dooɗe ɗemngal
+Taskaade nano
+Taskaade ñaamo
+Taskaade ndiyam
+Yaa dow
+Yaa les
+Profil ɗon yaha
+Ngonka cukalel
+Nde Gaming ɓiɗɗiri:
+Tuumu laɓɓital Windows
+Tuumu laɓɓital Menu
+Tuumu Alt + Tab
+Tuumu Alt + F4
+Kuutorɗe fuɗɗoode
+Haanude (DPI)
+Ɗuuɗal ɗaɓɓitaago
+Ɗon ɗaɓɓitoo doole
+Dow batiri
+Mikorofoon
+Ekilibreer ɗemngal
+Ɓeydaare ekraan
+Ɗemngal ekraan OLED
+Jokkondiral
+Walaa kuutiniral tawaaɗo
+Taskaade haa ɓaawo
+Laɓɓital artungo
+Makro kesum
+Sellooji
+Ɓoyeere
+Fuɗɗoode
+Ngonka
+Ɓuurnude
+Hodo
+Taaɓal
+Ɓiɓɓe
+Wuurtere ɓoyeere
+Ndiyam
+Coyl
+Hiitere
+Ɗon jaabo
+Ndiyam ɗiɗmi
+Ndiyam moyyi
+Boɗeejum
+Ɓaleeri
+Ɓoɗɗiri
+Ɓuuɓri
+Ɗon tuumi
+Ɗemɗe
+Ɗemɗe ko feewi
+Ɓuyyere
+Ɗooɗe
+Les
+Dow
+Ɗooɗe sellooji
+Ɓeydu selloojum
+Suɓaade
+Biik
+Heɓtin
+Faatu
+Ittirgo
+Suɓtu fuu
+Walaa suɓaade
+Tuumu fuu
+Wartir (Ctrl+Z)
+Hesɗitin (Ctrl+Y)
+Waɗ jaɓɓi
+Ngonkaaji
+Ƴeewndo
+Hoolugo
+Ɗo ɓaawo
+Ɗo ɓaawo ɗon jaabo
+Ɗuɗugo
+Ɗuuɗal
+Tinndinooɗe
+Kuutiniraaɗe
+Suɓtu kuutiniraaɗe ɗe tawtu.
+Walaa ɗooɗe
+Heɓtin fuu ɓoyeere suɓtuɗo
+Ɗemngal aplikaasiyoŋ
+Ɗoftu ɗemngal sistem
+Ɗemngal sistem:
+To ɗemngal sistem walaa, Farayse huutinirte.
+Fuu
+Hollit limngal butoŋ
+(walaa)
+Teelte
+Ɓesd butoŋ ɓeydu
+Jang kuutorde fof
+Yejjit janngugol
+Huutinir ndin nuurgal e kuutorɗe fof
+Ɓoggol batteri walaa.
+Uddit kuutorgal jernugol
+Ɗuuɗal ƴeewndugol:
+Visualizer ndaaɗi.
+Visualizer e wanngi…
+Suɓ kuutorgal gooto ɗum ngalaa.
+Neldu e headset
+Sawtu e yiiɓa (kuutorgal ngal)
+Suɓ ɗemngal
+Nde ekraŋ ɓoyni
+Ngam fotde ngam (minit)
+OpenRazer yiʼaayi kuutorgal Razer.
+Teelte: kuutorɗe nanndaaɗe, OpenRazer
+● Soosaare butoŋ e wanngi — maayna
+Nyaaw e ɗaluure ngaadaaɗe…
+Ngolu goɗɗo uddiɗum (sekond 3)…
+Hawtu e ngolu
+Ƴeewtu ɓesdugol (sekond 3)
+Wurtin GNOME extension ɓesdugol
+Nafooje wurtiniiɗe
+Profil wanngini
+Klas / app_id e ɗum
+Innde ɗaluure e ɗum
+Yaltu e ɗaluure goɗɗo…
+Jangugol butoŋ pad
+Ɓesdugol butoŋ ɓeydu
+Wanngin sifa ɗin kadi
+Profil e dow
+Tawaaka tawon
+Suɓaaɗe yaawɗe  ▾
+Wilti layer suɓaaɗum
+Haɓdu neldugo e kuutorɗe
+Sutti layer
+Ɓesdaŋol (gain ɓesdaŋol)
+Wanngin ngam nafooje suɓaaɗe
+Jernugol ngam kuutorɗe ɗuuɗɗe
+Suɓ kuutorgal maaɗa nanndaaɗal:
+✔ Jernaama
+Jaɓaaki:
+Hawtaama:
+Moɗɗin limtoowol sawtu
+Sutti e laawol
+Moɗɗin banner
+Dow
+Suɓ emoji
+Ɗaɓɓu
+Emoji nanndaaɗum walaa.
+Moɗɗin ngam
+Fiyugol ekraŋ mawngo
+Ɗum e hoosnude...
+Ɗum e wilta...
+Wayli equalizer sawtu
+Moɗɗin habaru sistem
+Suɓ nannduɗe
+Nannduɗe ɗe waawaaka jangeede.
+Lowre OpenRazer
+Ƴeew bannduɓe fof (GitHub)
+Wurtin OpenRazer
+Fiy OpenRazer
+Butoŋ walaa ɗo hokkaama.
+Nanngu
+Nyaaw butoŋ
+Hokkugol butoŋ
+Butoŋ artuɗo
+Ɗuuɗugol
+Butoŋ ngoo walaa ko ɗon waɗa.
+Ko woni
+Wilti hokkugol
+Ɓeydu butoŋ
+Fannu
+Butoŋ
+Winndugol makro
+Ɓesd ɗaluure (sekond 3)
+Laawol fuɗɗugol
+Tawaaka tawon e nafoore nde.
+Nyaaw nano (daaɗaama)
+Ɗeeƴtu yiyugol nano
+Klaŋ ƴeewndu
+Butoŋ souris 5
+Butoŋ souris 4
+Ɗeeƴtu yiyugol ñaamo
+Wayli laawol yiyugol
+Yiyloo daraja ƴeewndu
+Wilgo jernugol
+Ɓesdoowo ngonka batteri
+Ƴeewndu (%)
+Sifaaji sawtu
+Sawtu ɓesdaŋol
+Ɓeydugol bass
+Laaɓal sawtu
+Moɗɗingol sawtu
+Ƴeewtugol mikro
+Moɗɗingol mikro
+Equalizer mikro
+Ƴeewtugol mikro (sifa nokku)
+Semmbe yiiɓa
+Ko woni e Razer Sensa HD jernaaɗum
+Profil yiiɓa ngam o'yinde
+Hollugol ekraŋ mawngo
+Ceeɗu ekraŋ OLED
+Teddungal hollugol ekraŋ mawngo
+Ɗiɗɓin ceeɗu ekraŋ OLED
+Suɓaaɗe ɗuuɗal ekraŋ
+Maayna ceeɗu
+Mooɓgol nguura bannde laawol
+Laawe naatugo yaawɗe
+Ekraŋ mawngo
+Mooɓgol nguura
+Ko saalii
+Pad
+Yejjit butoŋ pad janngaaɗe?
+Sifaaji ceeɗu
+Profil Global waawaa wilteede.
+Ñaamo
+Nano
+Wilti sattaaji headset diga profil ɗin
+(Walaa screensaver)
+Stereo
+Hoore maaɗa
+Ɓesdaŋol o'yinde/haala
+Uddit sattaaji sawtu sistem
+Toowɗo
+Ɗemngal ekraŋ
+Sifaaji ɓurɗi
+Tawaaka tawon e Linux.
+O'yinde jokkaaɗe — profil ngam appli kala
+Ɓesdugol
+Suɓ ngolu diga limgal.
+Nyaaw wheel
+Nyaaw butoŋ pad ngoo…
+Nyaaw butoŋ souris ngoo…
+Ko saalii
+Heɓtugol anndaaki
+Spectre (ɓaleejo ko wowluno e frekans)
+Dummbe
+Ɗum e ɓaleejina LED kala ko ɗaa yaari.
+Ɗum e ɓeydoo nokku LED ɓaleejo fotti.
+Ɗum e maayna LED kala ko ɗaa yaari.
+Neldugo haɓdii.
+Ndaaɗi e ɗum huutinaama e kuutorɗe.
+Profil kesum
+Kopi profil
+Wayli innde profil…
+Ɓesd kuutorɗe e hoore maɓɓe
+Kuutorgal walaa tawaama.
+Innde profil Global waylataake.
+Foti profil gooto hoɗan.
+Innde ɗe luggiɗi malla huutinaaki.
+Dow / diga nano haa ñaamo
+Nder / diga ñaamo haa nano
+Fuɗɗoode
+Nder wakkati anndaaki
+E butoŋ kala nyaaɗaaɗum
+Caggal
+Maayaama
+Kuutorgal ɗaɓɓitiingal
+Gooto
+Ɗeeƴtu fii butoŋ wondi
+Wanngin / maayna
+e wanngi
+jernaama
+ɗaɓaama
+ɓesdaaki
+nder jaɓoowo
+jooni
+Ɓesd kuutorgal e dongle HyperSpeed
+Wilgo jernugol
+Wanngin kuutorgal ɓesd e dongle.
+Habaru media
+Mawnugol binndi
+Laawol yiyugol
+Hakkunde dow
+Ndaaraama
+Ɓesdaama
+Sawtu e yiiɓa: profil hoore maaɗa
+Hisnu e maayna
+Ngonka headset
+Habaru sistem
+Banner
+CPU %
+Ɗuɗal CPU
+GPU %
+Ɗuɗal GPU
+Yaadu
+Batteri headset
+Ɓoyngol naatugo
+Sifa nokku mikro
+Ɓesdaŋol haala
+Ceeɗu ceeɗu
+Wanngin/maayna ƴeewtugol mikro
+Aadaaji
+↻  Nanndi e dammugal waktu
+↺  Wirnugol dammugal waktu
+Maayna/Wilti sawtu
+Laawe naatugo yaawɗe
+Nanngu (sekond 2)
+Nanngu (sekond 5)
+Wanngin laawol jernugol.
+Hakkunde slide (sek)
+Hollugol ɗuɗal
+Lelol nyalaande
+Emoji
+Naatin ndaaruuji
+Suɓ modèl headset artungo.
+Kuutorɗe nanndaaɗe
+Butoŋ media
+Butoŋ fof
+Hokkaama
+Nyaaw + accu
+Accu
+Maayaama
+Wayli e butoŋ
+Fuɗɗu macro
+Maayna butoŋ
+● Winndu
+Sos malla suɓ macro adii.
+Ɗum waawaa nde ɗon ngam jaɓgol tilt ɗoggol e Linux.
+Ɗum waawaa nde ɗon ngam jaɓgol wirtugol ɗoggol e muus.
+Muus ɓurdo ɗon hakkilanɗo "Profil faade".
+Muus ɓurdo ɗon hakkilanɗo "Sellin mood scroll".
+Muus ɓurdo ɗon hakkilanɗo "Wirtu daraja hakkilo".
+Taskaa buttu ngam waylugol; kaadre ɓaleeje = hokkaama.
+Taskaa buttu pad ngam waylugol (artugol, taskaa buttu jiiloojo ngam app nde ekka); kaadre ɓaleeje = hokkaama.
+Taskaa buttu ngam waylugol. Muus ɓurdo ɗon hakkilanɗo ɗoggol, tilt, DPI e profil.
+Annduɗe mousepad walaa nde.
+Synchro HyperSpeed ngam kaŋŋe ɗuuɗɗe
+Synchro e <b>{}</b> — {} — batteri: {}
+Ɗum waawi ɓeydugol coggu pamarɗum nde ngam yeeso koɗol maaɗa.
+Ɗum ɓeydat coggu hakkilo ɓurdo ɓorɗe ɗu kaŋŋe maaɗa.
+Ɗum wooɗa kuuɓal coggu ngam wolde ɓeydugol laaɓal e ɗum yaajugo faamugo.
+Reentaa: daraja bass ina ɗon heɓa.
+Wooɗa coggu suuɗaama e app (nde yaaji e headset).
+Normalisation volume ina reeni daraja coggu ngam ɗon wartira coggu ɓurdo kolli e ɗon ɓeydita coggu pamarɗum.
+Laaɓal coggu ɗon seerta hakkilo coggu micro maaɗa e ɓeydat volume maajum.
+Micro ɗon wartira noise ina huuwa e micro feere ngam wartugol noise e nder e waylu ngam wolde laaɓal.
+Hokku seuil galle micro. Seuil pamarɗum ina nastita coggu ɗuuɗɗe.
+Walaa dowrude: huutinir parametre coggu systeem ngam sikkugol micro.
+Micro: volume e mutisugol ngam systeem; ɓurdo suuɗaama e app (nde yaaji e headset).
+Profil haptik suuɗaama e app (nde yaaji e headset).
+Annduɗe suuɗaama e app (nde yaaji e headset).
+Mood coggu suuɗaama e app (nde yaaji e headset).
+Balance fijirde/wolde suuɗaama e app (nde yaaji e headset).
+Buttuuji headset: suuɗaama (nde yaaji e headset).
+Daɗɗu buttu ɗu ngam huutinirgo layer Hypershift. Ina ɗon ɓaɗɗoo tan si layer ɗu ina woodi ɗuuɗɗe wootere.
+Taskaago nano ɓaleeji walaa waylugol ngam taa mbaaɗen taskaago bee defte.
+Sos profil hoddiraaɗo e programme: ina yaaji hoore mum ndeen ɗon huutinirta programme ɗu.
+Wartir profil "{}"?
+Huutinir utilitaire synchro kaŋŋe ɗuuɗɗe ngam synchro kaŋŋe.
+Si pourcentage hokkaaɗum yettii, mousepad ina haaɗa dillugol kaŋŋe.
+Jooni walaa kaŋŋe hoddiraaɗo e receptor.
+Annduɗe ina hoyndira coggu kompiyuteer (volume e fréquence).
+Razer Kraken V4 Pro — annduɗe walaa nde
+Visualizer ina yiɗi "parec" (paket pulseaudio-utils) ngam taskugo coggu kompiyuteer.
+Suɓtu preset coggu ɓurdo walla wayl ɗum no ɗon yiɗi.
+Équalizer coggu ɗon yiɗi ina ɗon fotta hoore mum si fijirde ina dow liste. Profil app kala ɗon hokka e tab "Fijirde hoddiraaɗe".
+Hurmina ngam sikkugol parametre coggu micro
+Heɗu micro maaɗa tan e headset bee ɓeydugol.
+Si ɗon hurminiino ɗu, micro ina reeni e kaŋŋe ina nasta mood reenugol humpito ɓurdo wire.
+Ɗum ɗon hokkoyo yoga waylugol sembe haptik kaŋŋe.
+Fotta app Razer Chroma ngam waylugol ɓurdo haptik bee module haptik Sensa HD.
+Suɓtu noy Razer Sensa HD Haptics ɗon waylita coggu haptik, bee preset walla parametre maaɗa.
+Profil coggu-haptik ɗon yiɗi ina ɗon fotta hoore mum si fijirde ina yeeso. Profil app kala ɗon hokka e tab "Fijirde hoddiraaɗe".
+Wayl ekraan galle ɗu ɗon feeñta caggal ɗuuɗugo. Foto e animation maaɗa walaa dowrude nde: tan modele arde ɗon woodi.
+Hakkilo ɗu ɗon huuwa e ekraan OLED fuu.
+Hesɗitingol wolde ekraan OLED waawi hoosa minti 5. Ƴeewtu kaŋŋe ɗon hoddiri e taa maaɗa headset e nder ɗu.
+Wayl ndaaru (sekond) adinoo ekraan galle feeñtugo.
+Ɓeydu hoyre ekraan OLED caggal (minti) ɗuuɗugo.
+Suɓtu ekraan reeni ɗu ɗon feeñta ndeen ekraan OLED ɗon dummba.
+Wolde yaaji. Si ekraan ina feeñtini wolde ɓurdo, maɓɓu headset ɗu hurmin kadi.
+Wanyi: {}. Eto yaajugol kadi (walla ƴetto e Engele arde).
+Kaŋŋe ina maɓɓoo caggal (minti) ɗuuɗugo ndeen ɗon huutinira batteri.
+{}: yaaji e headset.
+Emoji ina yaajaama, reeni sekond seɗɗa.
+Emoji: wanyi: {}
+Parametre headset ɓuuɓi ko profil "{}".
+"{}" walaa: python-evdev walaa ({}). Fotta ɗum (paket python3-evdev) e fuɗɗu app kadi.
+Alt + Tab e Alt + F4 walaa nde.
+Pad ina yaaja buttuuji ɓurɗi: app haani anndude nokku ko buttu ndeye. Taskaa nokku wootere ngam ekkitugol, walla ekkit fuu e wakkati wootere.
+Ɗoggol (scroll e taskugol) ina hokkaama e ɓannge ñaamo; ɗum haani ekkitaago.
+Remappage walaa: python-evdev walaa ({}). Fotta ɗum e fuɗɗu app kadi.
+Annduɗe mousepad walaa nde e app ɗu.
+Parametre walaa: {}
+Wanyi: {}
+Hoorewol wiirgo yaaji: {}
+Compteur coggu yaaji e headset bee suɓtere mum (anndinol media, nokku, visualizer, ɗemngal).
+Waawaa suuɗugo annduɗe: {}
+OpenRazer ɗon hokka parametre annduɗe ngam kaŋŋe ɗu.
+Anndinol systeem yaaji: {}
+mousepad (tan "Static" e "Maɓɓu" ɗon woodi)
+Programme ɗu walaa classe fenêtre anndaaɗum: ɓeydu ɗum e tab "Fijirde hoddiraaɗe" ngam profil huuwa.
+Hokkugol kaŋŋe kala ɗon hokka e tab mum ndeen profil ɗu suɓtaama: ina huuwa hoore mum si programme ina yeeso.
+Fenêtre yi'aaka (ƴeew README ngam kaŋŋe ko haani: e GNOME Wayland ɗon yiɗi extension "Window Calls").
+Suɓtu programme: profil ina huuwa hoore mum si programme ina yeeso.
+— walaa laawol woodi: tan profil Global ɗon huutinira.
+(ina yiɗi extension ngam yi'ugo: "Window Calls" walla ko Lumen Control)
+Taskaa buttu jiiloojo pad ɗu sikkitiiɗum e nokku ɗu ɗon naamnaa. Daemon remappage ina haaɗa ndeen ɗon ekka, caggal ɗu fuɗɗa kadi.
+Taskaa buttu jiiloojo ɗu ɗon naamnaa (diga yeeso haa ɓaawo muus). Daemon remappage ina haaɗa ndeen ɗon yi'a, caggal ɗu fuɗɗa kadi.
+"{}" huutinaama ko "{}". Taskaa feere.
+Walaa muus waawaaɗo taskugo: ƴeewtu ko ɗon woni e gure "input" (yaltu e nasta kadi caggal fotta).
+Waawaa yettugo OpenRazer ({}). Daemon openrazer-daemon ina huuwa?
+Huutinaama: {}
+Taskaa walla ƴoofu rectangle ngam suɓtugo LED (Shift: ɓeydu). Ɓaleeji suɓtaaɗi ina huutinaama e suɓtere.
+Ƴoofu kaŋŋe haa ɗon yiɗi (ɓaawo fuu ina yaha).
+Effet e ɓaleeji ɗon yaaja e kaŋŋe tan si ɗon taskii "SUUDU".
+LED {} suɓtaama
+Layer static wootere tan woodi: ina suuda ɓaleeji ɗon winndi LED e LED.
+Fuɗɗoode e timmoode: ngaal hesɗitaaka (effet ina fijaa ɗoomaa).
+Suuɗaama. Visualizer ina huuwa: ina huutinaama si haaɗi.
+Kaŋŋe dowraaɗe ina kuutinira bee ekraan jaabawol coggu ndeen ɗon fijira muzik walla media feere.
+Walaa nde: Visualizer ina hoyndira coggu kompiyuteer fuu.
+Visualizer ina huuwa: kaŋŋe ina hoyndira coggu.
+Visualizer ina yiɗi "parec" (paket pulseaudio-utils) ngam taskugo coggu.
+Ƴeewtu kaŋŋe ina e mood HyperSpeed (2.4 G)
+Ƴeewtu kaŋŋe hoddaaka e USB
+Wartir dongle diga kaŋŋe si hoddiraama e systeem.
+Daɗɗu buttu kala e kaŋŋe ngam yi'ugo.
+Hoddir kaŋŋe ɗiɗi sikkitiiɗe e Razer HyperPolling Wireless Dongle wootere ngam nokku fijirde maaɗa laaɓa e walaa wire.
+Ina ɗon ɗaɓɓita (ɓurii sekond 10)… Kaŋŋe hoddiraaɗe ina ceerta seɗɗa.
+Ndeen ɗon hoddira, ƴeewtu ko ɗuɗal ɗi poti:
+Kaŋŋe yi'aaka. Ƴeewtu ɗuɗal dow ɗi e eto kadi (kiiboor: yaha e mood 2.4 G e daɗɗu buttu ndeen ɗon ɗaɓɓita).
+Ɗum hollata hoorewol wiirgo e innde artiste muzik walla media ɗon fijaa.
+Ɗum hollata no coggu ɗon ɗaanay ndeen ɗon fijira muzik walla media.
+Janngo: huutinir mawnugo binndi pamarɗum walla wayl no binndi ngam hollugol binndi ɗuuɗɗi.
+Profil ɗon ɗaɓɓita bass tiimɗo bee jaabawol no subwoofer. Waɗaama ngam ɓeydugol bass bee yiɗde ɓanndu.
+Coggu ina fotta tan sirrugo haptik (e wolde fijirde).
+Profil madaalaaɗo ɗon nastina. Waɗaama ngam jaabawol ɓoɗɗum e nokku ɗon laaɓi e jaabawol kuuɗɗum e kuuɗe sembe.
+Coggu waawi sirrugo haptik seɗɗa (e wolde fijirde).
+Profil jaabawol ɗon ɓeyda nastugo e anndugo nokku. Kuuɗe jaggaaɗe e jeyaa ina laataa on ɓuri wuurande e ɓuri goonga.
+Coggu waawi sirrugo haptik ɗuuɗɗum (e wolde fijirde).
+Ina wartira wolde adannde (ɓurii sekond 10)…
+Ñaamu reeni ndeen ɗon hesɗitina ekraan kaŋŋe maaɗa.
+Reeni kaŋŋe hoddiraaɗum e Lumen Control ina huuwa ndeen hesɗitingol.
+Taskugol ɗoggol ina waylitira mood huuwooji. Si volume tan ina huuwa, ina mutisa.
+Wayl hello coggu: 2.4 GHz > Bluetooth > Hello gooduɗe.
+Hurmin walla maɓɓu mood fijirde Bluetooth (coggu bee ndaaɗe seɗɗa).
+Suɓtere suuɗaama e app. Yaajugol kuugal ɗu e headset walaa dowrude nde: headset ina reeni kuugal mum jooni.
+Cellule suɓtaaɗe (cellule ɓoofaaɗe ina reeni ɓoofaaɗe) e ɗaarugol ina yaaja e headset. Synapse yaajataa unité e format e headset: ɗum suuɗaama ɗoo.
+ANNDINOL SYSTEEM  (taskaa data ngam ɓeydugol e nokku ɓoofaaɗum arande)
+Nasta ƴeewndo diga foto ekraan Synapse…
+Foto pamarɗum anndaaka: ƴoofu fenêtre Synapse timmunde bee zoom walaa.
+Daemon ina ɓaɗɗoo kiiboor/muus ɗi innde maɓɓe ina woodi wootere e ɗe kelme ɗen (seerɗe bee virgule):
+Ina hesɗitina (ina naamnoyee mot de passe, minti seɗɗa)…
+OpenRazer fottaaka. Bee walaa ɗum annduɗe, DPI e batteri ina walaa.
+Fottugol hoore ina woodi tan bee apt (Ubuntu/Debian). Si wanaa non, ɗaɓɓit ɗum e openrazer.github.io.
+● Daemon ina huuwa — fenêtre: {} — profil huuwooɗum: {} — kaŋŋe {} ɓaɗɗaama
+○ Daemon remappage haaɗii — hurmin "lumen-remap" e terminal (walla hurmin ɗum e fuɗɗoode). Parametre ina reeni.
+Hokkugol buttuuji {} ɗi ina huutinira macro ɗu ina wartiree.
+Kuuɗe {}
+Wartir macro "{}"?{}
+Fenêtre yi'aaka (ƴeew README ngam kaŋŋe ko haani).
+Nano
+Ñaamo
+Base headset
+Aksesuwaar
+Layer
+Ɗow
+Les
+Spectre (laawol kaaƴe)
+Lolluɗe
+Bass (hoyre)
+Volume (ɓalli suɓaaɗum)
+Gaaɗe spectre
+Konteer coggu
+Nafoore ndun-ɗum
+Animation
+Foto
+Taskaa (daɗɗu)
+Dynamique
+Dammugal coggu
+Wartugol noise micro
+Normalisation volume
+Suɓtu ɓalli
+Innde kopi:
+Profil fijirde
+Ina fuɗɗa…
+Pad Tartarus
+Ekkit arande app buttu pad ɗu.
+Mixeur volume
+Wolde ɗuuɗɗe
+Fijirde ɗuuɗɗe
+Wayl innde profil
+Wayl innde layer
+Haaɗu effet
+(ƴaɓɓaama)
+Ɗaɓɓit kaŋŋe
+Haala maaɗa (diga Synapse)
+Nokku foto
+Ñaaɗal binndi
+Binndi {}
+Batteri kompiyuteer ɗaɗɗinoojo
+Buttu ɗerewol
+Format wakkati
+Suɓtu animation
+Binndol maaɗa…
+Foto ekraan Synapse
+Limngal ɓesnguun foto arande
+Emoji: yaaji e headset.
+Emoji animation: ina yaajaama e headset (ɓurii minti 2, taa ƴetta boyte ɗu)…
+Emoji: ina yaajaama e headset (ɓurii sekond sappo)…
+Ina wayla volume ɗaɓɓitiiɗum coggu systeem (wanaa tan haut-parleur).
+Kuutiniral coggu yi'aaka (wpctl walla pactl): volume walaa waylugo ɗoo.
+Walaa kaŋŋe synchro (walla mousepad taskaaka). Huutinir utilitaire synchro.
+ngonka anndaaka
+Profil annduɗe:
+Yi'ugol fenêtre huuwooɗum: {}
+Timmii.
+Ina huutinira wolde…
+Ina taarta ekraan…
+Taa ƴetta headset ndeen ɗon yaaja (ɓurii minti 5).
+Innde macro:
+Duumol (ms):
+Buttu yahdu ngu'u moƴƴaa.
+Sos macro arande (tab Macro).
+Kuugal {}
+Hesɗitingol wanyi walla ngol sakkitaama.
+Version fottaaɗum: <b>{}</b>  —  hesɗitiinde
+Version fottaaɗum: <b>{}</b>
+Daraja DPI {} hurminaama.
+Fréquence: {} Hz.
+Annduɗe: {} %.
+Daraja suuɗaaɗum e mousepad: {} % (hurminaama).
+Daraja suuɗaaɗum e mousepad: {} % (maɓɓinaama).
+Effet yaawɗe ɗum preset ɗe ina mbaawi suuɗeede e profil kaŋŋe. Effet annduɗe headset ɗe suuɗaama e app kono ngaɗa yaaji e headset.
+Ndaaroowo sinkaro {}…
+Tawaaki ndaare kaɓirɗe: {}
+Ɗiɗi ɗon sigaama {} yiytol e nder {}.
+Sinkaraama e <b>{}</b>
+Profil nawru kesum «{}»
+Ittu «{}» (nawru e profil kaɓirgol)?
+{} sinkaraaka ɓeydaa.
+{} tawnoo ngam nasti.
+{}: neldaama, kono hedfoon ngoo tabitaay.
+Finetre tawaaama: {}
+Hoorewol: {}
+Finetre tawaaka. Ha GNOME Wayland, dañ «Window Calls»; ha X11, paketeru x11-utils (xprop).
+Tawtoreeji tokkooje
+Nyiw tokkoore malla bootoŋ muusa…
+Winndugol: winndu ndaaroowo maa nder finetre ndee,
+refti nyiw «Gasa».
+Profil Global: wuurtaa duu; profil jannde ɗin ɓeydaaɗi dow mum, ɗin wondi koo ngoni.
+Profil ngoo wuurtanta no finetre yeeso wondi. Profil bannda jannde malla hoorewol wuurtataa gonɗum.
+Makro ɓoyndi ko tokkoore malla bootoŋ muusa diga hoore kaɓirgol (nyiw tokkoore → «Wurtin makro»). Winndugol dañda tokkooje winndaaɗe nder finetre winndugol.
+Nder Synapse, uddu finetre «Cuɓtu {}» ka tawtu foto ekraan finetre ndee (foto ɓurɗe ɓuri ngoodaa). To limngal yaaɗi, tawtu foto ɗiɗaɓo.
+Refti suɓtu fayl ngal.
+Foto ɓurɗe {} nastii. Limngal foto artungal (dow ñaamo) nder ekraan ndee woni noy? (1 to limngal dow)
+OpenRazer ko pinal leyɗe (GPLv2), tawaa e Razer Inc. ngalaa.
+• Luca Weiss (z3ntu) — jooɗiiɗo pinal
+• Terry Cain — cuɓtuɗo daemon e jiimooɓe artuɓe
+• Ekipp OpenRazer e fuu wallooɓe e ndaarooɓe.
+Limngal wallooɓe timmungal woni ha GitHub.
+OpenRazer sinkaraama / ɗum kesum. Naatu fahin malla fuɗɗu fahin to ɗum artungal sinkagol.
+Wurtin ekraan hedfoon ngoo {}?
+Neldugol ɗum ɓuri minti 5. Ƴuuɓaa malla mbaylaa hedfoon ngoo e ndeen.
+nder Farayse
+nder Engeleyse (artungal)
+nder Sinuwaaji
+Muusa maa gooto yimɓe bootoŋ tati ha ɓale. To bootoŋ walaa tawata foto ngam, nyiw «Tawtu» refti nyiw bootoŋ kala, diga yeeso haa ɓaawo. Bootoŋ jaabaaki tawtugol neldataa fuu: waawaaka cuɓtugol ɗum ɗo.
+Neldugol ɗemngal: {} %
+Sinkaragol yaawol e eɓɓaande
+Profil sawtu to haptik
+Sinkaru Razer Chroma
+e nder aaltaare
+wuurii
+anndaaka
+anndaaka
+doggol ɓooyɗum
+yiyaama {}
+tinndinaama {}
+{} {} saanga
+hoʼore
+hoʼore
+minti
+minti
+sekond
+sekond
+nyalaade
+nyalaade
+yontere
+yontere
+Sigaa sinkaraaɗum: <b>{}</b>{}
+—  ɓeydaama
+—  sigaa tawaaɗum: <b>{}</b>

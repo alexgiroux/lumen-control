@@ -1,0 +1,635 @@
+Makro
+Makro dem
+Gem dem wey connect
+Device dem wey dem find
+Oda tin dem wey connect
+Setting dem
+Tanks
+Language
+Arrange am as you want
+How e dey work
+Light
+Power
+Sound
+Better-better
+Maik
+Haptik
+OLED screen
+Sound balance
+Effect dem
+Studio
+Normal
+Profile
+New profile…
+Copy di profile…
+Delete di profile
+Manage profile dem for each app…
+Connect am to program…
+Light profile
+No one (no change di light)
+Profile name:
+Dis name don dey already.
+Profile dem for each app
+Use dis profile
+Make profile for dis app
+App
+Program
+Find app…
+Save
+Cancel
+Use am
+Delete
+Change name
+Copy
+Reset
+Refresh
+Start
+Stop
+Off am
+Comot
+Open Lumen Control
+Add
+Clear
+Change
+Finish
+Wait small
+Keyboard
+Mouse
+Keypad
+Mouse pad
+Headset
+Speaker dem
+Battery
+How light shine
+Sound level
+Left click
+Right click
+Wheel click
+Scroll up
+Scroll down
+Next profile
+Gaming mode
+When Gaming mode dey on:
+Off di Windows key
+Off di Menu key
+Off Alt + Tab
+Off Alt + F4
+Default value dem
+How e dey feel (DPI)
+Polling rate
+E dey charge
+E dey use battery
+Maik
+Audio sound balance
+Screen saver
+Language of OLED screen
+Sync
+Dem no find any device
+Side button dem
+Original key
+New macro
+Effect
+Colour
+Direction
+Mode
+Speed
+How long
+Steady
+Breathing
+Colour cycle
+Wave
+Round
+Fire
+E dey react
+Small wave
+Sea tide
+Anyhow
+Red
+Green
+Blue
+Off
+Hot
+Cold
+Slow
+Fast
+Low
+High
+Effect layer dem
+Add effect
+Select
+Pencil
+Fill
+Move
+Rubber
+Select everything
+Nothing select
+Off everything
+Undo (Ctrl+Z)
+Redo (Ctrl+Y)
+Fit am
+Properties
+Preview
+How e dey show
+Background
+Background wey dey react
+Fade
+Size
+Pattern dem
+Device dem
+Choose di devices wey dey involved.
+No layer
+Fill everything with di colour wey you choose
+Language of di app
+Follow di language of di system
+Language of di system:
+If di language of di system no dey, na French dem go use.
+General
+Show di list of buttons
+(nothing)
+Set am
+Find di side buttons
+Learn all di keys
+Forget wetin e don learn
+Use dis light for all di devices
+Battery level no dey available.
+Open di sync tool
+How often e dey check:
+Visualizer don stop.
+Visualizer dey run…
+Choose at least one device.
+Send am go headset
+Sound to vibration (dis device)
+Choose language
+Wen screen don off
+If nobody dey use am for (minutes)
+OpenRazer no see any Razer device.
+Settings: devices wey dem catch, OpenRazer
+● Remapping dey active — switch am off
+Click di window wey you want…
+Another program wey open (3 sec)…
+Join am to program
+Test di detection (3 sec)
+Install di GNOME detection extension
+Apps wey dem install
+Profile wey dey active
+Class / app_id get
+Window title get
+Go another window…
+How to learn di pad keys
+How to find di side buttons
+Switch di effect on again
+Profiles and layout
+E never dey available
+Quick choices  ▾
+Delete di layer wey you choose
+Stop to send go di devices
+Reset di layer
+Auto (automatic gain)
+Switch on for di apps wey you choose
+Sync for many devices
+Choose your device wey fit work:
+✔ Don sync
+E fail:
+Don pair:
+Change di audio counter make e suit you
+Reset am go di original values
+Change di banner make e suit you
+Top
+Choose emoji
+Search
+No emoji match.
+Change am based on
+Home screen update
+Update dey go on...
+Dem dey cancel am...
+Change di sound equalizer
+Change di system information make e suit you
+Choose picture
+We no fit read dis picture.
+OpenRazer website
+See all di people wey help (GitHub)
+Install OpenRazer
+Update OpenRazer
+No key dey assigned.
+Catch am
+Press di key
+Key assignment
+Original key / button
+Action
+Di key no go do anything again.
+Details
+Remove di assignment
+Add key
+Type
+Key
+Macro recording
+Find di window (3 sec)
+How e go start
+E never dey available for dis app.
+Left click (dem don lock am)
+Do left scroll again
+Sensitivity clutch
+Mouse button 5
+Mouse button 4
+Do right scroll again
+Change scroll mode
+Cycle through sensitivity levels
+How to remove sync
+Battery condition optimizer
+Sensitivity (%)
+Sound properties
+Sound normalization
+Bass boost
+Voice clearness
+Audio improvement
+Mic test
+Mic improvement
+Mic equalizer
+Mic monitoring (local effect)
+Vibration strength
+Content wey get Razer Sensa HD inside
+Vibration profiles for games
+How home screen dey show
+OLED screen brightness
+How long home screen go show
+Reduce OLED screen brightness
+Screen timeout options
+Switch off di light
+Wireless power saving
+Quick access modes
+Home screen
+Power saving
+Previous track
+Pad
+Forget di pad keys wey e don learn?
+Light effects
+Dem no fit delete di Global profile.
+Go right
+Go left
+Remove di headset settings from dis profile
+(No screensaver)
+Stereo
+Custom
+Game/chat balance
+Open di system sound settings
+High
+Screen language
+Advanced effects
+E never dey available for Linux.
+Games wey connect — profile for each app
+Detection
+Choose one program from di list.
+Wheel click
+Press dis key for di pad…
+Press dis button for di mouse…
+Previous
+Random breathing
+Spectrum (color based on frequencies)
+Density
+E dey color every LED wey you pass.
+E dey replace di LED area wey get di same color.
+E dey off every LED wey you pass.
+Sending don stop.
+Dem don save am and use am for di devices.
+New profile
+Copy di profile
+Rename di profile…
+Arrange di devices automatically
+No device dey found.
+Dem no fit rename di Global profile.
+You must keep at least one profile.
+Di name empty or dem don use am already.
+Go outside / from left to right
+Go inside / from right to left
+Start
+For random times
+Any time you press any key
+After
+E don off
+Default playback device
+One time
+Repeat as long as you hold di key
+Switch on / off
+e dey wake
+e connect
+e no connect
+dem no talk
+through di receiver
+just now
+Bring di device near di HyperSpeed dongle
+Remove sync
+Switch on di device and bring am near di dongle.
+Media information
+Font size
+Scroll direction
+Upper middle
+Controlled
+Balanced
+Audio to vibration: custom profile
+Save and close
+Headset status
+System information
+Banner
+CPU %
+CPU temperature
+GPU %
+GPU temperature
+Memory
+Headset battery
+Input source
+Mic local effect
+Chat balance
+Light brightness
+Switch on/off mic monitoring
+Default
+↻  Clockwise
+↺  Anti-clockwise
+Mute/Unmute sound
+Quick access modes
+Hold am (2 sec)
+Hold am (5 sec)
+Switch on sync mode.
+Gap between slides (sec)
+Temperature display
+Date format
+Emoji
+Import previews
+Choose di original headset model.
+Devices wey dem catch
+Media key
+All di buttons
+Dem don assign am
+Press + release
+Release
+E don off
+Remap am to one key
+Run macro
+Off di key
+● Record
+Create or choose macro first.
+Dem neva yet fit assign wheel tilt for Linux.
+Dem neva yet fit assign wheel rotation for mouse.
+Di mouse dey handle "Next profile" by itself.
+Di mouse dey handle "Change scroll mode" by itself.
+Di mouse dey handle "Cycle sensitivity stages" by itself.
+Click one button make you reprogram am; green frame = don assign am.
+Click one pad button make you reprogram am (first, press di physical key make di app learn am); green frame = don assign am.
+Click one button make you reprogram am. Di mouse dey handle wheel, tilt, DPI and profiles by itself.
+Mousepad lighting neva dey yet.
+HyperSpeed sync for plenty devices
+Don sync with <b>{}</b> — {} — battery: {}
+E dey make small sounds loud, like footsteps or whisper.
+E dey boost di low-frequency sounds for your device.
+E dey improve voice quality so say chat go clear and easy to hear.
+Note: di bass level go reduce.
+Di audio enhancement don save for di app (dem neva send am go di headset).
+Volume normalization dey keep di output level steady by reducing sudden loud sounds and raising soft sounds.
+Voice clarity dey separate your mic voice range and raise di volume.
+Active noise cancelling mic dey use separate mic to remove di noise wey dey around and make communication clear.
+Set di mic input threshold. Lower threshold go record more sound.
+E neva dey supported: use di system sound settings to test di mic.
+Mic: volume and mute don apply for di system; di rest don save for di app (dem neva send am go di headset).
+Di haptics profile don save for di app (dem neva send am go di headset).
+Di lighting don save for di app (dem neva send am go di headset).
+Di audio mode don save for di app (dem neva send am go di headset).
+Di game/chat balance don save for di app (dem neva send am go di headset).
+Headset buttons: don save (dem neva send am go di headset).
+Hold dis button make you use di Hypershift layer. Dem go only intercept am if di layer get at least one assignment.
+You no fit change left click so that you no go mistakenly lose di click.
+Create profile wey connect to one program: e go activate by itself when you dey use di program.
+Delete profile "{}"?
+Use di multi-device sync utility to sync di devices.
+Once di set percentage reach, di mousepad go stop to charge di device.
+No device dey paired with di receiver for now.
+Di lighting dey follow di computer sound (volume and frequency).
+Razer Kraken V4 Pro — lighting neva dey yet
+Visualizer need "parec" (pulseaudio-utils package) to read di computer sound.
+Choose one audio preset or adjust am to your taste.
+Your favourite audio equalizer go load by itself when game dey top di list. Di profile for each app dey set for di "Linked games" tab.
+Turn on to test di mic audio settings
+Hear your mic directly for di headset without amplification.
+When dis option dey on, di mic go stay active and di device no go enter wireless power-saving mode.
+E let you adjust di haptic strength of di device.
+Install di Razer Chroma app make you customize di haptics experience more with di Sensa HD haptics module.
+Choose how Razer Sensa HD Haptics go change audio to haptics, with preset or custom settings.
+Your favourite audio-to-haptics profile go load by itself when game dey front. Di profile for each app dey set for di "Linked games" tab.
+Customize di home screen wey dey show after some time wey you no use am. Personal images and animations neva dey supported: na only di original templates dey.
+Dis feature dey work for all OLED screens.
+Updating di OLED screen language fit reach 5 minutes. Make sure say di device dey connected and no touch di headset while dis dey happen.
+Adjust di delay (seconds) before di home screen go show.
+Reduce di OLED screen brightness after (minutes) of inactivity.
+Set di screensaver wey go show when di OLED screen dim.
+Di language don send. If di screen still dey show di old language, off di headset then on am again.
+E fail: {}. Try send am again (or go back to di original English).
+Di device go off after (minutes) of inactivity when e dey use battery.
+{}: don send go di headset.
+Di emoji dey send now, wait small seconds.
+Emoji: e fail: {}
+Dem don remove di headset settings from profile "{}".
+"{}" no dey available: python-evdev no dey ({}). Install am (python3-evdev package) then restart di app.
+Alt + Tab and Alt + F4 neva dey available.
+Di pad dey send ordinary keys: di app must know which position be which key. Click one position make e learn am, or teach all of dem at once.
+Di wheel (scroll and click) dey set for di right panel; you no need to teach dis action.
+Remapping no dey available: python-evdev no dey ({}). Install am then restart di app.
+Mousepad lighting neva dey for dis app yet.
+Settings no dey available: {}
+E fail: {}
+Dem no send di track title: {}
+Di audio counter don send go di headset with im options (media info, position, visualizer, style).
+E no fit save di lighting: {}
+OpenRazer no dey provide lighting settings for dis device.
+Dem no send di system info: {}
+mousepad (only "Static" and "Off" dey available)
+Dis program no get known window class: add am for di "Linked games" tab make di profile activate.
+Di assignments of each device dey set for im own tab when dem choose dis profile: e go activate by itself when di program dey front.
+Dem no detect di window (see README for di tools wey dem need: for GNOME Wayland you need di "Window Calls" extension).
+Choose one program: di profile go activate by itself when di program dey front.
+— no method dey available: na only di Global profile dem go apply.
+(e need detection extension: "Window Calls" or Lumen Control own)
+Press di physical pad key wey match di position wey dem ask for. Di remapping daemon go stop while e dey learn, then e go start again.
+Press di physical key wey dem ask for (from front to back of di mouse). Di remapping daemon go stop while e dey detect, then e go start again.
+"{}" don already use {}. Press another key.
+No mouse dey wey dem fit read: check say you dey di "input" group (log out then log in again after installation).
+Dem no fit reach OpenRazer ({}). Di openrazer-daemon dey run?
+Don apply: {}
+Click or drag rectangle make you select LEDs (Shift: add). Di color wey you choose go apply to di selection.
+Drag di device go where you want (di background dey move too).
+Effects and colors go only enter di device when you click "SAVE".
+{} LED don select
+Only one static layer dey: e dey save di colors wey you paint LED by LED.
+Start and end: dem neva yet active (di effect dey play continuously).
+Don save. Visualizer dey run: e go apply when e stop.
+Di devices wey dem support go work as display wey dey react to audio when you dey play music or other media.
+E neva dey available: Visualizer dey follow all di computer sound.
+Visualizer dey run: di device dey follow di sound.
+Visualizer need "parec" (pulseaudio-utils package) to read di sound.
+Make sure say di device dey HyperSpeed mode (2.4 G)
+Make sure say di device no connect through USB
+Comot di dongle from di device if e connect to di system.
+Hold any button for di device make e detect am.
+Pair two compatible devices to one Razer HyperPolling Wireless Dongle make your gaming space neat and wireless.
+Dey search (about 10 s)… Di devices wey don pair go disconnect small.
+As you dey pair, make sure say dis conditions dey met:
+Dem no find di device. Check di conditions above then try again (keyboard: switch to 2.4 G mode then hold one key while e dey search).
+E dey show di track title and artist name of di music or media wey dey play.
+E dey show waveform wey dey react to audio when you dey play music or media.
+Tip: use smaller font size or change di font type make more text show.
+Profile wey dey focus on deep bass with subwoofer-like response. Dem design am to add bass presence through physical feeling.
+Sounds dey rarely trigger haptics (including game chat).
+Balanced immersive profile. Dem optimize am for smooth response for calm scenes and strong response for high-intensity events.
+Sounds fit trigger haptics small (including game chat).
+Responsive profile wey optimize immersion and spatial awareness. Action-packed events go feel more alive and real.
+Sounds fit trigger haptics often (including game chat).
+Dey delete di previous language (about 10 seconds)…
+Abeg wait while dem dey update your device screen.
+Keep di device connected and Lumen Control dey run while e dey update.
+Clicking di wheel dey switch between di active modes. If na only volume dey active, e go mute.
+Switch audio source: 2.4 GHz > Bluetooth > Mixed sources.
+Turn on or off Bluetooth gaming mode (low-latency audio).
+Di option don save for di app. To send dis function go di headset neva dey supported: di headset dey keep im current function.
+Di cells wey you choose (empty cells go remain empty) and di spacing dey go di headset. Synapse no dey send di units and format go di headset: dem save am here.
+SYSTEM INFO  (click data make you add am for di first empty position)
+Import preview from Synapse screenshot…
+Dem no recognize di thumbnail: capture di whole Synapse window without zoom.
+Di daemon dey intercept keyboards/mice wey dia name get one of dis words (separated by comma):
+Dey update (dem go ask for password, some minutes)…
+Dem neva install OpenRazer. Without am lighting, DPI and battery no dey available.
+Automatic installation dey only with apt (Ubuntu/Debian). If no be so, follow di guide for openrazer.github.io.
+● Daemon dey run — window: {} — active profile: {} — {} devices dem intercept
+○ Remapping daemon don stop — run "lumen-remap" for terminal (or activate am for startup). Di settings still dey saved.
+{} key assignments wey dey use dis macro go delete.
+{} events
+Delete macro "{}"?{}
+Dem no detect di window (see README for di tools wey dem need).
+Left
+Right
+Headset base
+Accessory
+Layer
+Up
+Down
+Spectrum (rainbow)
+Star dem
+Bass (pulse)
+Volume (color wey you choose)
+Spectrum cycle
+Audio counter
+How di environment dey influence
+Animation
+Picture
+Press (hold am)
+Dynamic
+Voice gate
+Mic noise cancelling
+Volume normalization
+Choose color
+Name of di copy:
+Game profiles
+E dey start…
+Tartarus pad
+Teach di app dis pad key first.
+Volume mixer
+More chat
+More game
+Rename di profile
+Rename di layer
+Stop di effect
+(locked)
+Search for devices
+Personal (from Synapse)
+Where di picture dey
+Font type
+{} character dem
+Laptop battery
+Control button
+Time format
+Choose animation
+Your text…
+Synapse screenshot
+Number of di first thumbnail
+Emoji: don send go di headset.
+Animated emoji: dey send go di headset (about 2 minutes, no touch di box)…
+Emoji: dey send go di headset (about ten seconds)…
+E dey adjust di volume of di system default audio output (no be only di speakers).
+Dem no see audio tool (wpctl or pactl): you no fit adjust volume here.
+No synced device dey (or dem no fit read di mousepad). Use di sync utility.
+status no dey known
+Lighting profiles:
+Active window detection: {}
+E don finish.
+Dey apply di language…
+Dey prepare di screen…
+No touch di headset while e dey send (about 5 minutes).
+Name of di macro:
+Duration (ms):
+Di target key no valid.
+Create macro first (Macro tab).
+{} event
+Di update fail or dem cancel am.
+Version wey dey installed: <b>{}</b>  —  e dey up to date
+Version wey dey installed: <b>{}</b>
+DPI level {} don turn on.
+Frequency: {} Hz.
+Brightness: {} %.
+Limit wey dem save for di mousepad: {} % (e dey on).
+Limit wey dem save for di mousepad: {} % (e dey off).
+Quick effects na presets wey you fit save for di profile of one device. Dem dey save di lighting effects of di headset for di app but dem neva send dem go di headset.
+Dem de stop to sync {}…
+We no fit read di devices: {}
+{} preview don save for {}.
+Don sync with <b>{}</b>
+New light profile «{}»
+Delete «{}» (light and device profile)?
+{} no dey sync again.
+{} still dey pair.
+{}: don send am, but di headset no confirm.
+Window wey dem detect: {}
+Title: {}
+Dem no detect any window. For GNOME Wayland, install di «Window Calls» extension; for X11, di x11-utils (xprop) package.
+Key combination
+Press di key or di mouse button…
+Dem dey record: type your sequence for dis window,
+then click «Finish».
+Global profile: e dey always active; app profiles dey add on top and dem go win if e get conflict.
+Dis profile go active when di window wey dey front match. Profile wey no get app or title no dey ever active.
+Dem dey tie macro to key or mouse button from device page (click di key → «Run macro»). Di recording dey catch di keys wey dem type for di recording window.
+For Synapse, open di «Customize {}» window and take screenshot of dat window (di thumbnails must full). If di list dey scroll, take second screenshot after you scroll.
+Then choose di file.
+{} thumbnails don show. Wetin be di number of di first one (top left) for dis screenshot? (1 if di list dey di very top)
+OpenRazer na free (GPLv2) community project wey no get connection with Razer Inc.
+• Luca Weiss (z3ntu) — person wey dey lead di project
+• Terry Cain — person wey create di daemon and di original drivers
+• Di OpenRazer team and all di contributors and testers.
+Di full list of contributors dey for GitHub.
+OpenRazer don install / e dey up to date. Log in again or restart if na first installation.
+Set di headset screen {}?
+Di sending go take about 5 minutes. No unplug or off di headset for dat time.
+for French
+for English (original)
+for Chinese
+Your mouse get three buttons for di side. If one button no match di correct picture, click «Detect» then press each button, from front to back. Button wey no react to di detection no dey send any event (for example di sensitivity clutch wey di mouse dey manage): you no fit remap am here.
+Dem dey send di language: {} %
+Easy automatic sync
+Audio to haptic profile
+Install Razer Chroma
+e dey sleep
+e dey active
+we no know
+we no know
+old data
+last time wey dem see am {}
+dem read am {}
+{} {} don pass
+hour
+hours
+minute
+minutes
+second
+seconds
+day
+days
+week
+weeks
+Version wey dem install: <b>{}</b>{}
+—  e don up to date
+—  version wey dey available: <b>{}</b>

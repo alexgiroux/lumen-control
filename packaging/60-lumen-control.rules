@@ -1,0 +1,8 @@
+# Lumen Control: access for the logged-in user only (uaccess), without adding anyone to the "input" group.
+# The file number must stay below 73, where systemd applies the uaccess tag.
+KERNEL=="uinput", TAG+="uaccess", OPTIONS+="static_node=uinput"
+SUBSYSTEM=="input", KERNEL=="event*", ATTRS{id/vendor}=="1532", TAG+="uaccess"
+# HyperFlux V2 mat
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="1532", ATTRS{idProduct}=="00cf", TAG+="uaccess"
+# Kraken V4 Pro hub
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="1532", ATTRS{idProduct}=="0568", TAG+="uaccess"

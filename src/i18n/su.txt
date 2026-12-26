@@ -1,0 +1,635 @@
+Makro
+Makro
+Kaulinan nu patali
+Parabot nu kapendak
+Parabot tambahan
+Setélan
+Kiridit
+Basa
+Saluyukeun
+Kinerja
+Lampu
+Daya
+Sora
+Paningkatan
+Mikropon
+Haptik
+Layar OLED
+Ékualiser
+Éfék
+Studio
+Standar
+Profil
+Profil anyar…
+Duplikasi profil…
+Hapus profil
+Atur profil per aplikasi…
+Patalikeun jeung program…
+Profil lampu
+Teu aya (ulah ngarobah lampu)
+Ngaran profil:
+Ngaran ieu geus aya.
+Profil per aplikasi
+Paké profil ieu
+Jieun profil pikeun aplikasi ieu
+Aplikasi
+Program
+Pilarian aplikasi…
+Simpen
+Bolay
+Terapkeun
+Hapus
+Ganti ngaran
+Duplikasi
+Setél ulang
+Segerkeun
+Mimitian
+Eureunkeun
+Pareuman
+Kaluar
+Buka Lumen Control
+Tambahkeun
+Beresihan
+Robah
+Réngsé
+Eureun sakedap
+Kibor
+Beurit
+Kipad
+Alas beurit
+Headset
+Spiker
+Batré
+Caang
+Volume
+Klik kénca
+Klik katuhu
+Klik roda
+Gulung ka luhur
+Gulung ka handap
+Profil satuluyna
+Mode kaulinan
+Lamun mode Gaming aktif:
+Pareuman tombol Windows
+Pareuman tombol Ménu
+Pareuman Alt + Tab
+Pareuman Alt + F4
+Nilai bawaan
+Sensitipitas (DPI)
+Laju polling
+Keur ngecas
+Maké batré
+Mikropon
+Ékualiser audio
+Screen saver
+Basa layar OLED
+Sinkronisasi
+Teu aya parabot nu kapendak
+Tombol gigir
+Tombol asli
+Makro anyar
+Éfék
+Warna
+Arah
+Mode
+Kagancangan
+Lilana
+Statik
+Ngambekan
+Siklus warna
+Ombak
+Buleud
+Seuneu
+Réaktif
+Ripple
+Pasang surut
+Acak
+Beureum
+Héjo
+Biru
+Pareum
+Haneut
+Tiis
+Laun
+Gancang
+Handap
+Luhur
+Lapisan éfék
+Tambahkeun éfék
+Pilihan
+Pinsil
+Eusian
+Pindahkeun
+Pamupus
+Pilih kabéh
+Euweuh pilihan
+Pareuman kabéh
+Batalkeun (Ctrl+Z)
+Ulangan (Ctrl+Y)
+Saluyukeun ukuran
+Properti
+Pratayang
+Visualisasi
+Latar pungkur
+Latar pungkur réaktif
+Pangurangan
+Skala
+Pola
+Parabot
+Pilih parabot nu aya patalina.
+Euweuh lapisan
+Eusian kabéh ku warna nu dipilih
+Basa aplikasi
+Turutan basa sistem
+Basa sistem:
+Lamun basa sistem teu sadia, basa Perancis anu dipaké.
+Umum
+Témbongkeun daptar tombol
+(euweuh)
+Setél
+Deteksi tombol sisi
+Diajar sakabéh tombol
+Poho kana pangajaran
+Terapkeun cahaya ieu ka sakabéh parangkat
+Tingkat batré teu sayogi.
+Buka utilitas sinkronisasi
+Frékuénsi polling:
+Visualizer dieureunkeun.
+Visualizer keur jalan…
+Pilih sahanteuna hiji parangkat.
+Kirim ka headset
+Audio ka haptik (parangkat ieu)
+Pilih basa
+Waktu layar pareum
+Lamun teu aktif salila (ménit)
+Euweuh parangkat Razer anu kadeteksi ku OpenRazer.
+Setélan: parangkat anu dicegat, OpenRazer
+● Pemetaan ulang aktif — pareuman
+Klik jandéla anu dipikahoyong…
+Program séjén anu muka (3 detik)…
+Pakait jeung program
+Uji deteksi (3 detik)
+Pasang éksténsi deteksi GNOME
+Aplikasi anu kapasang
+Profil diaktipkeun
+Kelas / app_id ngandung
+Judul jandéla ngandung
+Pindah ka jandéla séjén…
+Diajar tombol pad
+Deteksi tombol sisi
+Aktipkeun deui éfék
+Profil jeung tata letak
+Can sayogi
+Pilihan gancang  ▾
+Pupus lapisan anu dipilih
+Eureunkeun pangiriman ka parangkat
+Réset lapisan
+Otomatis (gain otomatis)
+Aktipkeun pikeun aplikasi anu dipilih
+Sinkronisasi pikeun sababaraha parangkat
+Pilih parangkat anjeun anu cocog:
+✔ Geus singkron
+Gagal:
+Geus dipasangkeun:
+Saluyukeun itungan audio
+Réset ka nilai awal
+Saluyukeun spanduk
+Luhur
+Pilih émotikon
+Panggihan
+Euweuh émotikon anu cocog.
+Saluyukeun dumasar kana
+Pembaruan layar utama
+Keur diropéa...
+Keur dibatalkeun...
+Robah ékualiser sora
+Saluyukeun émbaran sistem
+Pilih gambar
+Gambar ieu teu bisa dibaca.
+Situs OpenRazer
+Témbongkeun sakabéh kontributor (GitHub)
+Pasang OpenRazer
+Ropéa OpenRazer
+Euweuh tombol anu ditugaskeun.
+Rékam
+Pencét tombol
+Pangaturan tombol
+Tombol / tombol asal
+Aksi
+Tombol moal ngalakukeun nanaon deui.
+Rincian
+Cabut pangaturan
+Tambahkeun tombol
+Jenis
+Tombol
+Rékaman makro
+Deteksi jandéla (3 detik)
+Mode peluncuran
+Can sayogi dina aplikasi ieu.
+Klik kenca (dikonci)
+Ulang gulung ka kenca
+Klac sensitivitas
+Tombol mouse 5
+Tombol mouse 4
+Ulang gulung ka katuhu
+Robah mode gulung
+Puter tingkat sensitivitas
+Mantun sinkronisasi
+Pangoptimal kaayaan batré
+Sensitivitas (%)
+Sipat sora
+Normalisasi sora
+Penguat bass
+Kajelasan sora
+Paningkatan audio
+Tés mikropon
+Paningkatan mikropon
+Ékualiser mikropon
+Pamantauan mikropon (pangaruh lokal)
+Inténsitas haptik
+Eusi jeung Razer Sensa HD kaasup
+Profil haptik pikeun kaulinan
+Tampilan layar utama
+Kacaangan layar OLED
+Lilana témbong layar utama
+Kurangan kacaangan layar OLED
+Pilihan wates waktu layar
+Pareuman cahaya
+Ngirit daya nirkabel
+Mode aksés gancang
+Layar utama
+Ngirit daya
+Lagu saméméhna
+Pad
+Poho kana tombol pad anu geus diajar?
+Éfék cahaya
+Profil Global teu bisa dipupus.
+Ka katuhu
+Ka kenca
+Piceun setélan headset tina profil ieu
+(Taya screensaver)
+Stéréo
+Khusus
+Kasaimbangan kaulinan/obrolan
+Buka setélan sora sistem
+Luhur
+Basa layar
+Éfék canggih
+Can sayogi di Linux.
+Kaulinan nu patali — profil per aplikasi
+Deteksi
+Pilih program tina daptar.
+Klik roda
+Pencét tombol pad ieu…
+Pencét tombol mouse ieu…
+Saméméhna
+Napas acak
+Spéktrum (warna nurutkeun frékuénsi)
+Kapadetan
+Mewarnaan unggal LED anu dilangkungan.
+Ngagantikeun wewengkon LED nu warnana sarua.
+Mareuman unggal LED anu dilangkungan.
+Pangiriman dieureunkeun.
+Disimpen jeung diterapkeun ka parangkat.
+Profil anyar
+Duplikat profil
+Ganti ngaran profil…
+Susun parangkat sacara otomatis
+Euweuh parangkat anu kadeteksi.
+Profil Global teu bisa diganti ngaranna.
+Sahanteuna kudu aya hiji profil.
+Ngaran kosong atawa geus dipaké.
+Ka luar / ti kenca ka katuhu
+Ka jero / ti katuhu ka kenca
+Awal
+Dina waktu acak
+Unggal tombol dipencét
+Sanggeus
+Dipareuman
+Parangkat puter standar
+Sakali
+Ulang salila tombol dicekel
+Gantian hurung / pareum
+hudang
+nyambung
+teu nyambung
+teu disebutkeun
+ngaliwatan panarima
+karék waé
+Deukeutkeun parangkat ka dongle HyperSpeed
+Mantun sinkronisasi
+Hurungkeun parangkat tuluy deukeutkeun ka dongle.
+Émbaran média
+Ukuran font
+Arah gulung
+Tengah luhur
+Dikadalikeun
+Saimbang
+Audio ka haptik: profil khusus
+Simpen jeung tutup
+Status headset
+Émbaran sistem
+Spanduk
+% CPU
+Suhu CPU
+% GPU
+Suhu GPU
+Mémori
+Batré headset
+Sumber input
+Pangaruh lokal mikropon
+Kasaimbangan obrolan
+Kacaangan cahaya
+Aktipkeun/pareuman pamantauan mikropon
+Standar
+↻  Saluyu jarum jam
+↺  Lawan jarum jam
+Bisukeun/Aktipkeun sora
+Mode aksés gancang
+Cekel (2 detik)
+Cekel (5 detik)
+Aktipkeun mode sinkronisasi.
+Jarak antara slide (detik)
+Tampilan suhu
+Format tanggal
+Émotikon
+Impor pratinjau
+Pilih modél asli headset.
+Parangkat anu dicegat
+Tombol média
+Kabéh tombol
+Ditugaskeun
+Pencét + leupaskeun
+Leupaskeun
+Dipareuman
+Pétakeun deui ka tombol
+Jalankeun makro
+Pareuman tombol
+● Rékam
+Jieun atawa pilih makro heula.
+Miringna roda can bisa ditugaskeun di Linux.
+Puteran roda can bisa ditugaskeun dina beurit.
+"Profil salajengna" diurus ku beuritna sorangan.
+"Robah mode gulung" diurus ku beuritna sorangan.
+"Robah-robah tingkat sensitipitas" diurus ku beuritna sorangan.
+Klik hiji tombol pikeun diprogram ulang; pigura héjo = geus ditugaskeun.
+Klik hiji tombol pad pikeun diprogram ulang (mimiti, pencét tombol fisikna sangkan aplikasi diajar); pigura héjo = geus ditugaskeun.
+Klik hiji tombol pikeun diprogram ulang. Roda, miring, DPI jeung profil diurus ku beuritna sorangan.
+Lampu mousepad can sayogi.
+Sinkronisasi HyperSpeed pikeun sababaraha alat
+Geus sinkron jeung <b>{}</b> — {} — batre: {}
+Ngagedékeun sora leutik saperti léngkah suku atawa bisik-bisik.
+Ningkatkeun sora frékuénsi handap ti alat anjeun.
+Ningkatkeun kualitas sora sangkan obrolan écés jeung gampang kaharti.
+Catetan: tingkat bass bakal turun.
+Paningkatan audio geus disimpen dina aplikasi (can dikirim ka headset).
+Normalisasi volume ngajaga tingkat kaluaran tetep ku cara ngurangan sora tarik kasarengan jeung naékkeun sora hérang.
+Kajelasan sora misahkeun rentang sora mikrofon anjeun jeung naékkeun volumena.
+Pambatalan sora ribut aktif mikrofon maké mikrofon nu misah pikeun miceun sora ribut sakurilingna jeung ngahasilkeun komunikasi nu bersih.
+Setél ambang input mikrofon. Ambang nu leuwih handap bakal ngarékam leuwih loba sora.
+Can dirojong: paké setélan sora sistem pikeun nguji mikrofon.
+Mikrofon: volume jeung bisu geus diterapkeun ka sistem; sésana disimpen dina aplikasi (can dikirim ka headset).
+Profil haptik geus disimpen dina aplikasi (can dikirim ka headset).
+Lampu geus disimpen dina aplikasi (can dikirim ka headset).
+Mode audio geus disimpen dina aplikasi (can dikirim ka headset).
+Kasaimbangan kaulinan/obrolan geus disimpen dina aplikasi (can dikirim ka headset).
+Tombol headset: geus disimpen (can dikirim ka headset).
+Tahan tombol ieu pikeun maké lapisan Hypershift. Ngan dicegat lamun lapisanna boga sahanteuna hiji penugasan.
+Klik kénca teu bisa dirobah sangkan anjeun teu kaleungitan klik sacara teu kahaja.
+Jieun profil nu disambungkeun ka hiji program: otomatis aktif lamun anjeun maké program éta.
+Hapus profil "{}"?
+Paké utilitas sinkronisasi multi-alat pikeun nyinkronkeun alat.
+Lamun persentase nu disetél geus kahontal, mousepad eureun ngecas alat.
+Ayeuna euweuh alat nu dipasangkeun ka panarima.
+Lampu nuturkeun sora komputer (volume jeung frékuénsi).
+Razer Kraken V4 Pro — lampu can sayogi
+Visualizer peryogi "parec" (paket pulseaudio-utils) pikeun maca sora komputer.
+Pilih préset audio atawa saluyukeun jiga kahayang anjeun.
+Ékualiser audio karesep anjeun otomatis dimuat lamun kaulinan aya di luhur daptar. Profil unggal aplikasi disetél dina tab "Kaulinan nu disambungkeun".
+Aktipkeun pikeun nguji setélan audio mikrofon
+Dengekeun mikrofon anjeun langsung dina headset tanpa panguatan.
+Lamun pilihan ieu diaktipkeun, mikrofon tetep aktif jeung alat teu asup mode hémat daya nirkabel.
+Ngidinan anjeun nyaluyukeun kakuatan haptik alat.
+Pasang aplikasi Razer Chroma pikeun leuwih nyaluyukeun pangalaman haptik maké modul haptik Sensa HD.
+Pilih kumaha Razer Sensa HD Haptics ngarobah audio jadi haptik, maké préset atawa setélan khusus.
+Profil audio-ka-haptik karesep anjeun otomatis dimuat lamun kaulinan aya di hareup. Profil unggal aplikasi disetél dina tab "Kaulinan nu disambungkeun".
+Saluyukeun layar utama nu muncul sanggeus sawatara waktu teu aktif. Gambar jeung animasi pribadi can dirojong: ngan citakan asli nu sayogi.
+Fitur ieu lumaku dina sakabéh layar OLED.
+Ngapdet basa layar OLED bisa nepi ka 5 menit. Pastikeun alat nyambung jeung ulah noél headset salila ieu.
+Saluyukeun waktu reureuh (detik) saméméh layar utama muncul.
+Turunkeun caangna layar OLED sanggeus (menit) teu aktif.
+Setél screensaver nu muncul waktu layar OLED surem.
+Basa geus dikirim. Lamun layar masih nembongkeun basa heubeul, pareuman terus hurungkeun deui headset.
+Gagal: {}. Cobaan ngirim deui (atawa balik ka basa Inggris asli).
+Alat pareum sanggeus (menit) teu aktif waktu maké batre.
+{}: geus dikirim ka headset.
+Émoji geus keur dikirim, antosan sababaraha detik.
+Émoji: gagal: {}
+Setélan headset geus dipiceun tina profil "{}".
+"{}" teu sayogi: python-evdev euweuh ({}). Pasang (paket python3-evdev) terus mimitian deui aplikasi.
+Alt + Tab jeung Alt + F4 can sayogi.
+Pad ngirim tombol biasa: aplikasi kudu apal posisi mana tombol naon. Klik hiji posisi pikeun ngajarkeun, atawa ajarkeun sakabéhna sakaligus.
+Roda (gulung jeung klik) disetél dina panél katuhu; tindakan ieu teu kudu diajarkeun.
+Pemetaan ulang teu sayogi: python-evdev euweuh ({}). Pasang terus mimitian deui aplikasi.
+Lampu mousepad can sayogi dina aplikasi ieu.
+Setélan teu sayogi: {}
+Gagal: {}
+Judul lagu teu dikirim: {}
+Pangitung audio geus dikirim ka headset sareng pilihanana (inpo média, posisi, visualizer, gaya).
+Teu bisa nyimpen lampu: {}
+OpenRazer teu nyadiakeun setélan lampu pikeun alat ieu.
+Inpo sistem teu dikirim: {}
+mousepad (ngan "Statis" jeung "Pareum" nu sayogi)
+Program ieu teu boga kelas jandéla nu dipikawanoh: lebetkeun dina tab "Kaulinan nu disambungkeun" sangkan profil aktif.
+Penugasan unggal alat disetél dina tabna sorangan nalika profil ieu dipilih: otomatis aktif lamun program aya di hareup.
+Jandéla teu kadeteksi (tingali README pikeun alat nu diperlukeun: dina GNOME Wayland peryogi éksténsi "Window Calls").
+Pilih hiji program: profil otomatis aktif lamun program aya di hareup.
+— euweuh cara nu sayogi: ngan profil Global nu diterapkeun.
+(peryogi éksténsi déteksi: "Window Calls" atawa kagungan Lumen Control)
+Pencét tombol fisik pad nu cocog jeung posisi nu dipénta. Daemon pemetaan ulang eureun salila diajar, terus mimiti deui.
+Pencét tombol fisik nu dipénta (ti hareup ka tukang beurit). Daemon pemetaan ulang eureun salila déteksi, terus mimiti deui.
+{} geus dipaké ku "{}". Pencét tombol séjén.
+Euweuh beurit nu bisa dibaca: pariksa yén anjeun aya dina grup "input" (kaluar terus lebet deui sanggeus instalasi).
+OpenRazer teu kahontal ({}). Naha daemon openrazer-daemon keur jalan?
+Geus diterapkeun: {}
+Klik atawa seret pasagi panjang pikeun milih LED (Shift: tambahan). Warna nu dipilih diterapkeun kana pilihan.
+Seret alat ka mana waé anjeun hoyong (latar ogé milu mindahkeun).
+Éfék jeung warna ngan dikirim ka alat lamun anjeun ngaklik "SIMPEN".
+{} LED dipilih
+Ngan aya hiji lapisan statis: nyimpen warna nu anjeun lukis LED per LED.
+Awal jeung tungtung: can aktif (éfék dimaénkeun terus-terusan).
+Geus disimpen. Visualizer keur jalan: bakal diterapkeun nalika eureun.
+Alat nu dirojong bakal dianggo minangka tampilan nu ngaréspon kana audio nalika muter musik atawa média séjén.
+Can sayogi: Visualizer nuturkeun sakabéh sora komputer.
+Visualizer keur jalan: alat nuturkeun sora.
+Visualizer peryogi "parec" (paket pulseaudio-utils) pikeun maca sora.
+Pastikeun alat aya dina mode HyperSpeed (2.4 G)
+Pastikeun alat teu disambungkeun ngaliwatan USB
+Cabut dongle tina alat lamun disambungkeun ka sistem.
+Tahan sagala tombol dina alat sangkan bisa kadeteksi.
+Pasangkeun dua alat nu cocog jeung hiji Razer HyperPolling Wireless Dongle sangkan tempat maén game anjeun rapih jeung tanpa kabel.
+Keur néangan (kira-kira 10 detik)… Alat nu geus dipasangkeun bakal pegat sakedap.
+Nalika masangkeun, pastikeun kaayaan ieu kacumponan:
+Alat teu kapanggih. Pariksa kaayaan di luhur terus cobaan deui (kibor: pindah ka mode 2.4 G terus tahan hiji tombol nalika néangan).
+Nembongkeun judul lagu jeung ngaran artis tina musik atawa média nu keur dimaénkeun.
+Nembongkeun wangun gelombang nu ngaréspon kana audio nalika muter musik atawa média.
+Tip: paké ukuran fon nu leuwih leutik atawa robah jenis fon pikeun nembongkeun leuwih loba téks.
+Profil nu museur kana bass jero kalayan réspon siga subwoofer. Dirancang pikeun nambahan ayana bass ngaliwatan rasa fisik.
+Sora jarang nyababkeun haptik (kaasup obrolan kaulinan).
+Profil saimbang nu ngaleungitkeun diri. Dioptimalkeun pikeun réspon lemes dina adegan tenang jeung kuat dina kajadian inténsitas luhur.
+Sora bisa rada nyababkeun haptik (kaasup obrolan kaulinan).
+Profil réspon nu ngaoptimalkeun rasa kalelep jeung kasadaran spasial. Kajadian pinuh aksi karasa leuwih hirup jeung nyata.
+Sora bisa remen nyababkeun haptik (kaasup obrolan kaulinan).
+Ngahapus basa saméméhna (kira-kira 10 detik)…
+Mangga antosan bari layar alat anjeun diapdet.
+Jaga alat tetep nyambung jeung Lumen Control tetep jalan salila ngapdet.
+Ngaklik roda ngagonta-ganti mode nu aktif. Lamun ngan volume nu aktif, bakal bisu.
+Ngaganti sumber audio: 2.4 GHz > Bluetooth > Sumber campuran.
+Aktipkeun atawa nonaktipkeun mode gaming Bluetooth (audio laténsi handap).
+Pilihan disimpen dina aplikasi. Ngirim fungsi ieu ka headset can dirojong: headset tetep ngagunakeun fungsi ayeuna.
+Sél nu dipilih (sél kosong tetep kosong) jeung jarak dikirim ka headset. Synapse teu ngirim unit jeung format ka headset: disimpen di dieu.
+INPO SISTEM  (klik data pikeun nambahkeun kana posisi kosong kahiji)
+Impor pratayang tina tangkapan layar Synapse…
+Gambar leutik teu dikenal: tangkep sakabéh jandéla Synapse tanpa zoom.
+Daemon nyegat kibor/beurit nu ngaranna ngandung salah sahiji kecap ieu (dipisah koma):
+Keur ngapdet (bakal dipénta kecap sandi, sababaraha menit)…
+OpenRazer can dipasang. Tanpa éta lampu, DPI jeung batre teu sayogi.
+Instalasi otomatis ngan sayogi ku apt (Ubuntu/Debian). Mun henteu, tuturkeun pituduh di openrazer.github.io.
+● Daemon jalan — jandéla: {} — profil aktif: {} — {} alat dicegat
+○ Daemon pemetaan ulang eureun — jalankeun "lumen-remap" dina terminal (atawa aktipkeun nalika mimiti). Setélan masih disimpen.
+{} penugasan tombol nu maké makro ieu bakal dihapus.
+{} kajadian
+Hapus makro "{}"?{}
+Jandéla teu kadeteksi (tingali README pikeun alat nu diperlukeun).
+Kénca
+Katuhu
+Dasar headset
+Aksésoris
+Lapisan
+Luhur
+Handap
+Spéktrum (katumbiri)
+Béntang
+Bass (denyut)
+Volume (warna nu dipilih)
+Siklus spéktrum
+Pangitung audio
+Pangaruh lingkungan
+Animasi
+Gambar
+Pencét (tahan)
+Dinamis
+Gerbang sora
+Peredam ribut mikrofon
+Normalisasi volume
+Pilih warna
+Ngaran salinan:
+Profil kaulinan
+Keur ngamimitian…
+Pad Tartarus
+Ajarkeun heula aplikasi tombol pad ieu.
+Mixer volume
+Leuwih loba obrolan
+Leuwih loba kaulinan
+Ganti ngaran profil
+Ganti ngaran lapisan
+Eureunkeun éfék
+(dikonci)
+Néangan alat
+Pribadi (ti Synapse)
+Posisi gambar
+Jenis fon
+{} karakter
+Batre laptop
+Tombol kontrol
+Format jam
+Pilih animasi
+Téks anjeun…
+Tangkapan layar Synapse
+Nomer gambar leutik kahiji
+Émoji: geus dikirim ka headset.
+Émoji animasi: keur dikirim ka headset (kira-kira 2 menit, ulah noél kotakna)…
+Émoji: keur dikirim ka headset (kira-kira sapuluh detik)…
+Nyetél volume kaluaran audio baku sistem (lain ngan spiker).
+Alat audio teu kapanggih (wpctl atawa pactl): volume teu bisa disetél di dieu.
+Euweuh alat nu disinkronkeun (atawa mousepad teu bisa dibaca). Paké utilitas sinkronisasi.
+status teu kanyahoan
+Profil lampu:
+Déteksi jandéla aktif: {}
+Réngsé.
+Keur nerapkeun basa…
+Keur nyiapkeun layar…
+Ulah noél headset salila ngirim (kira-kira 5 menit).
+Ngaran makro:
+Lilana (ms):
+Tombol tujuan teu valid.
+Jieun makro heula (tab Makro).
+{} kajadian
+Ngapdet gagal atawa dibatalkeun.
+Versi nu geus dipasang: <b>{}</b>  —  panganyarna
+Versi nu geus dipasang: <b>{}</b>
+Tingkat DPI {} geus diaktipkeun.
+Frékuénsi: {} Hz.
+Caang: {} %.
+Wates nu disimpen dina mousepad: {} % (aktip).
+Wates nu disimpen dina mousepad: {} % (pareum).
+Éfék gancang téh préset nu bisa disimpen dina profil alat. Éfék lampu headset disimpen dina aplikasi tapi can dikirim ka headset.
+Ngeureunkeun sinkronisasi {}…
+Alat teu bisa dibaca: {}
+{} pratayang disimpen dina {}.
+Disinkronkeun jeung <b>{}</b>
+Profil cahaya anyar «{}»
+Hapus «{}» (cahaya jeung profil alat)?
+{} teu disinkronkeun deui.
+{} masih dipasangkeun.
+{}: geus dikirim, tapi headset teu mastikeun.
+Jandela kapanggih: {}
+Judul: {}
+Euweuh jandela kapanggih. Dina GNOME Wayland, pasang éksténsi «Window Calls»; dina X11, pakét x11-utils (xprop).
+Kombinasi tombol
+Pencét tombol atawa tombol beurit…
+Keur ngarékam: ketik runtuyan anjeun dina jandela ieu,
+terus klik «Réngsé».
+Profil Global: salawasna aktif; profil aplikasi ditambahkeun di luhurna jeung meunang lamun aya konflik.
+Profil ieu aktif lamun jandela di payun cocog. Profil tanpa aplikasi atawa judul moal pernah aktif.
+Makro dihijikeun kana tombol atawa tombol beurit tina kaca alat (klik tombol → «Jalankeun makro»). Rékaman nyokot tombol anu diketik dina jandela rékaman.
+Dina Synapse, buka jandela «Saluyukeun {}» terus candak screenshot jandela éta (thumbnail kudu pinuh). Lamun daptar ngagulung, candak screenshot kadua sanggeus ngagulung.
+Terus pilih berkasna.
+{} thumbnail kaanalisa. Nomer sabaraha thumbnail anu kahiji (luhur kénca) dina screenshot ieu? (1 lamun daptar aya di pangluhurna)
+OpenRazer mangrupa proyék komunitas bébas (GPLv2) anu teu aya hubunganana jeung Razer Inc.
+• Luca Weiss (z3ntu) — pananggung jawab proyék
+• Terry Cain — nu nyieun daemon jeung driver aslina
+• Tim OpenRazer jeung sakabéh kontributor jeung panguji.
+Daptar lengkep kontributor aya di GitHub.
+OpenRazer geus dipasang / anyar. Asup deui atawa hurungkeun deui lamun ieu pamasangan kahiji.
+Setél layar headset {}?
+Ngirimna butuh kira-kira 5 menit. Ulah nyabut atawa pareuman headset salila éta.
+dina basa Perancis
+dina basa Inggris (asli)
+dina basa Tionghoa
+Beuritna boga tilu tombol di sisi. Lamun aya tombol anu teu cocog jeung gambar anu bener, klik «Deteksi» terus pencét unggal tombol, ti hareup ka tukang. Tombol anu teu ngabales deteksi teu ngirim acara naon waé (contona clutch sensitivitas anu diatur ku beurit): teu bisa dipetakeun deui didieu.
+Ngirim basa: {} %
+Sinkronisasi otomatis gampang
+Profil audio ka haptik
+Pasang Razer Chroma
+keur sare
+aktif
+teu dipikanyaho
+teu dipikanyaho
+data heubeul
+panungtungan katingali {}
+dibaca {}
+{} {} katukang
+jam
+jam
+menit
+menit
+detik
+detik
+poé
+poé
+minggu
+minggu
+Versi anu dipasang: <b>{}</b>{}
+—  pangbaruna
+—  versi sadia: <b>{}</b>

@@ -1,0 +1,635 @@
+Makiro
+Àwọn makiro
+Àwọn eré tó jọmọ
+Àwọn ẹ̀rọ tí a rí
+Àwọn ohun èlò àfikún
+Àwọn ètò
+Ìdúpẹ́
+Èdè
+Ṣe àtúnṣe
+Iṣẹ́ ṣíṣe
+Ìmọ́lẹ̀
+Agbára
+Ohùn
+Ìmúdára
+Gbohùngbohùn
+Haptiki
+Ìfihàn OLED
+Olùṣe ìwọ̀ntúnwọ̀nsì ohùn
+Àwọn ipa
+Ṣtúdíò
+Déédé
+Àkọsílẹ̀
+Àkọsílẹ̀ tuntun…
+Ṣe ẹ̀dà àkọsílẹ̀…
+Pa àkọsílẹ̀ rẹ́
+Ṣàkóso àwọn àkọsílẹ̀ fún ìṣàmúlò kọ̀ọ̀kan…
+So mọ́ ètò kan…
+Àkọsílẹ̀ ìmọ́lẹ̀
+Kò sí (má yí ìmọ́lẹ̀ padà)
+Orúkọ àkọsílẹ̀:
+Orúkọ yìí ti wà tẹ́lẹ̀.
+Àwọn àkọsílẹ̀ fún ìṣàmúlò kọ̀ọ̀kan
+Lo àkọsílẹ̀ yìí
+Ṣẹ̀dá àkọsílẹ̀ fún ìṣàmúlò yìí
+Ìṣàmúlò
+Ètò
+Wá ìṣàmúlò…
+Fipamọ́
+Fagilé
+Lò ó
+Pa rẹ́
+Tún orúkọ sọ
+Ṣe ẹ̀dà
+Tún tò
+Sọ di tuntun
+Bẹ̀rẹ̀
+Dúró
+Pa
+Jáde
+Ṣí Lumen Control
+Fi kún
+Pa á mọ́
+Ṣàtúnṣe
+Parí
+Dúró díẹ̀
+Bọ́tìnì kíbọ́ọ̀dù
+Asin
+Bọ́tìnì nọ́ńbà
+Ìtẹ́lẹ̀ asin
+Agbọ́rọ̀-orí
+Àwọn agbóhùnsáfẹ́fẹ́
+Bátìrì
+Ìmọ́lẹ̀ ojú
+Ìwọ̀n ohùn
+Tẹ òsì
+Tẹ ọ̀tún
+Tẹ kẹ̀kẹ́
+Yí sókè
+Yí sísàlẹ̀
+Àkọsílẹ̀ tó tẹ̀lé
+Ipò eré
+Nígbà tí ipò Gaming bá ṣí:
+Pa bọ́tìnì Windows
+Pa bọ́tìnì Àtòjọ
+Pa Alt + Tab
+Pa Alt + F4
+Àwọn iye àtìbẹ̀rẹ̀
+Ìmọ̀lára (DPI)
+Ìwọ̀n ìbéèrè
+Ó ń gba agbára
+Lórí bátìrì
+Gbohùngbohùn
+Olùṣe ìwọ̀ntúnwọ̀nsì ohùn
+Ààbò ojú ìbòjú
+Èdè ìfihàn OLED
+Ìṣọ̀kan
+A kò rí ẹ̀rọ kankan
+Àwọn bọ́tìnì ẹ̀gbẹ́
+Bọ́tìnì àtijọ́
+Makiro tuntun
+Ipa
+Àwọ̀
+Ìtọ́sọ́nà
+Ipò
+Ìyára
+Gígùn àkókò
+Dídúró
+Mímí
+Ìyípo àwọ̀
+Ìgbì
+Ìrísí yíyípo
+Iná
+Ó ń dáhùn
+Ìrúkèrúdò
+Ìgbì omi òkun
+Láìròtẹ́lẹ̀
+Pupa
+Àwọ̀ ewé
+Búlúù
+Pípa
+Gbóná
+Tútù
+Díẹ̀díẹ̀
+Kíákíá
+Kékeré
+Gíga
+Àwọn ìpele ipa
+Fi ipa kún
+Àṣàyàn
+Ìkọ̀wé
+Kún
+Gbé
+Ohun ìparẹ́
+Yan gbogbo rẹ̀
+Kò sí àṣàyàn
+Pa gbogbo rẹ̀
+Dá padà (Ctrl+Z)
+Tún ṣe (Ctrl+Y)
+Mú bá a mu
+Àwọn ànímọ́
+Àkọ́wò
+Ìfihàn àwòrán
+Ẹ̀yìn
+Ẹ̀yìn tó ń dáhùn
+Ìrẹ̀wẹ̀sì
+Ìwọ̀n
+Àwọn àpẹẹrẹ
+Àwọn ẹ̀rọ
+Yan àwọn ẹ̀rọ tó kàn.
+Kò sí ìpele
+Fi àwọ̀ tí a yàn kún gbogbo rẹ̀
+Èdè ìṣàmúlò
+Tẹ̀lé èdè ẹ̀rọ
+Èdè ẹ̀rọ:
+Tí èdè ẹ̀rọ kò bá sí, a máa lo Faransé.
+Gbogbogbò
+Fi àtòkọ àwọn bọ́tìnì hàn
+(kò sí)
+Ṣètò
+Ṣàwárí àwọn bọ́tìnì ẹ̀gbẹ́
+Kọ́ gbogbo àwọn kọ́kọ́rọ́
+Gbàgbé ẹ̀kọ́
+Lo ìmọ́lẹ̀ yìí fún gbogbo àwọn ẹ̀rọ
+Ìpele bátìrì kò sí.
+Ṣí irinṣẹ́ ìṣọ̀kan
+Ìgbà ìbéèrè:
+A dá Visualizer dúró.
+Visualizer ń ṣiṣẹ́…
+Yan ẹ̀rọ kan ó kéré tán.
+Fi ránṣẹ́ sí agbọ́rọ̀ orí
+Ohùn sí ìmìtìtì (ẹ̀rọ yìí)
+Yan èdè
+Nígbà tí ìbòjú bá wà ní pípa
+Tí kò bá sí ìṣẹ́ fún (ìṣẹ́jú)
+OpenRazer kò rí ẹ̀rọ Razer kankan.
+Ètò: àwọn ẹ̀rọ tí a gbà, OpenRazer
+● Àtúntò bọ́tìnì ń ṣiṣẹ́ — pa á
+Tẹ fèrèsé tí o fẹ́…
+Ètò mìíràn tí ó ṣí (ìṣẹ́jú-àáyá 3)…
+So mọ́ ètò kan
+Dán ìṣàwárí wò (ìṣẹ́jú-àáyá 3)
+Fi ìfàsẹ́yìn ìṣàwárí GNOME sí i
+Àwọn ohun èlò tí a fi sí i
+Àkọsílẹ̀ tí a mú ṣiṣẹ́
+Kíláàsì / app_id ní
+Àkọlé fèrèsé ní
+Yí padà sí fèrèsé mìíràn…
+Kíkọ́ àwọn kọ́kọ́rọ́ pad
+Ìṣàwárí àwọn bọ́tìnì ẹ̀gbẹ́
+Tún mú ipa ṣiṣẹ́
+Àwọn àkọsílẹ̀ àti ìṣètò
+Kò tíì sí
+Àwọn àyànfẹ́ kíákíá  ▾
+Pa ìpele tí a yàn rẹ́
+Dáwọ́ fífi ránṣẹ́ sí àwọn ẹ̀rọ dúró
+Tún ìpele ṣe
+Aládàáṣe (agbára aládàáṣe)
+Mú ṣiṣẹ́ fún àwọn ohun èlò tí a yàn
+Ìṣọ̀kan fún ọ̀pọ̀ ẹ̀rọ
+Yan ẹ̀rọ rẹ tó báramu:
+✔ A ti ṣọ̀kan
+Ó kùnà:
+A ti so pọ̀:
+Ṣe àtúnṣe ẹ̀rọ ìkà ohùn
+Dá padà sí àwọn iye àtìbẹ̀rẹ̀
+Ṣe àtúnṣe àsíá
+Òkè
+Yan àmì ìmọ̀lára
+Wá
+Kò sí àmì ìmọ̀lára tó báramu.
+Ṣe àtúnṣe lórí
+Ìmúdójúìwọ̀n ojú-ìwé ilé
+Ìmúdójúìwọ̀n ń lọ lọ́wọ́...
+Ìfagilé ń lọ lọ́wọ́...
+Yí ẹ̀rọ ìdọ́gba ohùn padà
+Ṣe àtúnṣe àlàyé ẹ̀rọ
+Yan àwòrán
+A kò lè kà àwòrán yìí.
+Ojú-òpó OpenRazer
+Wo gbogbo àwọn olùkópa (GitHub)
+Fi OpenRazer sí i
+Ṣe ìmúdójúìwọ̀n OpenRazer
+Kò sí kọ́kọ́rọ́ tí a yàn.
+Gbà
+Tẹ kọ́kọ́rọ́
+Ìyànsípò kọ́kọ́rọ́
+Kọ́kọ́rọ́ / bọ́tìnì àkọ́kọ́
+Ìgbésẹ̀
+Kọ́kọ́rọ́ náà kò ní ṣe nǹkankan mọ́.
+Àlàyé
+Yọ ìyànsípò kúrò
+Fi kọ́kọ́rọ́ kún
+Irú
+Kọ́kọ́rọ́
+Gbigbasilẹ macro
+Ṣàwárí fèrèsé (ìṣẹ́jú-àáyá 3)
+Ọ̀nà ìgbékalẹ̀
+Kò tíì sí nínú ohun èlò yìí.
+Títẹ̀ òsì (tí a tì)
+Tún yíyí sí òsì ṣe
+Ìmọ̀lára clutch
+Bọ́tìnì àkọsílẹ̀ eku 5
+Bọ́tìnì eku 4
+Tún yíyí sí ọ̀tún ṣe
+Yí ipò yíyí padà
+Yí àwọn ìpele ìmọ̀lára po
+Yíyọ ìṣọ̀kan kúrò
+Olùdáàbòbo ipò bátìrì
+Ìmọ̀lára (%)
+Àwọn ànímọ́ ohùn
+Ìdọ́gbadọ́gba ohùn
+Ìgbéga bass
+Ìmọ́lẹ̀ ohùn
+Ìmúgbòòrò ohùn
+Àyẹ̀wò gbohùngbohùn
+Ìmúgbòòrò gbohùngbohùn
+Olùdọ́gba gbohùngbohùn
+Ìṣàkíyèsí gbohùngbohùn (ipa agbègbè)
+Agbára ìmìtìtì
+Àkóónú pẹ̀lú Razer Sensa HD tí a so mọ́
+Àwọn àkọsílẹ̀ ìmìtìtì fún àwọn eré
+Ìfihàn ojú-ìbòjú ilé
+Ìmọ́lẹ̀ ojú-ìbòjú OLED
+Ìgbà ìfihàn ojú-ìbòjú ilé
+Dín ìmọ́lẹ̀ ojú-ìbòjú OLED kù
+Àwọn àṣàyàn àkókò ojú-ìbòjú
+Pa ìmọ́lẹ̀
+Ìfipamọ́ agbára aláìlókùn
+Àwọn ipò ìwọlé kíákíá
+Ojú-ìbòjú ilé
+Ìfipamọ́ agbára
+Orin tó kọjá
+Pad
+Gbàgbé àwọn kọ́kọ́rọ́ pad tí a kọ́?
+Àwọn ipa ìmọ́lẹ̀
+A kò lè pa àkọsílẹ̀ Global rẹ́.
+Sí ọ̀tún
+Sí òsì
+Yọ àwọn ètò agbọ́rọ̀ orí kúrò nínú àkọsílẹ̀ yìí
+(Kò sí olùdáàbòbo ojú-ìbòjú)
+Sitẹrio
+Àdáni
+Ìdọ́gba eré/ìfọ̀rọ̀wérọ̀
+Ṣí àwọn ètò ohùn ẹ̀rọ
+Gíga
+Èdè ojú-ìbòjú
+Àwọn ipa tó ga jù
+Kò tíì sí lórí Linux.
+Àwọn eré tí a so mọ́ — àwọn àkọsílẹ̀ fún ohun èlò kọ̀ọ̀kan
+Ìṣàwárí
+Yan ètò kan láti inú àtòkọ.
+Títẹ̀ kẹ̀kẹ́
+Tẹ kọ́kọ́rọ́ pad yìí…
+Tẹ bọ́tìnì eku yìí…
+Tó kọjá
+Mímí àìléwu
+Ìwọ̀n ìmọ́lẹ̀ (àwọ̀ gẹ́gẹ́ bí ìgbóhùnsókè)
+Ìdìmú
+Ó ń kùn gbogbo LED tí o bá kọjá lára.
+Ó ń rọ́pò agbègbè LED tí àwọ̀ rẹ̀ jọra.
+Ó ń pa gbogbo LED tí o bá kọjá lára.
+A ti dáwọ́ fífiránṣẹ́ dúró.
+A ti fi pamọ́, a sì ti lò ó lórí àwọn ẹ̀rọ.
+Àkọsílẹ̀ tuntun
+Ṣe ẹ̀dà àkọsílẹ̀
+Tún orúkọ àkọsílẹ̀ ṣe…
+Ṣètò àwọn ẹ̀rọ láìfọwọ́yí
+A kò ṣàwárí ẹ̀rọ kankan.
+A kò lè tún orúkọ àkọsílẹ̀ Global ṣe.
+Ó gbọ́dọ̀ ku àkọsílẹ̀ kan ó kéré tán.
+Orúkọ ṣófo tàbí ti wà ní lílò.
+Sí òde / láti òsì sí ọ̀tún
+Sí inú / láti ọ̀tún sí òsì
+Ìbẹ̀rẹ̀
+Ní àwọn àkókò àìléwu
+Lórí kọ́kọ́rọ́ kọ̀ọ̀kan tí a tẹ̀
+Lẹ́yìn
+A ti pa á
+Ẹ̀rọ ìdánilárayá àtìbẹ̀rẹ̀
+Lẹ́ẹ̀kan
+Tún ṣe níwọ̀n ìgbà tí a bá dá kọ́kọ́rọ́ mú
+Yí ṣíṣí / pípa padà
+ó wà lójúfò
+a ti so pọ̀
+a ti ya sọ́tọ̀
+a kò sọ
+nípasẹ̀ olùgbà
+ní ìsinsin yìí
+Mú ẹ̀rọ súnmọ́ dongle HyperSpeed
+Yọ ìṣọ̀kan kúrò
+Tan ẹ̀rọ náà kí o sì mú un súnmọ́ dongle.
+Àlàyé ìkànnì
+Ìtóbi fọ́ńtì
+Ìtọ́sọ́nà yíyí
+Àárín òkè
+A ṣàkóso
+Ìdọ́gba
+Ohùn sí ìmìtìtì: àkọsílẹ̀ àdáni
+Fipamọ́ kí o sì tì
+Ipò agbọ́rọ̀ orí
+Àlàyé ẹ̀rọ
+Àsíá
+CPU %
+Ooru CPU
+GPU %
+Ooru GPU
+Ìrántí
+Bátìrì agbọ́rọ̀ orí
+Orísun ìgbéwọlé
+Ipa agbègbè gbohùngbohùn
+Ìdọ́gba ìfọ̀rọ̀wérọ̀
+Ìmọ́lẹ̀ ìmọ́lẹ̀
+Mú/pa ìṣàkíyèsí gbohùngbohùn ṣiṣẹ́
+Àtìbẹ̀rẹ̀
+↻  Ní ìtọ́sọ́nà aago
+↺  Lòdì sí ìtọ́sọ́nà aago
+Pa/Dá ohùn padà
+Àwọn ipò ìwọlé kíákíá
+Dá mú (ìṣẹ́jú-àáyá 2)
+Dá mú (ìṣẹ́jú-àáyá 5)
+Mú ipò ìṣọ̀kan ṣiṣẹ́.
+Àlàfo láàrin àwọn àwòrán (ìṣ.)
+Ìfihàn ooru
+Ọ̀nà ọjọ́
+Àmì ìmọ̀lára
+Kó àwọn àpẹẹrẹ wọlé
+Yan àwòṣe àkọ́kọ́ agbọ́rọ̀ orí.
+Àwọn ẹ̀rọ tí a gbà
+Kọ́kọ́rọ́ ìkànnì
+Gbogbo àwọn bọ́tìnì
+A ti yàn
+Títẹ̀ + jíjẹ́
+Jíjẹ́
+A ti pa á
+Tún ṣètò sí kọ́kọ́rọ́
+Ṣiṣẹ́ macro
+Pa kọ́kọ́rọ́
+● Gbasilẹ
+Kọ́kọ́ ṣẹ̀dá tàbí yan macro kan.
+A kò tíì lè yan ìtẹ̀ kẹ̀kẹ́ sí i lórí Linux.
+A kò tíì lè yan yíyípo kẹ̀kẹ́ sórí èkúté.
+Èkúté fúnra rẹ̀ ló ń ṣàkóso "Profaili tó kàn".
+Èkúté fúnra rẹ̀ ló ń ṣàkóso "Yí ipò yíyí padà".
+Èkúté fúnra rẹ̀ ló ń ṣàkóso "Yí àwọn ìpele ìmọ̀lára po".
+Tẹ bọ́tìnì kan láti tún ṣètò rẹ̀; férémù aláwọ̀ ewé = a ti yàn án.
+Tẹ bọ́tìnì pad kan láti tún ṣètò rẹ̀ (àkọ́kọ́, tẹ bọ́tìnì gidi kí ohun èlò lè kọ́ ọ); férémù aláwọ̀ ewé = a ti yàn án.
+Tẹ bọ́tìnì kan láti tún ṣètò rẹ̀. Èkúté fúnra rẹ̀ ló ń ṣàkóso kẹ̀kẹ́, ìtẹ̀, DPI àti àwọn profaili.
+Ìmọ́lẹ̀ mousepad kò tíì wà.
+Ìsìnkrónì HyperSpeed fún ọ̀pọ̀ ẹ̀rọ
+A ti sìnkrónì pẹ̀lú <b>{}</b> — {} — bátìrì: {}
+Ó ń mú àwọn ohùn kéékèèké pariwo bíi ìtẹ̀sẹ̀ tàbí ẹ̀dùn.
+Ó ń mú àwọn ohùn ìgbà-kékeré láti ẹ̀rọ rẹ pọ̀ sí i.
+Ó ń mú dídára ohùn sunwọ̀n sí i kí ìjíròrò hàn gbangba, kí ó sì rọrùn láti gbọ́.
+Àkíyèsí: ìpele bass yóò dínkù.
+A ti fi ìmúgbòòrò ohùn pamọ́ sínú ohun èlò (a kò tíì fi ránṣẹ́ sí agbóhùnsílétí).
+Ìṣètò ìwọ̀n ohùn ń mú ìpele ìjáde dúró ṣinṣin nípa dídín ohùn ariwo òjijì kù àti gbígbé ohùn kékeré sókè.
+Ìhàn gbangba ohùn ń ya ìwọ̀n ohùn maikirofóònù rẹ sọ́tọ̀ ó sì ń gbé ìwọ̀n rẹ̀ sókè.
+Maikirofóònù tó ń yọ ariwo kúrò ń lo maikirofóònù mìíràn láti mú ariwo àyíká kúrò kí ìbánisọ̀rọ̀ lè hàn gbangba.
+Ṣètò ààlà ìgbewọlé maikirofóònù. Ààlà tó kéré yóò gba ohùn púpọ̀ sí i.
+A kò tíì ṣètìlẹ́yìn: lo àwọn ètò ohùn ẹ̀rọ láti dán maikirofóònù wò.
+Maikirofóònù: a ti lo ìwọ̀n ohùn àti dídákẹ́ sórí ẹ̀rọ; àwọn tó kù wà nínú ohun èlò (a kò tíì fi ránṣẹ́ sí agbóhùnsílétí).
+A ti fi profaili haptics pamọ́ sínú ohun èlò (a kò tíì fi ránṣẹ́ sí agbóhùnsílétí).
+A ti fi ìmọ́lẹ̀ pamọ́ sínú ohun èlò (a kò tíì fi ránṣẹ́ sí agbóhùnsílétí).
+A ti fi ipò ohùn pamọ́ sínú ohun èlò (a kò tíì fi ránṣẹ́ sí agbóhùnsílétí).
+A ti fi ìwọ́ntúnwọ̀nsì eré/ìjíròrò pamọ́ sínú ohun èlò (a kò tíì fi ránṣẹ́ sí agbóhùnsílétí).
+Àwọn bọ́tìnì agbóhùnsílétí: a ti fi pamọ́ (a kò tíì fi ránṣẹ́ sí agbóhùnsílétí).
+Di bọ́tìnì yìí mú láti lo ìpele Hypershift. A máa dá a dúró nìkan tí ìpele náà bá ní ó kéré jù ìyàn kan.
+A kò lè yí títẹ̀ òsì padà kí o má bàa pàdánù títẹ̀ láìmọ̀.
+Ṣẹ̀dá profaili tí a so mọ́ ètò kan: ó máa ṣiṣẹ́ fúnra rẹ̀ nígbà tí o bá ń lo ètò náà.
+Pa profaili "{}" rẹ́?
+Lo irinṣẹ́ ìsìnkrónì ọ̀pọ̀ ẹ̀rọ láti sìnkrónì àwọn ẹ̀rọ.
+Nígbà tí ìdá tí a ṣètò bá dé, mousepad yóò dẹ́kun gbígba ẹ̀rọ náà ní agbára.
+Kò sí ẹ̀rọ tí a so mọ́ olùgbà lọ́wọ́lọ́wọ́.
+Ìmọ́lẹ̀ ń tẹ̀lé ohùn kọ̀ǹpútà (ìwọ̀n ohùn àti ìgbà).
+Razer Kraken V4 Pro — ìmọ́lẹ̀ kò tíì wà
+Visualizer nílò "parec" (àpò pulseaudio-utils) láti ka ohùn kọ̀ǹpútà.
+Yan àtúnṣe ohùn tí a ti ṣètò tàbí ṣàtúnṣe rẹ̀ bí o ṣe fẹ́.
+A máa gbé olùdọ́gba ohùn tí o fẹ́ràn lọ́kàn nígbà tí eré bá wà ní orí àkójọ. A ṣètò profaili ohun èlò kọ̀ọ̀kan ní táàbù "Àwọn eré tí a so".
+Mú ṣiṣẹ́ láti dán àwọn ètò ohùn maikirofóònù wò
+Gbọ́ maikirofóònù rẹ taara nínú agbóhùnsílétí láìsí ìgbéga.
+Nígbà tí a bá mú àṣàyàn yìí ṣiṣẹ́, maikirofóònù á wà lọ́wọ́ ẹ̀rọ náà kò sì ní wọ ipò ìfipamọ́ agbára aláìlókùn.
+Ó jẹ́ kí o ṣàtúnṣe agbára haptics ẹ̀rọ náà.
+Fi ohun èlò Razer Chroma sórí ẹ̀rọ láti ṣe àtúnṣe ìrírí haptics síwájú sí i pẹ̀lú modulu haptics Sensa HD.
+Yan bí Razer Sensa HD Haptics ṣe ń yí ohùn padà sí haptics, pẹ̀lú àtúnṣe tàbí ètò àdáni.
+A máa gbé profaili ohùn-sí-haptics tí o fẹ́ràn lọ́kàn nígbà tí eré bá wà níwájú. A ṣètò profaili ohun èlò kọ̀ọ̀kan ní táàbù "Àwọn eré tí a so".
+Ṣe àtúnṣe ojú-ìwé ilé tó ń hàn lẹ́yìn àkókò àìlò. A kò tíì ṣètìlẹ́yìn àwòrán àti ìṣípòpadà àdáni: àwọn àwòṣe àkọ́kọ́ nìkan ló wà.
+Ẹ̀yà yìí ń ṣiṣẹ́ lórí gbogbo ojú-ìwé OLED.
+Ìmúdójúìwọ̀n èdè ojú-ìwé OLED lè gba ìṣẹ́jú márùn-ún. Rí i dájú pé ẹ̀rọ náà so mọ́ kí o má sì fi ọwọ́ kan agbóhùnsílétí lákòókò yìí.
+Ṣàtúnṣe ìdádúró (ìṣẹ́jú-àáyá) kí ojú-ìwé ilé tó hàn.
+Dín ìmọ́lẹ̀ ojú-ìwé OLED kù lẹ́yìn (ìṣẹ́jú) àìlò.
+Ṣètò olùdáàbòbo ojú-ìwé tó máa hàn nígbà tí ojú-ìwé OLED bá dín.
+A ti fi èdè ránṣẹ́. Tí ojú-ìwé bá ṣì ń fi èdè àtijọ́ hàn, pa agbóhùnsílétí kí o sì tún tàn án.
+Ó kùnà: {}. Gbìyànjú láti tún fi ránṣẹ́ (tàbí padà sí èdè Gẹ̀ẹ́sì àkọ́kọ́).
+Ẹ̀rọ náà máa pa lẹ́yìn (ìṣẹ́jú) àìlò nígbà tí ó bá ń lo bátìrì.
+{}: a ti fi ránṣẹ́ sí agbóhùnsílétí.
+A ń fi emoji ránṣẹ́, dúró fún ìṣẹ́jú-àáyá díẹ̀.
+Emoji: ó kùnà: {}
+A ti yọ àwọn ètò agbóhùnsílétí kúrò nínú profaili "{}".
+"{}" kò sí: python-evdev kò sí ({}). Fi sórí ẹ̀rọ (àpò python3-evdev) kí o sì tún ohun èlò bẹ̀rẹ̀.
+Alt + Tab àti Alt + F4 kò tíì wà.
+Pad ń fi àwọn kọ́kọ́rọ́ lásán ránṣẹ́: ohun èlò gbọ́dọ̀ mọ ipò tó jẹ́ kọ́kọ́rọ́ wo. Tẹ ipò kan láti kọ́ ọ, tàbí kọ́ gbogbo wọn lẹ́ẹ̀kan náà.
+A ṣètò kẹ̀kẹ́ (yíyí àti títẹ̀) ní pánẹ́ẹ̀lì ọ̀tún; a kò nílò láti kọ́ ìṣe yìí.
+Àtúnyàn kò sí: python-evdev kò sí ({}). Fi sórí ẹ̀rọ kí o sì tún ohun èlò bẹ̀rẹ̀.
+Ìmọ́lẹ̀ mousepad kò tíì wà nínú ohun èlò yìí.
+Àwọn ètò kò sí: {}
+Ó kùnà: {}
+A kò fi àkọlé orin ránṣẹ́: {}
+A ti fi olùkà ohùn ránṣẹ́ sí agbóhùnsílétí pẹ̀lú àwọn àṣàyàn rẹ̀ (àlàyé ìròyìn, ipò, visualizer, ọ̀nà).
+Kò lè fi ìmọ́lẹ̀ pamọ́: {}
+OpenRazer kò pèsè àwọn ètò ìmọ́lẹ̀ fún ẹ̀rọ yìí.
+A kò fi àlàyé ẹ̀rọ ránṣẹ́: {}
+mousepad ("Aládúró" àti "Pa" nìkan ló wà)
+Ètò yìí kò ní kílásì fèrèsé tí a mọ̀: fi sí táàbù "Àwọn eré tí a so" kí profaili lè ṣiṣẹ́.
+A ṣètò ìyàn ẹ̀rọ kọ̀ọ̀kan ní táàbù rẹ̀ nígbà tí a bá yan profaili yìí: ó máa ṣiṣẹ́ fúnra rẹ̀ nígbà tí ètò náà bá wà níwájú.
+A kò rí fèrèsé (wo README fún àwọn irinṣẹ́ tí a nílò: lórí GNOME Wayland o nílò àfikún "Window Calls").
+Yan ètò kan: profaili máa ṣiṣẹ́ fúnra rẹ̀ nígbà tí ètò náà bá wà níwájú.
+— kò sí ọ̀nà tó wà: profaili Àgbáyé nìkan ni a lò.
+(ó nílò àfikún ìṣàwárí: "Window Calls" tàbí ti Lumen Control)
+Tẹ kọ́kọ́rọ́ pad gidi tó bá ipò tí a béèrè mu. Daemon àtúnyàn máa dúró nígbà ẹ̀kọ́, lẹ́yìn náà á tún bẹ̀rẹ̀.
+Tẹ kọ́kọ́rọ́ gidi tí a béèrè (láti iwájú sí ẹ̀yìn èkúté). Daemon àtúnyàn máa dúró nígbà ìṣàwárí, lẹ́yìn náà á tún bẹ̀rẹ̀.
+"{}" ti wà ní lílò látọwọ́ "{}". Tẹ kọ́kọ́rọ́ mìíràn.
+Kò sí èkúté tí a lè kà: ṣàyẹ̀wò pé o wà nínú ẹgbẹ́ "input" (jáde kí o sì wọlé padà lẹ́yìn fífi sórí ẹ̀rọ).
+A kò lè dé OpenRazer ({}). Ṣé openrazer-daemon ń ṣiṣẹ́?
+A ti lò: {}
+Tẹ tàbí fa onígun mẹ́rin láti yan LED (Shift: fi kún). Àwọ̀ tí a yàn ń kàn án lórí àṣàyàn.
+Fa ẹ̀rọ náà sí ibi tí o fẹ́ (ẹ̀yìn àwòrán náà náà ń gbé).
+A máa fi àwọn ipa àti àwọ̀ ránṣẹ́ sí ẹ̀rọ nìkan nígbà tí o bá tẹ "FIPAMỌ́".
+LED {} ni a yàn
+Ìpele aládúró kan ṣoṣo ló wà: ó ń fi àwọn àwọ̀ tí o kùn LED kọ̀ọ̀kan pamọ́.
+Ìbẹ̀rẹ̀ àti òpin: kò tíì ṣiṣẹ́ (ipa náà ń ṣiré léraléra).
+A ti fipamọ́. Visualizer ń ṣiṣẹ́: a máa lò ó nígbà tí ó bá dúró.
+Àwọn ẹ̀rọ tí a ṣètìlẹ́yìn máa ṣiṣẹ́ gẹ́gẹ́ bí ìfihàn tó ń dáhùn sí ohùn nígbà tí o bá ń ṣe orin tàbí ìròyìn mìíràn.
+Kò tíì wà: Visualizer ń tẹ̀lé gbogbo ohùn kọ̀ǹpútà.
+Visualizer ń ṣiṣẹ́: ẹ̀rọ náà ń tẹ̀lé ohùn.
+Visualizer nílò "parec" (àpò pulseaudio-utils) láti ka ohùn.
+Rí i dájú pé ẹ̀rọ náà wà ní ipò HyperSpeed (2.4 G)
+Rí i dájú pé a kò so ẹ̀rọ náà mọ́ USB
+Yọ dongle kúrò lára ẹ̀rọ náà tí a bá so ó mọ́ ẹ̀rọ.
+Di bọ́tìnì èyíkéyìí mú lórí ẹ̀rọ náà kí a lè ṣàwárí rẹ̀.
+So ẹ̀rọ méjì tó báramu pọ̀ mọ́ Razer HyperPolling Wireless Dongle kan kí ibi eré rẹ lè mọ́ tónítóní láìsí okùn.
+Ń wá (nǹkan bí ìṣẹ́jú-àáyá 10)… Àwọn ẹ̀rọ tí a ti so pọ̀ máa já fún ìgbà díẹ̀.
+Nígbà tí o bá ń so pọ̀, rí i dájú pé àwọn ipò wọ̀nyí ti pé:
+A kò rí ẹ̀rọ náà. Ṣàyẹ̀wò àwọn ipò òkè yìí kí o sì tún gbìyànjú (kọ́kọ́rọ́ ìtẹ̀wé: yípadà sí ipò 2.4 G kí o sì di kọ́kọ́rọ́ kan mú nígbà tí ó ń wá).
+Ó ń fi àkọlé orin àti orúkọ olórin hàn fún orin tàbí ìròyìn tó ń ṣiré.
+Ó ń fi àwòrán ìgbì hàn tó ń dáhùn sí ohùn nígbà tí o bá ń ṣe orin tàbí ìròyìn.
+Ìmọ̀ràn: lo ìwọ̀n ọ̀rọ̀ tó kéré jù tàbí yí irú ọ̀rọ̀ padà láti fi ọ̀rọ̀ púpọ̀ hàn.
+Profaili tó dojúkọ bass jíjìn pẹ̀lú ìdáhùn bí subwoofer. A ṣe é láti mú wíwà bass pọ̀ sí i nípasẹ̀ ìmọ̀lára ara.
+Àwọn ohùn kì í sábà fa haptics (pẹ̀lú ìjíròrò eré).
+Profaili ìwọ́ntúnwọ̀nsì tó ń gbé ọ wọnú. A mú un dára fún ìdáhùn rírọ̀ nínú àwọn ìran ìdákẹ́ àti ìdáhùn líle nínú àwọn ìṣẹ̀lẹ̀ tó lágbára.
+Àwọn ohùn lè fa haptics díẹ̀ (pẹ̀lú ìjíròrò eré).
+Profaili ìdáhùn tó ń mú ìgbàwọlé àti ìmọ̀ ààyè dára sí i. Àwọn ìṣẹ̀lẹ̀ tó kún fún ìṣe máa dà bí ẹni pé ó wà láàyè, ó sì jẹ́ gidi.
+Àwọn ohùn lè fa haptics nígbà gbogbo (pẹ̀lú ìjíròrò eré).
+Ń pa èdè tó ṣáájú rẹ́ (nǹkan bí ìṣẹ́jú-àáyá 10)…
+Jọ̀wọ́ dúró nígbà tí a ń ṣe ìmúdójúìwọ̀n ojú-ìwé ẹ̀rọ rẹ.
+Jẹ́ kí ẹ̀rọ náà so mọ́ kí Lumen Control sì máa ṣiṣẹ́ nígbà ìmúdójúìwọ̀n.
+Títẹ kẹ̀kẹ́ ń yí àwọn ipò tó ń ṣiṣẹ́ padà. Tí ìwọ̀n ohùn nìkan bá ń ṣiṣẹ́, yóò dákẹ́.
+Yí orísun ohùn padà: 2.4 GHz > Bluetooth > Àwọn orísun àdàlù.
+Mú ṣiṣẹ́ tàbí pa ipò eré Bluetooth (ohùn tó ní ìdádúró kékeré).
+A ti fi àṣàyàn pamọ́ sínú ohun èlò. A kò tíì ṣètìlẹ́yìn fífi iṣẹ́ yìí ránṣẹ́ sí agbóhùnsílétí: agbóhùnsílétí ń pa iṣẹ́ rẹ̀ lọ́wọ́lọ́wọ́ mọ́.
+A ń fi àwọn sẹ́ẹ̀lì tí a yàn (àwọn sẹ́ẹ̀lì òfìfo máa wà lófìfo) àti àlàfo ránṣẹ́ sí agbóhùnsílétí. Synapse kì í fi àwọn ẹyọ àti ọ̀nà kíkọ ránṣẹ́ sí agbóhùnsílétí: a ń fi wọ́n pamọ́ síbí.
+ÀLÀYÉ Ẹ̀RỌ  (tẹ dátà láti fi kún ipò òfìfo àkọ́kọ́)
+Gbé àfihàn wọlé láti àwòrán ojú-ìwé Synapse…
+A kò mọ àwòrán kékeré náà: ya gbogbo fèrèsé Synapse láìsí ìfàsínú.
+Daemon ń dá àwọn ìtẹ̀wé/èkúté tí orúkọ wọn ní ọ̀kan nínú àwọn ọ̀rọ̀ wọ̀nyí dúró (a yà wọ́n sọ́tọ̀ pẹ̀lú kọma):
+Ń ṣe ìmúdójúìwọ̀n (a máa béèrè ọ̀rọ̀ aṣínà, ìṣẹ́jú díẹ̀)…
+A kò tíì fi OpenRazer sórí ẹ̀rọ. Láìsí rẹ̀ ìmọ́lẹ̀, DPI àti bátìrì kò sí.
+Fífi sórí ẹ̀rọ láìfọwọ́yí wà pẹ̀lú apt nìkan (Ubuntu/Debian). Bí kò bá rí bẹ́ẹ̀, tẹ̀lé ìtọ́sọ́nà ní openrazer.github.io.
+● Daemon ń ṣiṣẹ́ — fèrèsé: {} — profaili tó ń ṣiṣẹ́: {} — a dá ẹ̀rọ {} dúró
+○ Daemon àtúnyàn ti dúró — ṣe "lumen-remap" nínú tẹ́mínà (tàbí mú un ṣiṣẹ́ nígbà ìbẹ̀rẹ̀). A ṣì ń fi àwọn ètò pamọ́.
+A máa pa àwọn ìyàn kọ́kọ́rọ́ {} tó ń lo makro yìí rẹ́.
+Àwọn ìṣẹ̀lẹ̀ {}
+Pa makro "{}" rẹ́?{}
+A kò rí fèrèsé (wo README fún àwọn irinṣẹ́ tí a nílò).
+Òsì
+Ọ̀tún
+Ìpìlẹ̀ agbóhùnsílétí
+Ohun èlò àfikún
+Ìpele
+Òkè
+Ìsàlẹ̀
+Àwọ̀ ìmọ́lẹ̀ (òṣùmàrè)
+Àwọn ìràwọ̀
+Bass (ìlù)
+Ìwọ̀n ohùn (àwọ̀ tí a yàn)
+Yíyípo àwọ̀ ìmọ́lẹ̀
+Olùkà ohùn
+Ipa àyíká
+Ìṣípòpadà àwòrán
+Àwòrán
+Tẹ̀ (dì í mú)
+Aláyípadà
+Ẹnu-ọ̀nà ohùn
+Mímú ariwo maikirofóònù kúrò
+Ìṣètò ìwọ̀n ohùn
+Yan àwọ̀
+Orúkọ ẹ̀dà:
+Àwọn profaili eré
+Ó ń bẹ̀rẹ̀…
+Pad Tartarus
+Kọ́kọ́ kọ́ ohun èlò náà ní kọ́kọ́rọ́ pad yìí.
+Olùdàpọ̀ ìwọ̀n ohùn
+Ìjíròrò sí i
+Eré sí i
+Tún orúkọ profaili ṣe
+Tún orúkọ ìpele ṣe
+Dá ipa náà dúró
+(a ti tì í)
+Wá àwọn ẹ̀rọ
+Ti ara ẹni (láti Synapse)
+Ipò àwòrán
+Irú ọ̀rọ̀
+Àwọn àmì {}
+Bátìrì kọ̀ǹpútà alágbèéká
+Bọ́tìnì ìdarí
+Ọ̀nà kíkọ àkókò
+Yan ìṣípòpadà àwòrán
+Ọ̀rọ̀ rẹ…
+Àwòrán ojú-ìwé Synapse
+Nọ́mbà àwòrán kékeré àkọ́kọ́
+Emoji: a ti fi ránṣẹ́ sí agbóhùnsílétí.
+Emoji aláṣípòpadà: a ń fi ránṣẹ́ sí agbóhùnsílétí (nǹkan bí ìṣẹ́jú 2, má fi ọwọ́ kan àpótí)…
+Emoji: a ń fi ránṣẹ́ sí agbóhùnsílétí (nǹkan bí ìṣẹ́jú-àáyá mẹ́wàá)…
+Ó ń ṣàtúnṣe ìwọ̀n ohùn ìjáde ohùn àkọ́kọ́ ti ẹ̀rọ (kì í ṣe àwọn agbóhùnsáfẹ́fẹ́ nìkan).
+A kò rí irinṣẹ́ ohùn (wpctl tàbí pactl): a kò lè ṣàtúnṣe ìwọ̀n ohùn níbí.
+Kò sí ẹ̀rọ tí a ṣe ìsìnkrónì (tàbí a kò lè ka mousepad). Lo irinṣẹ́ ìsìnkrónì.
+ipò kò hàn
+Àwọn profaili ìmọ́lẹ̀:
+Ìṣàwárí fèrèsé tó ń ṣiṣẹ́: {}
+Ó ti parí.
+Ó ń lo èdè…
+Ó ń ṣètò ojú-ìwé…
+Má fi ọwọ́ kan agbóhùnsílétí nígbà ìfiranṣẹ́ (nǹkan bí ìṣẹ́jú 5).
+Orúkọ makro:
+Ìgbà tó gùn (ms):
+Kọ́kọ́rọ́ ibi tí a ń lọ kò tọ́.
+Kọ́kọ́ ṣẹ̀dá makro (táàbù Makro).
+Ìṣẹ̀lẹ̀ {}
+Ìmúdójúìwọ̀n kùnà tàbí a fagilé e.
+Ẹ̀yà tí a fi sórí ẹ̀rọ: <b>{}</b>  —  tuntun
+Ẹ̀yà tí a fi sórí ẹ̀rọ: <b>{}</b>
+A ti mú ìpele DPI {} ṣiṣẹ́.
+Ìgbà: {} Hz.
+Ìmọ́lẹ̀: {} %.
+Ààlà tí a fi pamọ́ sínú mousepad: {} % (a ti mú ṣiṣẹ́).
+Ààlà tí a fi pamọ́ sínú mousepad: {} % (a ti pa).
+Àwọn ipa kíákíá jẹ́ àwọn àtúnṣe tí a lè fi pamọ́ sínú profaili ẹ̀rọ. A fi àwọn ipa ìmọ́lẹ̀ agbóhùnsílétí pamọ́ sínú ohun èlò ṣùgbọ́n a kò tíì fi wọ́n ránṣẹ́ sí agbóhùnsílétí.
+A ń dá ìmúṣiṣẹ́pọ̀ {} dúró…
+Kò ṣeé ṣe láti ka àwọn ẹ̀rọ: {}
+A ti fi àwòrán àkọ́kọ́ {} pamọ́ sí {}.
+A ti mú ṣiṣẹ́pọ̀ pẹ̀lú <b>{}</b>
+Àkọsílẹ̀ ìmọ́lẹ̀ tuntun «{}»
+Pa «{}» (ìmọ́lẹ̀ àti àkọsílẹ̀ ẹ̀rọ) rẹ́?
+A ti dá ìmúṣiṣẹ́pọ̀ {} dúró.
+{} ṣì wà ní àsopọ̀.
+{}: a ti rán an, ṣùgbọ́n agbókùnfọ̀ kò jẹ́rìí rẹ̀.
+Fèrèsé tí a rí: {}
+Àkọlé: {}
+A kò rí fèrèsé kankan. Lórí GNOME Wayland, fi àfikún «Window Calls» sórí; lórí X11, àpò x11-utils (xprop).
+Àpapọ̀ bọtìnì
+Tẹ bọtìnì tàbí bọtìnì èkúté…
+Ìgbàsílẹ̀ ń lọ lọ́wọ́: tẹ ọ̀wọ́ rẹ sínú fèrèsé yìí,
+lẹ́yìn náà tẹ «Parí».
+Àkọsílẹ̀ Global: ó máa ń ṣiṣẹ́ nígbà gbogbo; àwọn àkọsílẹ̀ ohun èlò ni a fi kún un lórí, wọ́n sì borí tí ìjàǹbá bá wà.
+Àkọsílẹ̀ yìí máa ń ṣiṣẹ́ nígbà tí fèrèsé iwájú bá bára mu. Àkọsílẹ̀ tí kò ní ohun èlò tàbí àkọlé kì í ṣiṣẹ́ rárá.
+A so makro mọ́ bọtìnì tàbí bọtìnì èkúté láti ojú ìwé ẹ̀rọ (tẹ bọtìnì náà → «Ṣe makro»). Ìgbàsílẹ̀ ń gba àwọn bọtìnì tí a tẹ̀ nínú fèrèsé ìgbàsílẹ̀.
+Nínú Synapse, ṣí fèrèsé «Ṣe {} ní àdáni» kí o sì ya àwòrán ojú-ìwé fèrèsé yẹn (àwọn àwòrán kékeré gbọ́dọ̀ pé). Tí àkójọ bá ń yí, ya àwòrán kejì lẹ́yìn tí o bá yí i.
+Lẹ́yìn náà yan fáìlì náà.
+A mọ àwọn àwòrán kékeré {}. Kí ni nọ́ńbà ti àkọ́kọ́ (òkè ní òsì) lórí àwòrán ojú-ìwé yìí? (1 tí àkójọ bá wà lókè pátápátá)
+OpenRazer jẹ́ iṣẹ́ àwùjọ, ọ̀fẹ́ (GPLv2), tí kò ní ìbáṣepọ̀ pẹ̀lú Razer Inc.
+• Luca Weiss (z3ntu) — olùdarí iṣẹ́ náà
+• Terry Cain — olùpilẹ̀ṣẹ̀ daemon àti àwọn awakọ̀ àkọ́kọ́
+• Ẹgbẹ́ OpenRazer àti gbogbo àwọn olùkópa àti olùdánwò.
+Àkójọ kíkún àwọn olùkópa wà lórí GitHub.
+A ti fi OpenRazer sórí / ó ti jẹ́ ìgbàlódé. Tún wọlé tàbí tún bẹ̀rẹ̀ tí ó bá jẹ́ fífi sórí àkọ́kọ́.
+Ṣe ojú-ìwé agbókùnfọ̀ {}?
+Ìfiránṣẹ́ máa gba nǹkan bí ìṣẹ́jú 5. Má yọ tàbí pa agbókùnfọ̀ náà ní àkókò yìí.
+ní èdè Faransé
+ní èdè Gẹ̀ẹ́sì (ti ìbẹ̀rẹ̀)
+ní èdè Ṣáínà
+Èkúté rẹ ní bọtìnì mẹ́ta ní ẹ̀gbẹ́. Tí bọtìnì kan kò bá bá àwòrán tó tọ́ mu, tẹ «Ṣàwárí» lẹ́yìn náà tẹ bọtìnì kọ̀ọ̀kan, láti iwájú sí ẹ̀yìn. Bọtìnì tí kò dáhùn sí ìṣàwárí kì í fi ìṣẹ̀lẹ̀ kankan ránṣẹ́ (fún àpẹẹrẹ clutch ìmọ̀lára tí èkúté ń ṣàkóso): a kò lè tún un ṣe níbí.
+Ń fi èdè ránṣẹ́: {} %
+Ìmúṣiṣẹ́pọ̀ aládàáṣiṣẹ́ tó rọrùn
+Àkọsílẹ̀ ohùn sí haptic
+Fi Razer Chroma sórí
+ó wà ní ìsinmi
+ó ń ṣiṣẹ́
+a kò mọ̀
+a kò mọ̀
+dátà àtijọ́
+a rí i kẹ́yìn {}
+a kà á {}
+{} {} sẹ́yìn
+wákàtí
+wákàtí
+ìṣẹ́jú
+ìṣẹ́jú
+ìṣẹ́jú-àáyá
+ìṣẹ́jú-àáyá
+ọjọ́
+ọjọ́
+ọ̀sẹ̀
+ọ̀sẹ̀
+Ẹ̀dà tí a fi sórí: <b>{}</b>{}
+—  ó jẹ́ ìgbàlódé
+—  ẹ̀dà tó wà: <b>{}</b>

@@ -1,0 +1,635 @@
+Makro
+Makro
+Egwuregwu jikọtara ya
+Ngwaọrụ achọpụtara
+Ngwa ndị ọzọ
+Ntọala
+Ekele
+Asụsụ
+Gbanwee otu masịrị gị
+Arụmọrụ
+Ọkụ
+Ike
+Olu
+Mmeziwanye
+Maịkrọfọn
+Haptik
+Ihuenyo OLED
+Ihe nhazi olu
+Mmetụta
+Studio
+Ọkọlọtọ
+Profaịlụ
+Profaịlụ ọhụrụ…
+Detuo profaịlụ…
+Hichapụ profaịlụ
+Jikwaa profaịlụ nke ngwa ọ bụla…
+Jikọọ na mmemme…
+Profaịlụ ọkụ
+Ọ dịghị (agbanwela ọkụ)
+Aha profaịlụ:
+Aha a adịlarị.
+Profaịlụ nke ngwa ọ bụla
+Jiri profaịlụ a
+Mepụta profaịlụ maka ngwa a
+Ngwa
+Mmemme
+Chọọ ngwa…
+Chekwaa
+Kagbuo
+Tinye n'ọrụ
+Hichapụ
+Gbanwee aha
+Detuo
+Tọgharịa
+Mee ka ọ dị ọhụrụ
+Malite
+Kwụsị
+Gbanyụọ
+Pụọ
+Mepee Lumen Control
+Tinye
+Hichapụ
+Gbanwee
+Mezue
+Kwụsịtụ
+Kiboodu
+Òké
+Kiipad
+Ihe e ji akwado òké
+Headset
+Ndị na-ekwu okwu
+Batrị
+Mmeghe ọkụ
+Ọkwa olu
+Pịa aka ekpe
+Pịa aka nri
+Pịa wiil
+Kpoo elu
+Kpoo ala
+Profaịlụ na-esote
+Ọnọdụ egwuregwu
+Mgbe ọnọdụ Gaming na-agba:
+Gbanyụọ igodo Windows
+Gbanyụọ igodo Menu
+Gbanyụọ Alt + Tab
+Gbanyụọ Alt + F4
+Ụkpụrụ ndabara
+Mmetụta (DPI)
+Ọnụọgụ nyocha
+Na-ebubata ike
+Na batrị
+Maịkrọfọn
+Ihe nhazi olu
+Ihe nchebe ihuenyo
+Asụsụ ihuenyo OLED
+Nhazi ọnụ
+Achọpụtaghị ngwaọrụ ọ bụla
+Bọtịnụ n'akụkụ
+Igodo mbụ
+Makro ọhụrụ
+Mmetụta
+Agba
+Ntụziaka
+Ọnọdụ
+Ọsọ
+Ogologo oge
+Eguzo
+Iku ume
+Okirikiri agba
+Ebili mmiri
+Gbaa gburugburu
+Ọkụ
+Na-aza
+Obere ebili
+Ọbịbà mmiri
+Enweghị usoro
+Uhie
+Akwụkwọ ndụ
+Acha anụnụ anụnụ
+Gbanyụọ
+Ọkụ ọkụ
+Oyi
+Nwayọ
+Ngwa ngwa
+Dị ala
+Dị elu
+Oyi akwa mmetụta
+Tinye mmetụta
+Nhọrọ
+Pensụl
+Jupụta
+Kpọtụrụ
+Ihe mkpochapụ
+Họrọ ha niile
+Enweghị nhọrọ
+Gbanyụọ ha niile
+Megharịa (Ctrl+Z)
+Megharịa ọzọ (Ctrl+Y)
+Hazie
+Njirimara
+Nlele tupu oge
+Ngosi
+Ndabere
+Ndabere na-aza
+Mbelata
+Ọkọlọtọ
+Ụdị
+Ngwaọrụ
+Họrọ ngwaọrụ ndị metụtara.
+Enweghị oyi akwa
+Jupụta ha niile n'agba ahọpụtara
+Asụsụ ngwa
+Soro asụsụ sistemụ
+Asụsụ sistemụ:
+Ọ bụrụ na asụsụ sistemụ adịghị, a na-eji French.
+Izugbe
+Gosi ndepụta bọtịnụ
+(enweghị)
+Tọọ
+Chọpụta bọtịnụ n'akụkụ
+Mụta mkpịsị ugodi niile
+Chefuo ihe amụtara
+Jiri ọkụ a maka ngwaọrụ niile
+Ọkwa batrị adịghị.
+Meghee ngwa mmekọrịta
+Ugboro ajụjụ:
+Akwụsịla Visualizer.
+Visualizer na-arụ ọrụ…
+Họrọ opekata mpe otu ngwaọrụ.
+Zipu na headset
+Olu gaa na mmetụ (ngwaọrụ a)
+Họrọ asụsụ
+Mgbe ihuenyo na-agbanyụghị
+Ọ bụrụ na enweghị ọrụ ruo (nkeji)
+OpenRazer achọtaghị ngwaọrụ Razer ọ bụla.
+Ntọala: ngwaọrụ ejidere, OpenRazer
+● Ntọgharị na-arụ ọrụ — gbanyụọ
+Pịa windo ị chọrọ…
+Mmemme ọzọ meghere (sekọnd 3)…
+Jikọọ na mmemme
+Nwalee nchọpụta (sekọnd 3)
+Wụnye mgbakwunye nchọpụta GNOME
+Ngwa ndị wụnyere
+Profaịlụ e mere ka ọ rụọ ọrụ
+Klas / app_id nwere
+Aha windo nwere
+Gafee na windo ọzọ…
+Mmụta mkpịsị ugodi pad
+Nchọpụta bọtịnụ n'akụkụ
+Mee ka mmetụta rụọ ọrụ ọzọ
+Profaịlụ na nhazi
+Adịbeghị
+Nhọrọ ngwa ngwa  ▾
+Hichapụ oyi akwa a họọrọ
+Kwụsị izipu na ngwaọrụ
+Tọgharịa oyi akwa
+Akpaaka (ike akpaaka)
+Mee ka ọ rụọ ọrụ maka ngwa ndị a họọrọ
+Mmekọrịta maka ọtụtụ ngwaọrụ
+Họrọ ngwaọrụ gị kwekọrọ:
+✔ Emekọrịtala
+Dara ada:
+Ejikọtala:
+Mee ka ihe ọgụgụ olu bụrụ nke gị
+Tọgharịa na ụkpụrụ ndabara
+Mee ka ọkwa bụrụ nke gị
+Elu
+Họrọ emoji
+Chọọ
+Enweghị emoji kwekọrọ.
+Mee ka ọ bụrụ nke gị dabere na
+Mmelite ihuenyo ụlọ
+Na-emelite...
+Na-akagbu...
+Gbanwee ekwalaịza olu
+Mee ka ozi sistemụ bụrụ nke gị
+Họrọ foto
+Enweghị ike ịgụ foto a.
+Webụsaịtị OpenRazer
+Lee ndị niile nyere aka (GitHub)
+Wụnye OpenRazer
+Melite OpenRazer
+Enweghị mkpịsị ugodi e kenyere.
+Jide
+Pịa mkpịsị ugodi
+Ikenye mkpịsị ugodi
+Mkpịsị ugodi / bọtịnụ mbụ
+Omume
+Mkpịsị ugodi agaghị eme ihe ọ bụla ọzọ.
+Nkọwa
+Wepụ ikenye
+Tinye mkpịsị ugodi
+Ụdị
+Mkpịsị ugodi
+Ndekọ makro
+Chọpụta windo (sekọnd 3)
+Ọnọdụ mbido
+Adịbeghị na ngwa a.
+Pịa aka ịkpa (a kpọchiri)
+Megharịa ịgbagharị aka ịkpa
+Klọch mmetụ
+Bọtịnụ òké 5
+Bọtịnụ òké 4
+Megharịa ịgbagharị aka nri
+Gbanwee ọnọdụ ịgbagharị
+Gaa n'ọkwa mmetụ dị iche iche
+Iwepụ mmekọrịta
+Ngwa mmeziwanye ọnọdụ batrị
+Mmetụ (%)
+Njirimara olu
+Nhazi olu
+Mbuli bass
+Ịdị ọcha olu
+Mmeziwanye olu
+Nnwale maịk
+Mmeziwanye maịk
+Ekwalaịza maịk
+Nlekota maịk (mmetụta mpaghara)
+Ike mmetụ
+Ọdịnaya nwere Razer Sensa HD agbakwunyere
+Profaịlụ mmetụ maka egwuregwu
+Ngosi ihuenyo ụlọ
+Ọkụ ihuenyo OLED
+Ogologo oge ngosi ihuenyo ụlọ
+Belata ọkụ ihuenyo OLED
+Nhọrọ oge ihuenyo ịgwụ
+Gbanyụọ ọkụ
+Nchekwa ike na-enweghị waya
+Ụdị ịbanye ngwa ngwa
+Ihuenyo ụlọ
+Nchekwa ike
+Egwu gara aga
+Pad
+Chefuo mkpịsị ugodi pad amụtara?
+Mmetụta ọkụ
+Enweghị ike ihichapụ profaịlụ Global.
+Gaa n'aka nri
+Gaa n'aka ekpe
+Wepụ ntọala headset na profaịlụ a
+(Enweghị nchekwa ihuenyo)
+Sterio
+Nke onwe
+Nhatanha egwuregwu/mkparịta ụka
+Mepee ntọala olu sistemụ
+Elu
+Asụsụ ihuenyo
+Mmetụta dị elu
+Adịbeghị na Linux.
+Egwuregwu jikọtara — profaịlụ maka ngwa ọ bụla
+Nchọpụta
+Họrọ mmemme site na ndepụta.
+Pịa wiil
+Pịa mkpịsị ugodi pad a…
+Pịa bọtịnụ òké a…
+Nke gara aga
+Iku ume na-enweghị usoro
+Spectrum (agba dabere na ugboro)
+Njupụta
+Na-agba agba LED ọ bụla ị gafere.
+Na-anọchi mpaghara LED nwere otu agba.
+Na-agbanyụ LED ọ bụla ị gafere.
+Akwụsịla izipu.
+Echekwara ma tinye na ngwaọrụ.
+Profaịlụ ọhụrụ
+Pụta profaịlụ
+Gbanwee aha profaịlụ…
+Hazie ngwaọrụ na-akpaghị aka
+Achọpụtaghị ngwaọrụ ọ bụla.
+Enweghị ike ịgbanwe aha profaịlụ Global.
+Ọ ga-adịrị opekata mpe otu profaịlụ.
+Aha efu ma ọ bụ eji ya ugbu a.
+Gaa n'èzí / site n'aka ekpe gaa n'aka nri
+Gaa n'ime / site n'aka nri gaa n'aka ekpe
+Mmalite
+Mgbe na-enweghị usoro
+Na mkpịsị ugodi ọ bụla e pịrị
+Mgbe
+Gbanyụrụ
+Ngwaọrụ ịkụ ndabara
+Otu ugboro
+Megharịa ruo mgbe ejidere mkpịsị ugodi
+Gbanwee gbanye / gbanyụọ
+na-eche
+jikọtara
+ejighị
+akọwaghị
+site na onye nnata
+ugbu a
+Weta ngwaọrụ nso dongle HyperSpeed
+Wepụ mmekọrịta
+Gbanye ngwaọrụ ma weta ya nso dongle.
+Ozi mgbasa ozi
+Nha mkpụrụedemede
+Ntụzịaka ịgbagharị
+Etiti elu
+Achịkwara
+Nhatanha
+Olu gaa na mmetụ: profaịlụ nke onwe
+Chekwaa mechie
+Ọnọdụ headset
+Ozi sistemụ
+Ọkwa
+CPU %
+Okpomọkụ CPU
+GPU %
+Okpomọkụ GPU
+Ebe nchekwa
+Batrị headset
+Isi iyi ntinye
+Mmetụta mpaghara maịk
+Nhatanha mkparịta ụka
+Ọkụ ọkụ
+Gbanye/gbanyụọ nlekota maịk
+Ndabara
+↻  N'ụzọ elekere
+↺  Megidere elekere
+Mee ka olu dụụ/laghachi
+Ụdị ịbanye ngwa ngwa
+Jide (sekọnd 2)
+Jide (sekọnd 5)
+Mee ka ọnọdụ mmekọrịta rụọ ọrụ.
+Oge n'etiti slaịdị (s)
+Ngosi okpomọkụ
+Ụdị ụbọchị
+Emoji
+Webata ngosi tupu
+Họrọ ụdị headset mbụ.
+Ngwaọrụ ejidere
+Mkpịsị ugodi mgbasa ozi
+Bọtịnụ niile
+E kenyere
+Pịa + hapụ
+Hapụ
+Gbanyụrụ
+Tọgharịa na mkpịsị ugodi
+Gbaa makro
+Gbanyụọ mkpịsị ugodi
+● Dekọọ
+Mepụta ma ọ bụ họrọ makro mbụ.
+Enwebeghị ike ịkenye ntụgharị wiil na Linux ma.
+Enwebeghị ike ịkenye ntụgharị wiil na òké kọmputa ma.
+Òké ahụ n'onwe ya na-ejikwa "Profaịlụ ọzọ".
+Òké ahụ n'onwe ya na-ejikwa "Gbanwee ọnọdụ ịgbagharị".
+Òké ahụ n'onwe ya na-ejikwa "Gbanwee ọkwa mmetụta n'usoro".
+Pịa bọtịnụ iji degharịa ya; ókè ndụ akwụkwọ ndụ = e kenyela ya.
+Pịa bọtịnụ pad iji degharịa ya (nke mbụ, pịa bọtịnụ n'ezie ka ngwa ahụ mụta ya); ókè akwụkwọ ndụ = e kenyela ya.
+Pịa bọtịnụ iji degharịa ya. Òké ahụ n'onwe ya na-ejikwa wiil, ntụgharị, DPI na profaịlụ.
+Ọkụ mousepad adịbeghị.
+Mmekọrịta HyperSpeed maka ọtụtụ ngwaọrụ
+Emekọrịtala na <b>{}</b> — {} — batrị: {}
+Na-eme ka obere ụda dị ka nzọ ụkwụ ma ọ bụ ntamu pụta ike.
+Na-eme ka ụda ala sitere na ngwaọrụ gị dịkwuo ike.
+Na-eme ka àgwà olu dịkwuo mma ka mkparịta ụka pụta ìhè ma dị mfe ige.
+Rịba ama: ọkwa bass ga-ebelata.
+Echekwara mmelite ụda n'ime ngwa (ezigbeghị ya na headset).
+Nhazi olu na-edebe ọkwa mmepụta n'otu ebe site n'ibelata ụda dị elu na mberede na ịbawanye ụda dị ala.
+Nghọta olu na-ekewa oke olu maịkrọfọn gị ma na-ebuli olu ya.
+Maịkrọfọn na-ewepụ mkpọtụ na-arụ ọrụ na-eji maịkrọfọn dị iche iji wepụ mkpọtụ gburugburu ma mee ka nkwurịta okwu pụta ìhè.
+Hazie nsọtụ ntinye maịkrọfọn. Nsọtụ dị ala ga-ewere ụda karịa.
+Anabataghị ya: jiri ntọala ụda sistem nwalee maịkrọfọn.
+Maịkrọfọn: etinyela olu na mkpuchi na sistem; ndị ọzọ echekwara n'ime ngwa (ezigbeghị ya na headset).
+Echekwara profaịlụ haptics n'ime ngwa (ezigbeghị ya na headset).
+Echekwara ọkụ n'ime ngwa (ezigbeghị ya na headset).
+Echekwara ọnọdụ ụda n'ime ngwa (ezigbeghị ya na headset).
+Echekwara nhazi egwuregwu/mkparịta ụka n'ime ngwa (ezigbeghị ya na headset).
+Bọtịnụ headset: echekwara (ezigbeghị ya na headset).
+Jide bọtịnụ a ka iji akwa Hypershift. A na-egbochi ya naanị ma akwa ahụ nwere opekata mpe otu nkenye.
+Enweghị ike ịgbanwe pịa aka ekpe ka ị ghara ila n'iyi pịa n'amaghị ama.
+Mepụta profaịlụ jikọtara na mmemme: ọ na-arụ ọrụ n'onwe ya mgbe ị na-eji mmemme ahụ.
+Hichapụ profaịlụ "{}"?
+Jiri ngwa mmekọrịta ọtụtụ ngwaọrụ mee ka ngwaọrụ dakọta.
+Mgbe e rutere pasent edobere, mousepad ga-akwụsị ịtụnye ngwaọrụ ahụ ọkụ.
+Ọ nweghị ngwaọrụ jikọtara na onye nnata ugbu a.
+Ọkụ na-eso ụda kọmputa (olu na ugboro).
+Razer Kraken V4 Pro — ọkụ adịbeghị
+Visualizer chọrọ "parec" (ngwugwu pulseaudio-utils) iji gụọ ụda kọmputa.
+Họrọ nhazi ụda e mebere tupu oge ma ọ bụ gbanwee ya dịka ihe masịrị gị.
+A na-ebufe equalizer ụda masịrị gị n'onwe ya mgbe egwuregwu dị n'elu ndepụta. A na-edobe profaịlụ ngwa ọ bụla na taabụ "Egwuregwu ejikọtara".
+Gbanyụọ iji nwalee ntọala ụda maịkrọfọn
+Gee maịkrọfọn gị ozugbo n'ime headset na-enweghị mgbasa.
+Mgbe a gbanyere nhọrọ a, maịkrọfọn na-anọgide na-arụ ọrụ na ngwaọrụ anaghị abanye n'ọnọdụ nchekwa ike ikuku.
+Na-enye gị ohere ịhazi ike haptics nke ngwaọrụ.
+Tinye ngwa Razer Chroma ka ịhazie ahụmịhe haptics karịa site na modul haptics Sensa HD.
+Họrọ otu Razer Sensa HD Haptics si agbanwe ụda ka ọ bụrụ haptics, site na nhazi e mebere tupu oge ma ọ bụ nke nkeonwe.
+A na-ebufe profaịlụ ụda-gaa-haptics masịrị gị n'onwe ya mgbe egwuregwu nọ n'ihu. A na-edobe profaịlụ ngwa ọ bụla na taabụ "Egwuregwu ejikọtara".
+Hazie ihuenyo ụlọ nke na-apụta mgbe oge enweghị ọrụ gachara. Anabataghị onyonyo na mmegharị nkeonwe: naanị ụdị mbụ dị.
+Njirimara a na-arụ ọrụ na ihuenyo OLED niile.
+Mmelite asụsụ ihuenyo OLED nwere ike were ruo nkeji 5. Hụ na ngwaọrụ ahụ jikọtara ma emetụla headset n'oge a.
+Hazie oge igbu oge (sekọnd) tupu ihuenyo ụlọ apụta.
+Belata ìhè ihuenyo OLED mgbe (nkeji) enweghị ọrụ gachara.
+Hazie ihe nchekwa ihuenyo nke na-apụta mgbe ihuenyo OLED na-ada ọchịchịrị.
+E zigala asụsụ. Ọ bụrụ na ihuenyo ka na-egosi asụsụ ochie, gbanyụọ headset ahụ ma gbanye ya ọzọ.
+Emezughị: {}. Nwaa iziga ya ọzọ (ma ọ bụ laghachi na Bekee mbụ).
+Ngwaọrụ na-agbanyụ mgbe (nkeji) enweghị ọrụ gachara mgbe ọ na-eji batrị.
+{}: e zigala na headset.
+Na-eziga emoji, chere sekọnd ole na ole.
+Emoji: emezughị: {}
+Ewepụla ntọala headset na profaịlụ "{}".
+"{}" adịghị: python-evdev adịghị ({}). Wụnye ya (ngwugwu python3-evdev) wee malitegharịa ngwa ahụ.
+Alt + Tab na Alt + F4 adịbeghị.
+Pad na-eziga igodo nkịtị: ngwa ahụ ga-ama ebe nke bụ igodo kedụ. Pịa otu ọnọdụ ka o mụta ya, ma ọ bụ zụọ ha niile n'otu oge.
+A na-edobe wiil (ịgbagharị na ịpị) n'akụkụ aka nri; ọ dịghị mkpa izụ omume a.
+Ntụgharị igodo adịghị: python-evdev adịghị ({}). Wụnye ya wee malitegharịa ngwa ahụ.
+Ọkụ mousepad adịbeghị na ngwa a.
+Ntọala adịghị: {}
+Emezughị: {}
+Ezigbeghị aha egwu: {}
+E zigala ihe ọnụọgụ ụda na headset ya na nhọrọ ya (ozi mgbasa ozi, ọnọdụ, visualizer, ụdị).
+Enweghị ike ichekwa ọkụ: {}
+OpenRazer anaghị enye ntọala ọkụ maka ngwaọrụ a.
+Ezigbeghị ozi sistem: {}
+mousepad (naanị "Eguzosie ike" na "Gbanyụọ" dị)
+Mmemme a enweghị klaasị windo amaara: tinye ya na taabụ "Egwuregwu ejikọtara" ka profaịlụ rụọ ọrụ.
+A na-edobe nkenye ngwaọrụ ọ bụla na taabụ ya mgbe a họpụtara profaịlụ a: ọ na-arụ ọrụ n'onwe ya mgbe mmemme nọ n'ihu.
+Achọpụtaghị windo (lee README maka ngwaọrụ ndị a chọrọ: na GNOME Wayland a chọrọ mgbakwunye "Window Calls").
+Họrọ mmemme: profaịlụ na-arụ ọrụ n'onwe ya mgbe mmemme nọ n'ihu.
+— ọ nweghị ụzọ dị: naanị profaịlụ zuru ụwa ka a na-etinye.
+(chọrọ mgbakwunye nchọpụta: "Window Calls" ma ọ bụ nke Lumen Control)
+Pịa igodo pad n'ezie nke kwekọrọ n'ọnọdụ a rịọrọ. Daemon ntụgharị igodo na-akwụsị mgbe a na-amụ, wee malitegharịa.
+Pịa igodo n'ezie a rịọrọ (site n'ihu gaa n'azụ òké). Daemon ntụgharị igodo na-akwụsị mgbe a na-achọpụta, wee malitegharịa.
+"{}" ejirila ya "{}". Pịa igodo ọzọ.
+Enweghị òké nwere ike ịgụ: lelee na ị nọ n'otu "input" (pụọ wee banye ọzọ mgbe ntinye gasịrị).
+Enweghị ike iru OpenRazer ({}). Ọ bụ openrazer-daemon na-aga n'ihu?
+Etinyela: {}
+Pịa ma ọ bụ dọkpụrụ akụkụ anọ iji họrọ LED (Shift: tinye). A na-etinye agba a họọrọ na nhọrọ ahụ.
+Dọkpụrụ ngwaọrụ ahụ gaa ebe ịchọrọ (ndabere na-agagharịkwa).
+A na-eziga mmetụta na agba na ngwaọrụ naanị mgbe ị pịrị "ChỌKWA".
+Ahọpụtara LED {}
+Naanị otu akwa eguzosie ike dị: ọ na-echekwa agba ndị ị pichara LED otu otu.
+Mbido na njedebe: adịbeghị ndụ (a na-egwu mmetụta ahụ mgbe niile).
+Echekwara. Visualizer na-agba ọsọ: a ga-etinye ya mgbe ọ kwụsịrị.
+Ngwaọrụ ndị a na-akwado ga-arụ ọrụ dị ka ngosipụta na-aza ụda mgbe a na-egwu egwu ma ọ bụ mgbasa ozi ndị ọzọ.
+Adịbeghị: Visualizer na-eso ụda kọmputa niile.
+Visualizer na-agba ọsọ: ngwaọrụ na-eso ụda.
+Visualizer chọrọ "parec" (ngwugwu pulseaudio-utils) iji gụọ ụda.
+Hụ na ngwaọrụ nọ n'ọnọdụ HyperSpeed (2.4 G)
+Hụ na ejikọtaghị ngwaọrụ site na USB
+Wepụ dongle na ngwaọrụ ma ọ bụrụ na ejikọtara ya na sistem.
+Jide bọtịnụ ọ bụla na ngwaọrụ ka achọpụta ya.
+Jikọta ngwaọrụ abụọ kwekọrọ na otu Razer HyperPolling Wireless Dongle ka ebe egwuregwu gị dị ọcha na enweghị waya.
+Na-achọ (ihe dị ka sekọnd 10)… Ngwaọrụ ndị jikọtara ga-agbaji nwa oge.
+Mgbe ị na-ejikọta, hụ na ọnọdụ ndị a mezuru:
+Achọtaghị ngwaọrụ ahụ. Lelee ọnọdụ ndị dị n'elu wee nwaa ọzọ (keyboard: gbanwee gaa n'ọnọdụ 2.4 G wee jide igodo mgbe a na-achọ).
+Na-egosi aha egwu na aha onye na-agụ egwu nke egwu ma ọ bụ mgbasa ozi na-egwu.
+Na-egosi udi ugbo mmiri na-aza ụda mgbe a na-egwu egwu ma ọ bụ mgbasa ozi.
+Ndụmọdụ: jiri obere nha mkpụrụedemede ma ọ bụ gbanwee ụdị mkpụrụedemede ka egosi ọtụtụ ederede.
+Profaịlụ lekwasịrị anya na bass miri emi nwere nzaghachi dị ka subwoofer. E mere ya iji mee ka bass dịkwuo ike site n'mmetụta anụ ahụ.
+Ụda anaghị adịkarị eme ka haptics bilie (gụnyere mkparịta ụka egwuregwu).
+Profaịlụ kwesịrị ekwesị na-eme ka i banye n'ime. E mere ya nke ọma maka nzaghachi dị nro n'ebe dị jụụ na nke siri ike n'ihe omume dị oke ike.
+Ụda nwere ike ime ka haptics bilie nwa obere (gụnyere mkparịta ụka egwuregwu).
+Profaịlụ na-aza nke na-eme ka mmịbanye na nghọta oghere dịkwuo mma. Ihe omume juru n'ọrụ na-adị ndụ ma bụrụ eziokwu karị.
+Ụda nwere ike ime ka haptics bilie ugboro ugboro (gụnyere mkparịta ụka egwuregwu).
+Na-ehichapụ asụsụ gara aga (ihe dị ka sekọnd 10)…
+Biko chere mgbe a na-emelite ihuenyo ngwaọrụ gị.
+Debe ngwaọrụ ahụ ka ọ jikọtara na Lumen Control na-agba ọsọ mgbe a na-emelite.
+Ịpị wiil na-agbanwe n'etiti ọnọdụ na-arụ ọrụ. Ọ bụrụ na naanị olu na-arụ ọrụ, ọ ga-ekpuchi ụda.
+Gbanwee isi mmalite ụda: 2.4 GHz > Bluetooth > Isi mmalite a gwakọtara.
+Gbanye ma ọ bụ gbanyụọ ọnọdụ egwuregwu Bluetooth (ụda nwere obere igbu oge).
+Echekwara nhọrọ n'ime ngwa. Iziga ọrụ a na headset anabataghị ya: headset na-edebe ọrụ ya ugbu a.
+A na-eziga sel ndị a họọrọ (sel efu na-anọgide efu) na oghere na headset. Synapse anaghị eziga ihe nrụpụta na usoro na headset: echekwara ha ebe a.
+OZI SISTEM  (pịa data iji tinye n'ọnọdụ efu mbụ)
+Weta nlele site na foto ihuenyo Synapse…
+Amaghị obere onyonyo ahụ: see foto windo Synapse dum na-enweghị zuum.
+Daemon na-egbochi keyboard/òké nke aha ha nwere otu n'ime okwu ndị a (jiri ntụpọ kewaa):
+Na-emelite (a ga-ajụ paswọọdụ, nkeji ole na ole)…
+Etinyebeghị OpenRazer. Na-enweghị ya ọkụ, DPI na batrị adịghị.
+Ntinye akpaaka dị naanị site na apt (Ubuntu/Debian). Ọ bụghị ya, soro ntuziaka dị na openrazer.github.io.
+● Daemon na-agba ọsọ — windo: {} — profaịlụ na-arụ ọrụ: {} — egbochiri ngwaọrụ {}
+○ Daemon ntụgharị igodo akwụsịla — gbaa "lumen-remap" na terminal (ma ọ bụ gbanye ya n'ịmalite). Ntọala ka echekwara.
+A ga-ehichapụ nkenye igodo {} na-eji makro a.
+Ihe omume {}
+Hichapụ makro "{}"?{}
+Achọpụtaghị windo (lee README maka ngwaọrụ ndị a chọrọ).
+Aka ekpe
+Aka nri
+Isi headset
+Ihe mgbakwunye
+Akwa
+Elu
+Ala
+Ụdịdị ọkụ (ọkpụkpụ eze nwa)
+Kpakpando
+Bass (ọkụ)
+Olu (agba a họọrọ)
+Okirikiri ụdịdị ọkụ
+Ihe na-agụ ụda
+Mmetụta gburugburu
+Mmegharị onyonyo
+Onyonyo
+Pịa (jide)
+Na-agbanwe agbanwe
+Ọnụ ụzọ olu
+Ịwepụ mkpọtụ maịkrọfọn
+Nhazi olu
+Họrọ agba
+Aha ihe e detuo:
+Profaịlụ egwuregwu
+Na-amalite…
+Pad Tartarus
+Buru ụzọ zụọ ngwa ahụ igodo pad a.
+Ihe na-agwakọta olu
+Ọtụtụ mkparịta ụka
+Ọtụtụ egwuregwu
+Gbanwee aha profaịlụ
+Gbanwee aha akwa
+Kwụsị mmetụta ahụ
+(emechiri)
+Chọọ ngwaọrụ
+Nke onwe (site na Synapse)
+Ọnọdụ onyonyo
+Ụdị mkpụrụedemede
+Mkpụrụedemede {}
+Batrị kọmputa aka
+Bọtịnụ njikwa
+Usoro oge
+Họrọ mmegharị onyonyo
+Ederede gị…
+Foto ihuenyo Synapse
+Nọmba obere onyonyo mbụ
+Emoji: e zigara ya na headset.
+Emoji na-agagharị: a na-eziga ya na headset (ihe dị ka nkeji 2, emetụla igbe ahụ)…
+Emoji: a na-eziga ya na headset (ihe dị ka sekọnd iri)…
+Na-ahazi olu mmepụta ụda ndabara nke sistem (ọ bụghị naanị ndị na-ekwu okwu).
+Achọtaghị ngwa ụda (wpctl ma ọ bụ pactl): enweghị ike ịhazi olu ebe a.
+Enweghị ngwaọrụ emekọrịtara (ma ọ bụ enweghị ike ịgụ mousepad). Jiri ngwa mmekọrịta.
+ọnọdụ amaghị
+Profaịlụ ọkụ:
+Nchọpụta windo na-arụ ọrụ: {}
+Emechala.
+Na-etinye asụsụ…
+Na-akwado ihuenyo…
+Emetụla headset mgbe a na-eziga (ihe dị ka nkeji 5).
+Aha makro:
+Oge ọ na-ewe (ms):
+Igodo ebumnuche adịghị mma.
+Buru ụzọ mepụta makro (taabụ Makro).
+Ihe omume {}
+Mmelite emezughị ma ọ bụ akagbuola ya.
+Ụdị etinyere: <b>{}</b>  —  nke ọhụrụ
+Ụdị etinyere: <b>{}</b>
+Egbanyela ọkwa DPI {}.
+Ugboro: {} Hz.
+Ìhè: {} %.
+Oke echekwara na mousepad: {} % (agbanyere).
+Oke echekwara na mousepad: {} % (agbanyụrụ).
+Mmetụta ngwa ngwa bụ nhazi e mebere tupu oge nke a pụrụ ichekwa na profaịlụ ngwaọrụ. A na-echekwa mmetụta ọkụ headset n'ime ngwa mana ezigbeghị ha na headset.
+Na-akwụsị ịhazi {}…
+Enweghị ike ịgụ ngwaọrụ: {}
+Echekwara {} nlele tupu ọ pụta na {}.
+Ejikọtara ya na <b>{}</b>
+Profaịlụ ìhè ọhụrụ «{}»
+Hichapụ «{}» (ìhè na profaịlụ ngwaọrụ)?
+Akwụsịla ịhazi {}.
+{} ka jikọtara.
+{}: ezigara, ma ihe ntị egosighị.
+Achọtara windo: {}
+Aha: {}
+Achọtaghị windo. Na GNOME Wayland, wụnye mgbakwunye «Window Calls»; na X11, ngwugwu x11-utils (xprop).
+Ngwakọta igodo
+Pịa igodo ma ọ bụ bọtịnụ òké…
+Na-edekọ: dee usoro gị na windo a,
+mgbe ahụ pịa «Kwụsị».
+Profaịlụ Global: na-arụ ọrụ mgbe niile; a na-agbakwunye profaịlụ ngwa n'elu ya, ha na-emeri ma ọ bụrụ na e nwere esemokwu.
+A na-eme ka profaịlụ a rụọ ọrụ mgbe windo dị n'ihu kwekọrọ. Profaịlụ nke na-enweghị ngwa ma ọ bụ aha anaghị arụ ọrụ ma ọlị.
+A na-ejikọta makro na igodo ma ọ bụ bọtịnụ òké site na ibe ngwaọrụ (pịa igodo → «Malite makro»). Ndekọ na-ejide igodo ndị e dere na windo ndekọ.
+Na Synapse, meghee windo «Hazie {}» wee were foto ihuenyo nke windo ahụ (ihe ngosi ntakịrị ga-zuru ezu). Ọ bụrụ na ndepụta na-agagharị, were foto nke abụọ mgbe ị gbagharịrị.
+Mgbe ahụ họrọ faịlụ ahụ.
+Amatara ihe ngosi ntakịrị {}. Gịnị bụ nọmba nke mbụ (n'elu aka ekpe) na foto ihuenyo a? (1 ma ọ bụrụ na ndepụta nọ n'elu kpamkpam)
+OpenRazer bụ ọrụ obodo, n'efu (GPLv2), nke na-adịghị ejikọ na Razer Inc.
+• Luca Weiss (z3ntu) — onye isi ọrụ ahụ
+• Terry Cain — onye kere daemon na ndị ọkwọ ụgbọala mbụ
+• Otu OpenRazer na ndị niile nyere aka na ndị nnwale.
+Ndepụta zuru ezu nke ndị nyere aka dị na GitHub.
+Ewunyere OpenRazer / ọ dị ọhụrụ. Banye ọzọ ma ọ bụ malitegharịa ma ọ bụrụ na ọ bụ nwụnye mbụ.
+Mee ka ihuenyo ihe ntị bụrụ {}?
+Izipu na-ewe ihe dị ka nkeji 5. Ọ bụla ka i wepụ ma ọ bụ gbanyụọ ihe ntị n'oge ahụ.
+n'asụsụ French
+n'asụsụ Bekee (nke mbụ)
+n'asụsụ Chinese
+Òké gị nwere bọtịnụ atọ n'akụkụ. Ọ bụrụ na bọtịnụ adịghị ekwekọ n'ihe osise ziri ezi, pịa «Chọpụta» wee pịa bọtịnụ ọ bụla, site n'ihu ruo azụ. Bọtịnụ na-anaghị aza nchọpụta anaghị eziga ihe omume ọ bụla (dịka clutch mmetụta nke òké na-achịkwa): enweghị ike ịkpaghachi ya ebe a.
+Na-eziga asụsụ: {} %
+Nhazi aka ọrụ dị mfe
+Profaịlụ ụda gaa na haptik
+Wụnye Razer Chroma
+na-ehi ụra
+na-arụ ọrụ
+amaghị
+amaghị
+data ochie
+a hụrụ ikpeazụ {}
+agụrụ {}
+{} {} gara aga
+elekere
+elekere
+nkeji
+nkeji
+sekọnd
+sekọnd
+ụbọchị
+ụbọchị
+izu
+izu
+Ụdị ewunyere: <b>{}</b>{}
+—  dị ọhụrụ
+—  ụdị dị: <b>{}</b>

@@ -1,0 +1,6 @@
+#!/bin/sh
+set -e
+modprobe uinput 2>/dev/null || true
+udevadm control --reload-rules 2>/dev/null || true
+udevadm trigger --subsystem-match=input --subsystem-match=hidraw --subsystem-match=misc 2>/dev/null || true
+exit 0

@@ -1,0 +1,635 @@
+Macro
+Macros
+Jogos associados
+Dispositivos detetados
+Periféricos
+Definições
+Créditos
+Idioma
+Personalizar
+Desempenho
+Iluminação
+Energia
+Som
+Melhoria
+Microfone
+Háptica
+Ecrã OLED
+Equalizador
+Efeitos
+Studio
+Padrão
+Perfil
+Novo perfil…
+Duplicar o perfil…
+Eliminar o perfil
+Gerir os perfis por aplicação…
+Associar a um programa…
+Perfil de iluminação
+Nenhum (não alterar a iluminação)
+Nome do perfil:
+Este nome já existe.
+Perfis por aplicação
+Usar este perfil
+Criar um perfil para esta aplicação
+Aplicação
+Programa
+Procurar uma aplicação…
+Guardar
+Cancelar
+Aplicar
+Eliminar
+Mudar o nome
+Duplicar
+Repor
+Atualizar
+Iniciar
+Parar
+Desligar
+Sair
+Abrir o Lumen Control
+Adicionar
+Apagar
+Modificar
+Concluir
+Pausa
+Teclado
+Rato
+Teclado numérico
+Tapete de rato
+Auscultadores
+Altifalantes
+Bateria
+Brilho
+Volume
+Clique esquerdo
+Clique direito
+Clique da roda
+Deslocar para cima
+Deslocar para baixo
+Perfil seguinte
+Modo gaming
+Quando o modo Gaming está ativo:
+Desativar a tecla Windows
+Desativar a tecla Menu
+Desativar Alt + Tab
+Desativar Alt + F4
+Valores predefinidos
+Sensibilidade (DPI)
+Taxa de sondagem
+A carregar
+Com bateria
+Microfone
+Equalizador de áudio
+Proteção de ecrã
+Idioma do ecrã OLED
+Sincronização
+Nenhum dispositivo detetado
+Botões laterais
+Tecla original
+Nova macro
+Efeito
+Cor
+Direção
+Modo
+Velocidade
+Duração
+Estático
+Respiração
+Ciclo de cores
+Onda
+Circular
+Fogo
+Reativo
+Ondulação
+Maré
+Aleatório
+Vermelho
+Verde
+Azul
+Desligado
+Quente
+Frio
+Lento
+Rápido
+Baixo
+Alto
+Camadas de efeito
+Adicionar um efeito
+Seleção
+Lápis
+Preencher
+Mover
+Borracha
+Selecionar tudo
+Nenhuma seleção
+Desligar tudo
+Anular (Ctrl+Z)
+Refazer (Ctrl+Y)
+Ajustar
+Propriedades
+Pré-visualização
+Visualização
+Fundo
+Fundo reativo
+Atenuação
+Escala
+Padrões
+Dispositivos
+Escolhe os dispositivos em causa.
+Nenhuma camada
+Preencher tudo com a cor escolhida
+Idioma da aplicação
+Seguir o idioma do sistema
+Idioma do sistema:
+Se o idioma do sistema não estiver disponível, é usado o francês.
+Geral
+Mostrar a lista de botões
+(nenhuma)
+Definir
+Detectar os botões laterais
+Aprender todas as teclas
+Esquecer a aprendizagem
+Aplicar esta iluminação a todos os dispositivos
+Nível da bateria indisponível.
+Abrir o utilitário de sincronização
+Taxa de sondagem:
+Visualizer parado.
+Visualizer em execução…
+Escolha pelo menos um dispositivo.
+Enviar para o headset
+Áudio para háptico (este dispositivo)
+Selecione um idioma
+Quando o ecrã está desligado
+Em caso de inatividade durante (minutos)
+Nenhum dispositivo Razer detetado pelo OpenRazer.
+Definições: periféricos intercetados, OpenRazer
+● Remapeamento ativo — desativar
+Clique na janela pretendida…
+Outro programa aberto (3 s)…
+Associar a um programa
+Testar a deteção (3 s)
+Instalar a extensão de deteção do GNOME
+Aplicações instaladas
+Perfil ativado
+A classe / app_id contém
+O título da janela contém
+Passe para outra janela…
+Aprendizagem das teclas do pad
+Deteção dos botões laterais
+Reativar o efeito
+Perfis e disposição
+Ainda não disponível
+Seleções rápidas  ▾
+Eliminar a camada selecionada
+Parar o envio para os dispositivos
+Repor a camada
+Auto (ganho automático)
+Ativar para as aplicações selecionadas
+Sincronização para vários dispositivos
+Selecione o seu dispositivo compatível:
+✔ Sincronizado
+Falha:
+Emparelhado:
+Personalizar o contador de áudio
+Repor os valores predefinidos
+Personalizar o banner
+Topo
+Selecionar um emoticon
+Pesquisar
+Nenhum emoticon corresponde.
+Personalizar com base em
+Atualização do ecrã inicial
+Atualização em curso...
+Cancelamento em curso...
+Alterar o equalizador de som
+Personalizar as informações do sistema
+Escolher uma imagem
+Não foi possível ler esta imagem.
+Site do OpenRazer
+Ver todos os colaboradores (GitHub)
+Instalar o OpenRazer
+Atualizar o OpenRazer
+Nenhuma tecla atribuída.
+Captura
+Prima a tecla
+Atribuição de tecla
+Tecla / botão de origem
+Ação
+A tecla deixará de fazer o que quer que seja.
+Detalhe
+Remover a atribuição
+Adicionar uma tecla
+Tipo
+Tecla
+Gravação de macro
+Detetar a janela (3 s)
+Modo de arranque
+Ainda não disponível nesta aplicação.
+Clique esquerdo (bloqueado)
+Repetir deslocar para a esquerda
+Embraiagem de sensibilidade
+Botão 5 do rato
+Botão 4 do rato
+Repetir deslocar para a direita
+Alterar o modo de deslocamento
+Percorrer níveis de sensibilidade
+Dessincronização
+Otimizador do estado da bateria
+Sensibilidade (%)
+Propriedades do som
+Normalização do som
+Reforço de graves
+Clareza vocal
+Melhoria do áudio
+Teste do microfone
+Melhoria do microfone
+Equalizador do microfone
+Monitorização do microfone (efeito local)
+Intensidade háptica
+Conteúdo com Razer Sensa HD integrado
+Perfis hápticos para jogos
+Apresentação do ecrã inicial
+Brilho do ecrã OLED
+Duração do ecrã inicial
+Reduzir o brilho do ecrã OLED
+Opções de temporização do ecrã
+Desligar a iluminação
+Poupança de energia sem fios
+Modos de acesso rápido
+Ecrã inicial
+Poupança de energia
+Faixa anterior
+Pad
+Esquecer as teclas aprendidas do pad?
+Efeitos de iluminação
+O perfil Global não pode ser eliminado.
+Para a direita
+Para a esquerda
+Remover as definições do headset deste perfil
+(Sem proteção de ecrã)
+Estéreo
+Personalizado
+Equilíbrio jogo/chat
+Abrir as definições de som do sistema
+Alta
+Idioma do ecrã
+Efeitos avançados
+Ainda não disponível no Linux.
+Jogos associados — perfis por aplicação
+Deteção
+Selecione um programa na lista.
+Clique da roda
+Prima esta tecla do pad…
+Prima este botão do rato…
+Anterior
+Respiração aleatória
+Espetro (cor consoante as frequências)
+Densidade
+Colore cada LED por onde passar.
+Substitui a zona de LED da mesma cor.
+Apaga cada LED por onde passar.
+Envio interrompido.
+Guardado e aplicado aos dispositivos.
+Novo perfil
+Duplicar o perfil
+Mudar o nome do perfil…
+Dispor os dispositivos automaticamente
+Nenhum dispositivo detetado.
+O perfil Global não pode ser renomeado.
+É necessário manter pelo menos um perfil.
+Nome vazio ou já utilizado.
+Para fora / da esquerda para a direita
+Para dentro / da direita para a esquerda
+Início
+Em momentos aleatórios
+Em qualquer tecla premida
+Depois
+Desativado
+Dispositivo de reprodução predefinido
+Uma vez
+Repetir enquanto a tecla for mantida
+Alternar ligado / desligado
+ativo
+ligado
+desligado
+não indicado
+através do recetor
+agora mesmo
+Aproxime o dispositivo do dongle HyperSpeed
+Dessincronizar
+Ligue o dispositivo e aproxime-o do dongle.
+Informações multimédia
+Tamanho do tipo de letra
+Direção de deslocamento
+Média superior
+Controlado
+Equilibrado
+Áudio para háptico: perfil personalizado
+Guardar e fechar
+Estado do headset
+Informações do sistema
+Banner
+% do CPU
+Temperatura do CPU
+% do GPU
+Temperatura do GPU
+Memória
+Bateria do headset
+Fonte de entrada
+Efeito local do microfone
+Equilíbrio do chat
+Brilho da iluminação
+Ativar/desativar a monitorização do microfone
+Predefinição
+↻  No sentido dos ponteiros do relógio
+↺  No sentido contrário ao dos ponteiros do relógio
+Silenciar/Repor o som
+Modos de acesso rápido
+Manter premido (2 s)
+Manter premido (5 s)
+Ativar o modo de sincronização.
+Intervalo entre diapositivos (s)
+Apresentação da temperatura
+Formato da data
+Emoticon
+Importar as pré-visualizações
+Escolha um modelo original de headset.
+Periféricos intercetados
+Tecla multimédia
+Todos os botões
+Atribuída
+Premir + soltar
+Soltar
+Desativada
+Remapear para uma tecla
+Executar uma macro
+Desativar a tecla
+● Gravar
+Crie ou selecione primeiro uma macro.
+A inclinação da roda ainda não pode ser atribuída no Linux.
+A rotação da roda ainda não pode ser atribuída no rato.
+«Perfil seguinte» é gerido pelo próprio rato.
+«Alterar o modo de deslocamento» é gerido pelo próprio rato.
+«Percorrer níveis de sensibilidade» é gerido pelo próprio rato.
+Clique numa tecla para a reprogramar; contorno verde = atribuída.
+Clique numa tecla do pad para a reprogramar (da primeira vez, prima a tecla física para que a aplicação a aprenda); contorno verde = atribuída.
+Clique num botão para o reprogramar. A roda, a inclinação, o DPI e o perfil são geridos pelo próprio rato.
+A iluminação do tapete ainda não está disponível.
+Sincronização HyperSpeed para vários dispositivos
+Sincronizado com <b>{}</b> — {} — bateria: {}
+Amplifica os sons fracos, como passos e diálogos em voz baixa.
+Melhora os sons de baixa frequência do seu dispositivo.
+Melhora a qualidade do áudio para conversas claras e fáceis de compreender.
+Nota: os níveis de graves serão reduzidos.
+Melhoria do áudio guardada na aplicação (ainda não enviada para o headset).
+A normalização do volume garante níveis de saída de áudio constantes, reduzindo os ruídos fortes repentinos e aumentando os sons mais suaves.
+A clareza vocal isola e aumenta o volume da gama vocal para o microfone.
+O cancelamento ativo de ruído do microfone utiliza um microfone discreto para eliminar o ruído ambiente e garantir comunicações cristalinas.
+Controle o limiar da entrada do microfone. Um limiar mais baixo permitirá gravar mais sons.
+Ainda não suportado: use as definições de som do sistema para testar o microfone.
+Microfone: volume e silêncio aplicados ao sistema; o resto é guardado na aplicação (ainda não enviado para o headset).
+Perfil háptico guardado na aplicação (ainda não enviado para o headset).
+Iluminação guardada na aplicação (ainda não enviada para o headset).
+Modo de áudio guardado na aplicação (ainda não enviado para o headset).
+Equilíbrio jogo/chat guardado na aplicação (ainda não enviado para o headset).
+Botão do headset: guardado (ainda não enviado para o headset).
+Mantenha esta tecla premida para usar a camada Hypershift. Só é intercetada se a camada contiver pelo menos uma atribuição.
+O clique esquerdo não pode ser modificado, para evitar perdê-lo por engano.
+Crie um perfil associado a um programa: ativa-se sozinho quando o utiliza.
+Eliminar o perfil «{}»?
+Use o utilitário de sincronização para vários dispositivos para sincronizar o seu dispositivo.
+Quando a percentagem definida é atingida, o tapete deixa de carregar o dispositivo.
+Nenhum dispositivo emparelhado com o recetor neste momento.
+A iluminação segue o som do computador (volume e frequências).
+Razer Kraken V4 Pro — iluminação ainda não disponível
+O Visualizer precisa de «parec» (pacote pulseaudio-utils) para ler o som do computador.
+Selecione uma predefinição de áudio ou personalize uma ao seu gosto.
+O seu equalizador de áudio preferido é carregado automaticamente quando um jogo está em primeiro lugar. Os perfis por aplicação definem-se no separador «Jogos associados».
+Ative para testar as definições de áudio do microfone
+Ouça o seu microfone diretamente através do headset, sem qualquer amplificação.
+Quando esta opção está ativada, o microfone permanece ativo e o dispositivo não entra no modo de poupança de energia sem fios.
+Permite ajustar a intensidade háptica do dispositivo.
+Instale a aplicação Razer Chroma para personalizar ainda mais a sua experiência háptica com o módulo háptico Sensa HD.
+Selecione como o Razer Sensa HD Haptics converte o áudio em háptica, usando predefinições ou personalizando as suas.
+O seu perfil preferido de áudio para háptico será carregado automaticamente quando um jogo estiver em primeiro plano. Os perfis por aplicação definem-se no separador «Jogos associados».
+Personalize o ecrã inicial que aparece após um período de inatividade. As imagens e animações pessoais ainda não são suportadas: só são propostos os modelos originais.
+Esta função aplica-se a todo o ecrã OLED.
+A atualização do idioma do ecrã OLED pode demorar até 5 minutos. Certifique-se de que o dispositivo está ligado e não toque no headset durante esse tempo.
+Personalize o atraso (segundos) antes de mostrar o ecrã inicial.
+Reduzir o brilho do ecrã OLED após (minutos) de inatividade.
+Defina a proteção de ecrã que aparecerá quando o ecrã OLED escurecer.
+Idioma enviado. Se o ecrã ainda mostrar o idioma anterior, desligue e volte a ligar o headset.
+Falha: {}. Volte a lançar o envio (ou volte ao inglês original).
+O dispositivo desliga-se após (minutos) de inatividade quando funciona com bateria.
+{}: enviado para o headset.
+Já está a ser enviado um emoticon, aguarde alguns segundos.
+Emoticon: falha: {}
+Definições do headset removidas do perfil «{}».
+«{}» não está disponível: falta o python-evdev ({}). Instale-o (pacote python3-evdev) e reinicie a aplicação.
+Alt + Tab e Alt + F4 ainda não estão disponíveis.
+O pad envia teclas normais: a aplicação precisa de saber qual corresponde a cada posição. Clique numa posição para a aprender ou aprenda todas de uma vez.
+A roda (deslocamento e clique) define-se no painel da direita; estas ações não precisam de aprendizagem.
+O remapeamento não está disponível: falta o python-evdev ({}). Instale-o e reinicie a aplicação.
+A iluminação do tapete ainda não está disponível nesta aplicação.
+Definição indisponível: {}
+Falha: {}
+Título da faixa não enviado: {}
+Contador de áudio enviado para o headset com as suas opções (informações multimédia, posição, visualizador, estilo).
+Não é possível guardar a iluminação: {}
+O OpenRazer não expõe nenhuma definição de iluminação para este dispositivo.
+Informações do sistema não enviadas: {}
+tapete (só «Estático» e «Desligado» estão disponíveis)
+Este programa não tem uma classe de janela conhecida: indique-a no separador «Jogos associados» para que o perfil se ative.
+As atribuições de cada dispositivo definem-se no seu separador, com este perfil selecionado: ativa-se sozinho quando o programa está em primeiro plano.
+Nenhuma janela detetada (veja as ferramentas necessárias no README: no GNOME Wayland, a extensão «Window Calls» é necessária).
+Escolha o programa: o perfil ativar-se-á sozinho quando estiver em primeiro plano.
+— nenhum método disponível: só se aplica o perfil Global.
+(requer a extensão de deteção: «Window Calls» ou a do Lumen Control)
+Prima a tecla física do pad que corresponde à posição pedida. O daemon de remapeamento é parado durante a aprendizagem e depois reiniciado.
+Prima o botão físico pedido (da frente para trás do rato). O daemon de remapeamento é parado durante a deteção e depois reiniciado.
+{} já é usado por «{}». Prima outro botão.
+Nenhum rato legível: verifique se está no grupo «input» (termine e reinicie a sessão após a instalação).
+O OpenRazer está inacessível ({}). O daemon openrazer-daemon está em execução?
+Aplicado: {}
+Clique ou desenhe um retângulo para escolher LED (Shift: adicionar). A cor escolhida aplica-se à seleção.
+Arraste um dispositivo para o colocar onde quiser (o fundo também se move).
+Os efeitos e as cores só são enviados aos dispositivos quando clica em GUARDAR.
+{} LED selecionado(s)
+Existe apenas uma camada Estática: contém as cores pintadas LED a LED.
+Início e fim: ainda não ativos (o efeito reproduz-se continuamente).
+Guardado. O Visualizer está em execução: aplica-se quando parar.
+Os dispositivos suportados funcionarão como um ecrã reativo ao áudio ao reproduzir música ou outros conteúdos multimédia.
+Ainda não disponível: o Visualizer segue todo o som do computador.
+Visualizer em execução: os dispositivos seguem o som.
+O Visualizer precisa de «parec» (pacote pulseaudio-utils) para ler o som.
+Certifique-se de que o dispositivo está no modo HyperSpeed (2,4 G)
+Certifique-se de que o dispositivo não está ligado por USB
+Retire o dongle do dispositivo se estiver ligado ao sistema.
+Mantenha premida qualquer tecla no dispositivo para que seja detetável.
+Emparelha dois dispositivos compatíveis com um único Razer HyperPolling Wireless Dongle e mantém o teu posto de jogo limpo e sem cabos.
+Pesquisa em curso (cerca de 10 s)… Os dispositivos já emparelhados desligam-se por um instante.
+Certifique-se de que estas condições são cumpridas durante o emparelhamento:
+Nenhum dispositivo encontrado. Verifique as condições acima e tente novamente (teclado: modo 2,4 G e mantenha uma tecla premida durante a pesquisa).
+Mostra o título da faixa e o nome do artista da música ou do conteúdo multimédia em reprodução.
+Mostra formas de onda reativas ao áudio ao reproduzir música ou conteúdo multimédia.
+Dica: use um tamanho de letra mais pequeno ou altere o tipo de letra para mostrar mais texto.
+Perfil profundo, centrado nos graves, com uma resposta semelhante à de um subwoofer. Concebido para reforçar a presença dos graves através de sensações físicas.
+A voz raramente aciona a háptica (incluindo o chat do jogo).
+Perfil equilibrado com imersão. Otimizado para uma resposta suave em cenas ligeiras e respostas fortes em eventos de alta intensidade.
+A voz pode acionar ligeiramente a háptica (incluindo o chat do jogo).
+Perfil reativo que otimiza a imersão e a perceção espacial. Os eventos cheios de ação parecerão mais vivos e presentes.
+A voz pode acionar frequentemente a háptica (incluindo o chat do jogo).
+A apagar o idioma anterior (cerca de 10 segundos)…
+Aguarde enquanto o ecrã do seu dispositivo é atualizado.
+Deixe o dispositivo ligado e o Lumen Control em execução durante a atualização.
+Um clique na roda percorre os modos ativos. Só com o volume, silencia o som.
+Alternar entre fontes de áudio: 2,4 GHz > Bluetooth > Fontes mistas.
+Ativar ou desativar o modo Gaming Bluetooth (áudio de baixa latência).
+A escolha é guardada na aplicação. O envio desta função para o headset ainda não é suportado: o headset mantém a sua função atual.
+As caixas escolhidas (as caixas vazias ficam vazias) e o intervalo são enviados para o headset. O Synapse não envia nada ao headset para a unidade e os formatos: ficam guardados aqui.
+INFORMAÇÕES DO SISTEMA  (clique num dado para o adicionar ao primeiro lugar livre)
+Importar as pré-visualizações a partir de uma captura do Synapse…
+Nenhuma miniatura reconhecida: faça uma captura de toda a janela do Synapse, sem zoom.
+O daemon interceta os teclados/ratos cujo nome contém uma destas palavras (separadas por vírgulas):
+Atualização em curso (a palavra-passe será pedida, alguns minutos)…
+O OpenRazer não está instalado. Sem ele, a iluminação, o DPI e a bateria não estão disponíveis.
+Instalação automática disponível apenas com apt (Ubuntu/Debian). Caso contrário, siga as instruções em openrazer.github.io.
+● Daemon ativo — janela: {} — perfis ativos: {} — {} periférico(s) intercetado(s)
+○ Daemon de remapeamento parado — execute «lumen-remap» num terminal (ou ative-o no arranque). As definições são guardadas na mesma.
+{} atribuição(ões) de tecla que usam esta macro serão eliminadas.
+{} evento(s)
+Eliminar a macro «{}»?{}
+Nenhuma janela detetada (veja as ferramentas necessárias no README).
+Esquerda
+Direita
+Base do headset
+Acessório
+Camada
+Cima
+Baixo
+Espectro (arco-íris)
+Estrelas
+Graves (pulsação)
+Volume (cor escolhida)
+Ciclo de espectro
+Contador de áudio
+Influência do ambiente
+Animação
+Imagem
+Pressão (manter)
+Dinâmico
+Porta de voz
+Cancelamento de ruído do microfone
+Normalização do volume
+Escolher uma cor
+Nome da cópia:
+Perfis de jogo
+A iniciar…
+Pad Tartarus
+Primeiro ensina esta tecla do pad à aplicação.
+Mixer de volume
+Mais chat
+Mais jogo
+Renomear o perfil
+Renomear a camada
+Parar o efeito
+(bloqueado)
+Procurar dispositivos
+Pessoal (do Synapse)
+Posição da imagem
+Tipo de letra
+{} caractere(s)
+Bateria do portátil
+Botão de controlo
+Formato da hora
+Escolher uma animação
+O teu texto…
+Captura do Synapse
+Número da primeira miniatura
+Emoji: enviado para o headset.
+Emoji animado: envio para o headset (cerca de 2 minutos, não toques na caixa)…
+Emoji: envio para o headset (cerca de dez segundos)…
+Ajusta o volume da saída de áudio predefinida do sistema (não apenas as colunas).
+Nenhuma ferramenta de áudio encontrada (wpctl ou pactl): não é possível ajustar o volume aqui.
+Nenhum dispositivo sincronizado (ou tapete ilegível). Usa o utilitário de sincronização.
+estado desconhecido
+Perfis de iluminação:
+Deteção da janela ativa: {}
+Concluído.
+A aplicar o idioma…
+A preparar o ecrã…
+Não toques no headset durante o envio (cerca de 5 minutos).
+Nome da macro:
+Duração (ms):
+Tecla de destino inválida.
+Cria primeiro uma macro (separador Macro).
+{} evento
+A atualização falhou ou foi cancelada.
+Versão instalada: <b>{}</b>  —  atualizada
+Versão instalada: <b>{}</b>
+Nível de DPI {} ativado.
+Frequência: {} Hz.
+Brilho: {} %.
+Limite guardado no tapete: {} % (ativado).
+Limite guardado no tapete: {} % (desativado).
+Os efeitos rápidos são predefinições que podem ser guardadas no perfil de um dispositivo. Os efeitos de iluminação do headset são guardados na aplicação, mas ainda não são enviados para o headset.
+A dessincronizar {}…
+Não foi possível ler os dispositivos: {}
+{} pré-visualização(ões) guardada(s) em {}.
+Sincronizado com <b>{}</b>
+Novo perfil de iluminação «{}»
+Eliminar «{}» (iluminação e perfil do dispositivo)?
+{} dessincronizado.
+{} continua emparelhado.
+{}: enviado, mas o headset não confirmou.
+Janela detetada: {}
+Título: {}
+Nenhuma janela detetada. No GNOME Wayland, instala a extensão «Window Calls»; no X11, o pacote x11-utils (xprop).
+Combinação de teclas
+Prime a tecla ou o botão do rato…
+Gravação em curso: escreve a tua sequência nesta janela,
+depois clica em «Terminar».
+Perfil Global: sempre ativo; os perfis de aplicação juntam-se por cima e prevalecem em caso de conflito.
+Este perfil ativa-se quando a janela em primeiro plano corresponde. Um perfil sem aplicação nem título nunca se ativa.
+Uma macro associa-se a uma tecla ou a um botão do rato a partir da página de um dispositivo (clica na tecla → «Executar uma macro»). A gravação capta as teclas escritas na janela de gravação.
+No Synapse, abre a janela «Personalizar {}» e tira uma captura de ecrã dessa janela (as miniaturas têm de estar inteiras). Se a lista se desloca, tira uma segunda captura depois de a deslocar.
+Depois escolhe o ficheiro.
+{} miniaturas reconhecidas. Qual é o número da primeira (em cima à esquerda) nesta captura? (1 se a lista estiver no topo)
+O OpenRazer é um projeto comunitário e livre (GPLv2) que não é afiliado à Razer Inc.
+• Luca Weiss (z3ntu) — responsável do projeto
+• Terry Cain — criador do daemon e dos controladores originais
+• A equipa do OpenRazer e todos os colaboradores e testadores.
+A lista completa de colaboradores encontra-se no GitHub.
+O OpenRazer está instalado / atualizado. Volta a iniciar sessão ou reinicia se for a primeira instalação.
+Colocar o ecrã do headset {}?
+O envio demora cerca de 5 minutos. Não desligues nem apagues o headset durante este tempo.
+em francês
+em inglês (original)
+em chinês
+O teu rato tem três botões laterais. Se um botão não corresponder ao desenho certo, clica em «Detetar» e depois prime cada botão, da frente para trás. Um botão que não reage à deteção não envia nenhum evento (p. ex. a embraiagem de sensibilidade, gerida pelo rato): não pode ser remapeado aqui.
+A enviar o idioma: {} %
+Sincronização automática fácil
+Perfil de áudio para háptico
+Instalar Razer Chroma
+em suspensão
+ativo
+desconhecido
+desconhecida
+dado antigo
+visto {}
+lido {}
+há {} {}
+hora
+horas
+minuto
+minutos
+segundo
+segundos
+dia
+dias
+semana
+semanas
+Versão instalada: <b>{}</b>{}
+—  atualizado
+—  versão disponível: <b>{}</b>

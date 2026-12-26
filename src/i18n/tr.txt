@@ -1,0 +1,635 @@
+Makro
+Makrolar
+İlişkili oyunlar
+Algılanan cihazlar
+Çevre birimleri
+Ayarlar
+Katkıda bulunanlar
+Dil
+Özelleştir
+Performans
+Aydınlatma
+Güç
+Ses
+İyileştirme
+Mikrofon
+Haptik
+OLED ekran
+Ekolayzır
+Efektler
+Stüdyo
+Standart
+Profil
+Yeni profil…
+Profili çoğalt…
+Profili sil
+Uygulama profillerini yönet…
+Bir programla ilişkilendir…
+Aydınlatma profili
+Yok (aydınlatmayı değiştirme)
+Profil adı:
+Bu ad zaten var.
+Uygulama profilleri
+Bu profili kullan
+Bu uygulama için profil oluştur
+Uygulama
+Program
+Uygulama ara…
+Kaydet
+İptal
+Uygula
+Sil
+Yeniden adlandır
+Çoğalt
+Sıfırla
+Yenile
+Başlat
+Durdur
+Kapat
+Çık
+Lumen Control'ü aç
+Ekle
+Temizle
+Düzenle
+Bitir
+Duraklat
+Klavye
+Fare
+Tuş takımı
+Fare altlığı
+Kulaklık
+Hoparlörler
+Pil
+Parlaklık
+Ses düzeyi
+Sol tık
+Sağ tık
+Tekerlek tıklaması
+Yukarı kaydır
+Aşağı kaydır
+Sonraki profil
+Oyun modu
+Oyun modu etkinken:
+Windows tuşunu devre dışı bırak
+Menü tuşunu devre dışı bırak
+Alt + Tab'ı devre dışı bırak
+Alt + F4'ü devre dışı bırak
+Varsayılan değerler
+Hassasiyet (DPI)
+Sorgulama hızı
+Şarj oluyor
+Pilde
+Mikrofon
+Ses ekolayzırı
+Ekran koruyucu
+OLED ekran dili
+Eşitleme
+Cihaz algılanmadı
+Yan düğmeler
+Orijinal tuş
+Yeni makro
+Efekt
+Renk
+Yön
+Mod
+Hız
+Süre
+Sabit
+Nefes
+Renk döngüsü
+Dalga
+Dairesel
+Ateş
+Tepkisel
+Dalgalanma
+Gelgit
+Rastgele
+Kırmızı
+Yeşil
+Mavi
+Kapalı
+Sıcak
+Soğuk
+Yavaş
+Hızlı
+Düşük
+Yüksek
+Efekt katmanları
+Efekt ekle
+Seçim
+Kalem
+Doldur
+Taşı
+Silgi
+Tümünü seç
+Seçim yok
+Tümünü kapat
+Geri al (Ctrl+Z)
+Yinele (Ctrl+Y)
+Sığdır
+Özellikler
+Önizleme
+Görselleştirme
+Arka plan
+Tepkisel arka plan
+Sönümleme
+Ölçek
+Desenler
+Cihazlar
+İlgili cihazları seç.
+Katman yok
+Her şeyi seçilen renkle doldur
+Uygulama dili
+Sistem dilini izle
+Sistem dili:
+Sistem dili mevcut değilse Fransızca kullanılır.
+Genel
+Düğme listesini göster
+(yok)
+Ayarla
+Yan düğmeleri algıla
+Tüm tuşları öğren
+Öğrenmeyi unut
+Bu aydınlatmayı tüm cihazlara uygula
+Pil seviyesi kullanılamıyor.
+Eşitleme yardımcı programını aç
+Yoklama sıklığı:
+Visualizer durduruldu.
+Visualizer çalışıyor…
+En az bir cihaz seç.
+Kulaklığa gönder
+Sesten dokunsal geri bildirime (bu cihaz)
+Bir dil seçin
+Ekran kapalıyken
+Şu süre işlem yapılmazsa (dakika)
+OpenRazer hiçbir Razer cihazı algılamadı.
+Ayarlar: yakalanan aygıtlar, OpenRazer
+● Yeniden eşleme etkin — devre dışı bırak
+İstediğin pencereye tıkla…
+Açık başka bir program (3 sn)…
+Bir programla ilişkilendir
+Algılamayı sına (3 sn)
+GNOME algılama uzantısını yükle
+Yüklü uygulamalar
+Etkinleştirilen profil
+Sınıf / app_id şunu içerir
+Pencere başlığı şunu içerir
+Başka bir pencereye geç…
+Pad tuşlarını öğrenme
+Yan düğmelerin algılanması
+Efekti yeniden etkinleştir
+Profiller ve düzen
+Henüz kullanılamıyor
+Hızlı seçimler  ▾
+Seçili katmanı sil
+Cihazlara göndermeyi durdur
+Katmanı sıfırla
+Otomatik (otomatik kazanç)
+Seçili uygulamalar için etkinleştir
+Birden çok cihaz için eşitleme
+Uyumlu cihazını seç:
+✔ Eşitlendi
+Başarısız:
+Eşleşti:
+Ses sayacını özelleştir
+Varsayılan değerlere sıfırla
+Bannerı özelleştir
+Üst
+Bir emoji seç
+Ara
+Eşleşen emoji yok.
+Şunu temel alarak özelleştir
+Ana ekran güncellemesi
+Güncelleme sürüyor...
+İptal ediliyor...
+Ses ekolayzırını değiştir
+Sistem bilgilerini özelleştir
+Bir görsel seç
+Bu görsel okunamıyor.
+OpenRazer sitesi
+Tüm katkıda bulunanları gör (GitHub)
+OpenRazer'ı yükle
+OpenRazer'ı güncelle
+Atanmış tuş yok.
+Yakala
+Tuşa bas
+Tuş ataması
+Kaynak tuş / düğme
+Eylem
+Tuş artık hiçbir şey yapmayacak.
+Ayrıntı
+Atamayı kaldır
+Tuş ekle
+Tür
+Tuş
+Makro kaydı
+Pencereyi algıla (3 sn)
+Başlatma modu
+Bu uygulamada henüz kullanılamıyor.
+Sol tık (kilitli)
+Sola kaydırmayı tekrarla
+Hassasiyet debriyajı
+Fare düğmesi 5
+Fare düğmesi 4
+Sağa kaydırmayı tekrarla
+Kaydırma modunu değiştir
+Hassasiyet seviyeleri arasında geç
+Eşitlemeyi kaldır
+Pil durumu optimize edici
+Hassasiyet (%)
+Ses özellikleri
+Ses normalleştirme
+Bas güçlendirme
+Ses netliği
+Ses iyileştirme
+Mikrofon testi
+Mikrofon iyileştirme
+Mikrofon ekolayzırı
+Mikrofon izleme (yerel efekt)
+Dokunsal yoğunluk
+Entegre Razer Sensa HD ile içerik
+Oyunlar için dokunsal profiller
+Ana ekran görünümü
+OLED ekran parlaklığı
+Ana ekran görüntüleme süresi
+OLED ekran parlaklığını azalt
+Ekran zaman aşımı seçenekleri
+Aydınlatmayı kapat
+Kablosuz enerji tasarrufu
+Hızlı erişim modları
+Ana ekran
+Enerji tasarrufu
+Önceki parça
+Pad
+Padin öğrenilen tuşları unutulsun mu?
+Aydınlatma efektleri
+Global profili silinemez.
+Sağa
+Sola
+Kulaklık ayarlarını bu profilden kaldır
+(Ekran koruyucu yok)
+Stereo
+Özel
+Oyun/sohbet dengesi
+Sistem ses ayarlarını aç
+Yüksek
+Ekran dili
+Gelişmiş efektler
+Linux'ta henüz kullanılamıyor.
+İlişkili oyunlar — uygulama başına profiller
+Algılama
+Listeden bir program seç.
+Tekerlek tıklaması
+Padin bu tuşuna bas…
+Farenin bu düğmesine bas…
+Önceki
+Rastgele nefes
+Spektrum (frekanslara göre renk)
+Yoğunluk
+Üzerinden geçtiğin her LED'i renklendirir.
+Aynı renkteki LED bölgesini değiştirir.
+Üzerinden geçtiğin her LED'i söndürür.
+Gönderim durduruldu.
+Kaydedildi ve cihazlara uygulandı.
+Yeni profil
+Profili çoğalt
+Profili yeniden adlandır…
+Cihazları otomatik düzenle
+Hiçbir cihaz algılanmadı.
+Global profili yeniden adlandırılamaz.
+En az bir profil tutulmalı.
+Ad boş veya zaten kullanılıyor.
+Dışa doğru / soldan sağa
+İçe doğru / sağdan sola
+Başlangıç
+Rastgele anlarda
+Basılan her tuşta
+Sonra
+Devre dışı
+Varsayılan oynatma aygıtı
+Bir kez
+Tuş basılı tutulduğu sürece tekrarla
+Açık / kapalı arasında geç
+uyanık
+bağlı
+bağlantısı kesik
+belirtilmemiş
+alıcı üzerinden
+az önce
+Cihazı HyperSpeed donanım anahtarına yaklaştır
+Eşitlemeyi kaldır
+Cihazı aç ve donanım anahtarına yaklaştır.
+Medya bilgileri
+Yazı tipi boyutu
+Kaydırma yönü
+Üst orta
+Kontrollü
+Dengeli
+Sesten dokunsala: özel profil
+Kaydet ve kapat
+Kulaklık durumu
+Sistem bilgileri
+Banner
+CPU %
+CPU sıcaklığı
+GPU %
+GPU sıcaklığı
+Bellek
+Kulaklık bataryası
+Giriş kaynağı
+Mikrofon yerel efekti
+Sohbet dengesi
+Aydınlatma parlaklığı
+Mikrofon izlemeyi aç/kapat
+Varsayılan
+↻  Saat yönünde
+↺  Saat yönünün tersine
+Sesi kapat/aç
+Hızlı erişim modları
+Basılı tut (2 sn)
+Basılı tut (5 sn)
+Eşitleme modunu etkinleştir.
+Slaytlar arası aralık (sn)
+Sıcaklık gösterimi
+Tarih biçimi
+Emoji
+Önizlemeleri içe aktar
+Özgün bir kulaklık modeli seç.
+Yakalanan aygıtlar
+Medya tuşu
+Tüm düğmeler
+Atanmış
+Basma + bırakma
+Bırakma
+Devre dışı
+Bir tuşa yeniden eşle
+Makro çalıştır
+Tuşu devre dışı bırak
+● Kaydet
+Önce bir makro oluştur veya seç.
+Tekerlek eğimi henüz Linux'ta atanamıyor.
+Tekerlek dönüşü henüz farede atanamıyor.
+"Sonraki profil" farenin kendisi tarafından yönetilir.
+"Kaydırma modunu değiştir" farenin kendisi tarafından yönetilir.
+"Hassasiyet seviyeleri arasında geçiş" farenin kendisi tarafından yönetilir.
+Yeniden programlamak için bir tuşa tıklayın; yeşil çerçeve = atanmış.
+Yeniden programlamak için pedin bir tuşuna tıklayın (ilk seferde uygulamanın öğrenmesi için fiziksel tuşa basın); yeşil çerçeve = atanmış.
+Yeniden programlamak için bir düğmeye tıklayın. Tekerlek, eğim, DPI ve profil farenin kendisi tarafından yönetilir.
+Fare altlığı aydınlatması henüz kullanılamıyor.
+Birden fazla cihaz için HyperSpeed senkronizasyonu
+<b>{}</b> ile senkronize — {} — pil: {}
+Ayak sesleri veya fısıltılar gibi küçük sesleri güçlendirir.
+Cihazınızın düşük frekanslı seslerini iyileştirir.
+Konuşmaların net ve anlaşılır olması için ses kalitesini artırır.
+Not: bas seviyesi düşer.
+Ses iyileştirmesi uygulamada kaydedildi (henüz kulaklığa gönderilmedi).
+Ses seviyesi normalleştirme, ani yüksek sesleri azaltıp kısık sesleri yükselterek sabit bir çıkış seviyesi sağlar.
+Ses netliği, mikrofonunuzun ses aralığını ayırır ve seviyesini artırır.
+Mikrofon aktif gürültü engelleme, ortam gürültüsünü gidermek ve kristal netliğinde iletişim için ayrı bir mikrofon kullanır.
+Mikrofon giriş eşiğini ayarlayın. Daha düşük bir eşik daha fazla sesin kaydedilmesini sağlar.
+Henüz desteklenmiyor: mikrofonu test etmek için sistemin ses ayarlarını kullanın.
+Mikrofon: ses ve sessize alma sisteme uygulandı; diğerleri uygulamada kaydedildi (henüz kulaklığa gönderilmedi).
+Dokunsal profil uygulamada kaydedildi (henüz kulaklığa gönderilmedi).
+Aydınlatma uygulamada kaydedildi (henüz kulaklığa gönderilmedi).
+Ses modu uygulamada kaydedildi (henüz kulaklığa gönderilmedi).
+Oyun/sohbet dengesi uygulamada kaydedildi (henüz kulaklığa gönderilmedi).
+Kulaklık düğmesi: kaydedildi (henüz kulaklığa gönderilmedi).
+Hypershift katmanını kullanmak için bu tuşu basılı tutun. Yalnızca katmanda en az bir atama varsa yakalanır.
+Yanlışlıkla tıklama kaybetmemek için sol tık değiştirilemez.
+Bir programa bağlı bir profil oluşturun: o programı kullandığınızda otomatik olarak etkinleşir.
+"{}" profili silinsin mi?
+Cihazı senkronize etmek için birden fazla cihaz senkronizasyon yardımcı programını kullanın.
+Belirlenen yüzdeye ulaşıldığında fare altlığı cihazı şarj etmeyi durdurur.
+Şu anda alıcıya eşleştirilmiş cihaz yok.
+Aydınlatma bilgisayarın sesini (ses düzeyi ve frekanslar) takip eder.
+Razer Kraken V4 Pro — aydınlatma henüz kullanılamıyor
+Visualizer'ın bilgisayarın sesini okuması için "parec" (pulseaudio-utils paketi) gerekir.
+Bir ses ön ayarı seçin veya zevkinize göre özelleştirin.
+Oyun listenin başında olduğunda favori ses ekolayzırınız otomatik yüklenir. Uygulama başına profiller "İlişkili oyunlar" sekmesinde ayarlanır.
+Mikrofon ses ayarlarını test etmek için etkinleştirin
+Mikrofonunuzu hiçbir yükseltme olmadan doğrudan kulaklıktan dinleyin.
+Bu seçenek etkinken mikrofon açık kalır ve cihaz kablosuz güç tasarrufu moduna geçmez.
+Cihazın dokunsal geri bildirim yoğunluğunu ayarlamanızı sağlar.
+Sensa HD dokunsal modülüyle dokunsal deneyiminizi daha da özelleştirmek için Razer Chroma uygulamasını yükleyin.
+Razer Sensa HD Haptics'in sesi dokunsal geri bildirime nasıl dönüştüreceğini ön ayarlarla veya özel ayarlarla seçin.
+Oyun öndeyken favori sesten dokunsala profiliniz otomatik yüklenir. Uygulama başına profiller "İlişkili oyunlar" sekmesinde ayarlanır.
+Bir süre hareketsizlikten sonra görünen ana ekranı özelleştirin. Kişisel görseller ve animasyonlar henüz desteklenmiyor: yalnızca özgün şablonlar sunuluyor.
+Bu özellik OLED ekranın tamamına uygulanır.
+OLED ekran dilinin güncellenmesi 5 dakikaya kadar sürebilir. Cihazın bağlı olduğundan emin olun ve bu sürede kulaklığa dokunmayın.
+Ana ekranın görünmesinden önceki gecikmeyi (saniye) özelleştirin.
+Hareketsizlikten (dakika) sonra OLED ekranın parlaklığını azaltın.
+OLED ekran karardığında görünecek ekran koruyucuyu ayarlayın.
+Dil gönderildi. Ekran hâlâ eski dili gösteriyorsa kulaklığı kapatıp tekrar açın.
+Başarısız: {}. Göndermeyi tekrar deneyin (veya özgün İngilizceye dönün).
+Pille çalışırken hareketsizlikten (dakika) sonra cihaz kapanır.
+{}: kulaklığa gönderildi.
+Emoji zaten gönderiliyor, birkaç saniye bekleyin.
+Emoji: başarısız: {}
+Kulaklık ayarları "{}" profilinden kaldırıldı.
+"{}" kullanılamıyor: python-evdev eksik ({}). Yükleyin (python3-evdev paketi) ve uygulamayı yeniden başlatın.
+Alt + Tab ve Alt + F4 henüz kullanılamıyor.
+Ped normal tuşlar gönderir: uygulamanın hangi konumun hangi tuş olduğunu bilmesi gerekir. Bir konuma tıklayarak öğretin veya hepsini birden öğretin.
+Tekerlek (kaydırma ve tıklama) sağ panelden ayarlanır; bu eylemlerin öğrenilmesi gerekmez.
+Yeniden eşleme kullanılamıyor: python-evdev eksik ({}). Yükleyin ve uygulamayı yeniden başlatın.
+Fare altlığı aydınlatması bu uygulamada henüz kullanılamıyor.
+Ayar kullanılamıyor: {}
+Başarısız: {}
+Parça başlığı gönderilemedi: {}
+Ses sayacı seçenekleriyle (medya bilgisi, konum, görselleştirici, stil) kulaklığa gönderildi.
+Aydınlatma kaydedilemiyor: {}
+OpenRazer bu cihaz için aydınlatma ayarı sunmuyor.
+Sistem bilgisi gönderilemedi: {}
+fare altlığı (yalnızca "Sabit" ve "Kapalı" kullanılabilir)
+Bu programın bilinen bir pencere sınıfı yok: profilin etkinleşmesi için "İlişkili oyunlar" sekmesinde girin.
+Her cihazın atamaları, bu profil seçiliyken kendi sekmesinde ayarlanır: program öndeyken otomatik etkinleşir.
+Pencere algılanmadı (gerekli araçlar için README'ye bakın: GNOME Wayland'de "Window Calls" uzantısı gerekir).
+Bir program seçin: öndeyken profil otomatik etkinleşir.
+— kullanılabilir yöntem yok: yalnızca Global profil uygulanır.
+(algılama uzantısı gerekir: "Window Calls" veya Lumen Control'ün uzantısı)
+İstenen konuma karşılık gelen pedin fiziksel tuşuna basın. Yeniden eşleme servisi öğrenme sırasında durur, sonra yeniden başlar.
+İstenen fiziksel düğmeye basın (farenin önünden arkasına doğru). Yeniden eşleme servisi algılama sırasında durur, sonra yeniden başlar.
+{} zaten "{}" tarafından kullanılıyor. Başka bir düğmeye basın.
+Okunabilir fare yok: "input" grubunda olduğunuzdan emin olun (kurulumdan sonra oturumu kapatıp açın).
+OpenRazer'a erişilemiyor ({}). openrazer-daemon servisi çalışıyor mu?
+Uygulandı: {}
+LED'leri seçmek için tıklayın veya dikdörtgen çizin (Shift: ekle). Seçilen renk seçime uygulanır.
+Cihazı istediğiniz yere sürükleyin (arka plan da birlikte hareket eder).
+Efektler ve renkler cihazlara yalnızca "KAYDET"e tıkladığınızda gönderilir.
+{} LED seçili
+Tek bir sabit katman vardır: LED LED boyadığınız renkleri tutar.
+Başlangıç ve bitiş: henüz etkin değil (efekt sürekli oynar).
+Kaydedildi. Visualizer çalışıyor: durdurulduğunda uygulanacak.
+Desteklenen cihazlar, müzik veya başka medya oynatırken sese duyarlı bir ekran gibi çalışır.
+Henüz kullanılamıyor: Visualizer bilgisayarın tüm sesini takip eder.
+Visualizer çalışıyor: cihazlar sesi takip ediyor.
+Visualizer'ın sesi okuması için "parec" (pulseaudio-utils paketi) gerekir.
+Cihazın HyperSpeed modunda (2,4 G) olduğundan emin olun
+Cihazın USB ile bağlı olmadığından emin olun
+Sisteme bağlıysa dongle'ı cihazdan çıkarın.
+Algılanabilmesi için cihazın herhangi bir tuşunu basılı tutun.
+Uyumlu iki cihazı tek bir Razer HyperPolling Wireless Dongle ile eşleştirerek oyun alanınızı derli toplu ve kablosuz tutun.
+Aranıyor (yaklaşık 10 sn)… Zaten eşleşmiş cihazlar kısa süre bağlantıyı kaybeder.
+Eşleştirirken şu koşulların sağlandığından emin olun:
+Cihaz bulunamadı. Yukarıdaki koşulları kontrol edip tekrar deneyin (klavye: 2,4 G moduna alın ve arama sırasında bir tuşu basılı tutun).
+Çalan müziğin veya medyanın parça başlığını ve sanatçı adını gösterir.
+Müzik veya medya çalarken sese tepki veren dalga biçimlerini gösterir.
+İpucu: daha fazla metin göstermek için daha küçük bir yazı boyutu kullanın veya yazı tipini değiştirin.
+Subwoofer benzeri bir tepkiye sahip, derin bas odaklı profil. Fiziksel hissiyatla bas varlığını artırmak için tasarlandı.
+Ses nadiren dokunsal geri bildirimi tetikler (oyun sohbeti dahil).
+Sürükleyici ve dengeli profil. Sakin sahnelerde yumuşak, yoğun olaylarda güçlü tepki verecek şekilde optimize edildi.
+Ses dokunsal geri bildirimi hafifçe tetikleyebilir (oyun sohbeti dahil).
+Sürükleyiciliği ve mekânsal farkındalığı optimize eden duyarlı profil. Aksiyon dolu olaylar daha canlı ve gerçek hissettirir.
+Ses dokunsal geri bildirimi sık sık tetikleyebilir (oyun sohbeti dahil).
+Önceki dil siliniyor (yaklaşık 10 saniye)…
+Cihazınızın ekranı güncellenirken lütfen bekleyin.
+Güncelleme sırasında cihazı bağlı ve Lumen Control'ü açık tutun.
+Tekerleğe tıklamak etkin modlar arasında geçiş yapar. Yalnızca ses düzeyi etkinse sessize alır.
+Ses kaynağı değiştirme: 2,4 GHz > Bluetooth > Karışık kaynaklar.
+Bluetooth oyun modunu (düşük gecikmeli ses) etkinleştirin veya devre dışı bırakın.
+Seçim uygulamada kaydedilir. Bu işlevin kulaklığa gönderilmesi henüz desteklenmiyor: kulaklık mevcut işlevini korur.
+Seçilen hücreler (boş hücreler boş kalır) ve aralık kulaklığa gönderilir. Synapse birimleri ve biçimleri kulaklığa göndermez: burada saklanırlar.
+SİSTEM BİLGİSİ  (ilk boş yere eklemek için bir veriye tıklayın)
+Synapse ekran görüntüsünden önizlemeyi içe aktar…
+Küçük resimler tanınmadı: Synapse penceresinin tamamını yakınlaştırmadan yakalayın.
+Servis, adında şu kelimelerden biri (virgülle ayrılmış) geçen klavye/fareleri yakalar:
+Güncelleniyor (parola istenir, birkaç dakika)…
+OpenRazer yüklü değil. Olmadan aydınlatma, DPI ve pil kullanılamaz.
+Otomatik kurulum yalnızca apt (Ubuntu/Debian) ile mümkündür. Aksi halde openrazer.github.io adresindeki talimatları izleyin.
+● Servis etkin — pencere: {} — etkin profiller: {} — yakalanan {} cihaz
+○ Yeniden eşleme servisi durdu — bir terminalde "lumen-remap" çalıştırın (veya açılışta etkinleştirin). Ayarlar yine de kaydedilir.
+Bu makroyu kullanan {} tuş ataması silinecek.
+{} olay
+"{}" makrosu silinsin mi?{}
+Pencere algılanmadı (gerekli araçlar için README'ye bakın).
+Sol
+Sağ
+Kulaklık tabanı
+Aksesuar
+Katman
+Yukarı
+Aşağı
+Spektrum (gökkuşağı)
+Yıldızlar
+Bas (nabız)
+Ses (seçilen renk)
+Spektrum döngüsü
+Ses sayacı
+Ortam etkisi
+Animasyon
+Görsel
+Basma (basılı tut)
+Dinamik
+Ses kapısı
+Mikrofon gürültü engelleme
+Ses normalleştirme
+Renk seç
+Kopyanın adı:
+Oyun profilleri
+Başlatılıyor…
+Tartarus tuş takımı
+Önce uygulamaya bu tuş takımı tuşunu öğret.
+Ses karıştırıcı
+Daha fazla sohbet
+Daha fazla oyun
+Profili yeniden adlandır
+Katmanı yeniden adlandır
+Efekti durdur
+(kilitli)
+Cihaz ara
+Kişisel (Synapse'ten)
+Görsel konumu
+Yazı tipi
+{} karakter
+Dizüstü bilgisayar pili
+Kontrol düğmesi
+Saat biçimi
+Bir animasyon seç
+Metnin…
+Synapse ekran görüntüsü
+İlk küçük resmin numarası
+Emoji: kulaklığa gönderildi.
+Animasyonlu emoji: kulaklığa gönderiliyor (yaklaşık 2 dakika, kutuya dokunma)…
+Emoji: kulaklığa gönderiliyor (yaklaşık on saniye)…
+Sistemin varsayılan ses çıkışının sesini ayarlar (yalnızca hoparlörlerin değil).
+Ses aracı bulunamadı (wpctl veya pactl): burada ses ayarlanamıyor.
+Senkronize edilmiş cihaz yok (veya mouse pad okunamıyor). Senkronizasyon aracını kullan.
+durum bilinmiyor
+Aydınlatma profilleri:
+Etkin pencere algılama: {}
+Bitti.
+Dil uygulanıyor…
+Ekran hazırlanıyor…
+Gönderim sırasında kulaklığa dokunma (yaklaşık 5 dakika).
+Makro adı:
+Süre (ms):
+Geçersiz hedef tuş.
+Önce bir makro oluştur (Makro sekmesi).
+{} olay
+Güncelleme başarısız oldu veya iptal edildi.
+Yüklü sürüm: <b>{}</b>  —  güncel
+Yüklü sürüm: <b>{}</b>
+DPI kademesi {} etkinleştirildi.
+Frekans: {} Hz.
+Parlaklık: {} %.
+Mouse pad'e kaydedilen sınır: {} % (etkin).
+Mouse pad'e kaydedilen sınır: {} % (devre dışı).
+Hızlı efektler, bir cihazın profiline kaydedilebilen ön ayarlardır. Kulaklığın aydınlatma efektleri uygulamaya kaydedilir ancak henüz kulaklığa gönderilmez.
+{} eşleştirmesi kaldırılıyor…
+Cihazlar okunamıyor: {}
+{} önizleme {} içine kaydedildi.
+<b>{}</b> ile eşitlendi
+Yeni aydınlatma profili "{}"
+"{}" silinsin mi (aydınlatma ve cihaz profili)?
+{} eşitlemesi kaldırıldı.
+{} hâlâ eşleşmiş durumda.
+{}: gönderildi, ancak kulaklık onaylamadı.
+Algılanan pencere: {}
+Başlık: {}
+Pencere algılanamadı. GNOME Wayland'de "Window Calls" uzantısını, X11'de x11-utils (xprop) paketini kur.
+Tuş kombinasyonu
+Tuşa veya fare düğmesine bas…
+Kayıt sürüyor: dizini bu pencereye yaz,
+sonra "Bitir"e tıkla.
+Genel profil: her zaman etkin; uygulama profilleri üstüne eklenir ve çakışmada onlar kazanır.
+Bu profil, ön plandaki pencere eşleştiğinde etkinleşir. Uygulaması ve başlığı olmayan bir profil asla etkinleşmez.
+Bir makro, bir cihazın sayfasından bir tuşa veya fare düğmesine bağlanır (tuşa tıkla → "Makro çalıştır"). Kayıt, kayıt penceresinde yazılan tuşları yakalar.
+Synapse'te "{} özelleştir" penceresini aç ve bu pencerenin ekran görüntüsünü al (küçük resimler tam görünmeli). Liste kayıyorsa, kaydırdıktan sonra ikinci bir görüntü al.
+Sonra dosyayı seç.
+{} küçük resim tanındı. Bu görüntüdeki ilkinin (sol üst) numarası nedir? (Liste en üstteyse 1)
+OpenRazer, Razer Inc. ile bağlantısı olmayan, özgür bir topluluk projesidir (GPLv2).
+• Luca Weiss (z3ntu) — proje sorumlusu
+• Terry Cain — arka plan hizmetinin ve ilk sürücülerin yaratıcısı
+• OpenRazer ekibi ile tüm katkıda bulunanlar ve test edenler.
+Katkıda bulunanların tam listesi GitHub'da.
+OpenRazer kurulu / güncel. İlk kurulumsa yeniden oturum aç veya yeniden başlat.
+Kulaklığın ekranı {} yapılsın mı?
+Gönderim yaklaşık 5 dakika sürer. Bu sırada kulaklığı çıkarma veya kapatma.
+Fransızca
+İngilizce (orijinal)
+Çince
+Farenin yanında üç düğme var. Bir düğme doğru çizimle eşleşmiyorsa "Algıla"ya tıkla, sonra düğmelere önden arkaya doğru sırayla bas. Algılamada tepki vermeyen düğme olay göndermez (ör. farenin kendi yönettiği hassasiyet debriyajı): burada yeniden atanamaz.
+Dil gönderiliyor: {} %
+Kolay otomatik eşitleme
+Ses-haptik profili
+Razer Chroma'yı yükle
+uyku modunda
+etkin
+bilinmiyor
+bilinmiyor
+eski veri
+son görülme {}
+okunma {}
+{} {} önce
+saat
+saat
+dakika
+dakika
+saniye
+saniye
+gün
+gün
+hafta
+hafta
+Yüklü sürüm: <b>{}</b>{}
+—  güncel
+—  mevcut sürüm: <b>{}</b>

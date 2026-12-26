@@ -1,0 +1,635 @@
+Makro
+Makrolar
+Bogʻlangan oʻyinlar
+Aniqlangan qurilmalar
+Tashqi qurilmalar
+Sozlamalar
+Minnatdorchilik
+Til
+Moslashtirish
+Unumdorlik
+Yoritish
+Quvvat
+Tovush
+Yaxshilash
+Mikrofon
+Haptik
+OLED displey
+Ekvalayzer
+Effektlar
+Studiya
+Standart
+Profil
+Yangi profil…
+Profilni nusxalash…
+Profilni oʻchirish
+Ilovalar uchun profillarni boshqarish…
+Dasturga bogʻlash…
+Yoritish profili
+Yoʻq (yoritishni oʻzgartirmaslik)
+Profil nomi:
+Bu nom allaqachon mavjud.
+Ilovalar uchun profillar
+Bu profildan foydalanish
+Bu ilova uchun profil yaratish
+Ilova
+Dastur
+Ilovani qidirish…
+Saqlash
+Bekor qilish
+Qoʻllash
+Oʻchirish
+Nomini oʻzgartirish
+Nusxalash
+Asliga qaytarish
+Yangilash
+Boshlash
+Toʻxtatish
+Oʻchirib qoʻyish
+Chiqish
+Lumen Control’ni ochish
+Qoʻshish
+Tozalash
+Oʻzgartirish
+Tugatish
+Pauza
+Klaviatura
+Sichqoncha
+Tugmalar bloki
+Sichqoncha gilamchasi
+Quloqchin
+Karnaylar
+Batareya
+Yorqinlik
+Ovoz balandligi
+Chap tugma bosish
+Oʻng tugma bosish
+Gʻildirak bosish
+Yuqoriga aylantirish
+Pastga aylantirish
+Keyingi profil
+Oʻyin rejimi
+Oʻyin rejimi yoqilganda:
+Windows tugmasini oʻchirish
+Menyu tugmasini oʻchirish
+Alt + Tab ni oʻchirish
+Alt + F4 ni oʻchirish
+Standart qiymatlar
+Sezgirlik (DPI)
+Soʻrov chastotasi
+Quvvatlanmoqda
+Batareyada
+Mikrofon
+Audio ekvalayzer
+Ekran saqlagich
+OLED displey tili
+Sinxronlash
+Qurilma topilmadi
+Yon tugmalar
+Asl tugma
+Yangi makro
+Effekt
+Rang
+Yoʻnalish
+Rejim
+Tezlik
+Davomiylik
+Statik
+Nafas olish
+Ranglar aylanishi
+Toʻlqin
+Aylana
+Olov
+Reaktiv
+Toʻlqinchalar
+Suv toshishi
+Tasodifiy
+Qizil
+Yashil
+Koʻk
+Oʻchiq
+Iliq
+Sovuq
+Sekin
+Tez
+Past
+Yuqori
+Effekt qatlamlari
+Effekt qoʻshish
+Tanlash
+Qalam
+Toʻldirish
+Koʻchirish
+Oʻchirgich
+Hammasini tanlash
+Tanlov yoʻq
+Hammasini oʻchirish
+Bekor qilish (Ctrl+Z)
+Qayta bajarish (Ctrl+Y)
+Moslash
+Xususiyatlar
+Oldindan koʻrish
+Vizualizatsiya
+Fon
+Reaktiv fon
+Soʻnish
+Masshtab
+Naqshlar
+Qurilmalar
+Tegishli qurilmalarni tanlang.
+Qatlam yoʻq
+Hammasini tanlangan rang bilan toʻldirish
+Ilova tili
+Tizim tiliga ergashish
+Tizim tili:
+Tizim tili mavjud boʻlmasa, fransuz tili ishlatiladi.
+Umumiy
+Tugmalar roʻyxatini koʻrsatish
+(yoʻq)
+Oʻrnatish
+Yon tugmalarni aniqlash
+Barcha tugmalarni oʻrganish
+Oʻrganilganini unutish
+Bu yoritishni barcha qurilmalarga qoʻllash
+Batareya darajasi mavjud emas.
+Sinxronlash vositasini ochish
+Soʻrov chastotasi:
+Visualizer toʻxtatildi.
+Visualizer ishlamoqda…
+Kamida bitta qurilmani tanlang.
+Garnituraga yuborish
+Audiodan tebranishga (bu qurilma)
+Tilni tanlang
+Ekran oʻchiq boʻlganda
+Harakatsiz boʻlsa (daqiqa)
+OpenRazer birorta Razer qurilmasini aniqlamadi.
+Sozlamalar: ushlab olingan qurilmalar, OpenRazer
+● Qayta moslash faol — oʻchirish
+Kerakli oynani bosing…
+Ochiq boshqa dastur (3 s)…
+Dastur bilan bogʻlash
+Aniqlashni sinash (3 s)
+GNOME aniqlash kengaytmasini oʻrnatish
+Oʻrnatilgan ilovalar
+Faollashtirilgan profil
+Sinf / app_id tarkibida
+Oyna sarlavhasi tarkibida
+Boshqa oynaga oʻting…
+Pad tugmalarini oʻrganish
+Yon tugmalarni aniqlash
+Effektni qayta yoqish
+Profillar va joylashuv
+Hozircha mavjud emas
+Tezkor tanlovlar  ▾
+Tanlangan qatlamni oʻchirish
+Qurilmalarga yuborishni toʻxtatish
+Qatlamni tiklash
+Avto (avtomatik kuchaytirish)
+Tanlangan ilovalar uchun yoqish
+Bir nechta qurilma uchun sinxronlash
+Mos qurilmangizni tanlang:
+✔ Sinxronlandi
+Muvaffaqiyatsiz:
+Juftlandi:
+Audio hisoblagichni moslashtirish
+Standart qiymatlarga tiklash
+Bannerni moslashtirish
+Yuqori
+Emoji tanlash
+Qidirish
+Mos emoji topilmadi.
+Quyidagi asosida moslashtirish
+Bosh ekran yangilanishi
+Yangilanmoqda...
+Bekor qilinmoqda...
+Ovoz ekvalayzerini oʻzgartirish
+Tizim maʼlumotlarini moslashtirish
+Rasm tanlash
+Bu rasmni oʻqib boʻlmadi.
+OpenRazer sayti
+Barcha hissa qoʻshuvchilarni koʻrish (GitHub)
+OpenRazer oʻrnatish
+OpenRazer yangilash
+Hech qanday tugma biriktirilmagan.
+Yozib olish
+Tugmani bosing
+Tugma biriktirish
+Asl tugma / tugmacha
+Amal
+Tugma endi hech narsa qilmaydi.
+Tafsilot
+Biriktirishni olib tashlash
+Tugma qoʻshish
+Turi
+Tugma
+Makros yozish
+Oynani aniqlash (3 s)
+Ishga tushirish rejimi
+Bu ilovada hozircha mavjud emas.
+Chap tugma (qulflangan)
+Chapga aylantirishni takrorlash
+Sezgirlik debriyaji
+Sichqoncha tugmasi 5
+Sichqoncha tugmasi 4
+Oʻngga aylantirishni takrorlash
+Aylantirish rejimini almashtirish
+Sezgirlik darajalarini almashtirib turish
+Sinxronlashni bekor qilish
+Batareya holati optimallashtiruvchisi
+Sezgirlik (%)
+Ovoz xususiyatlari
+Ovozni normallashtirish
+Bas kuchaytirish
+Ovoz ravshanligi
+Audioni yaxshilash
+Mikrofon sinovi
+Mikrofonni yaxshilash
+Mikrofon ekvalayzeri
+Mikrofon monitoringi (mahalliy effekt)
+Haptik kuch
+Oʻrnatilgan Razer Sensa HD bilan kontent
+Oʻyinlar uchun haptik profillar
+Bosh ekranni koʻrsatish
+OLED ekran yorqinligi
+Bosh ekranni koʻrsatish davomiyligi
+OLED ekran yorqinligini kamaytirish
+Ekran kutish vaqti variantlari
+Yoritishni oʻchirish
+Simsiz energiya tejash
+Tezkor kirish rejimlari
+Bosh ekran
+Energiya tejash
+Oldingi trek
+Pad
+Padning oʻrganilgan tugmalarini unutasizmi?
+Yoritish effektlari
+Global profilini oʻchirib boʻlmaydi.
+Oʻngga
+Chapga
+Garnitura sozlamalarini bu profildan olib tashlash
+(Ekran saqlovchisiz)
+Stereo
+Moslashtirilgan
+Oʻyin/chat balansi
+Tizim ovoz sozlamalarini ochish
+Yuqori
+Ekran tili
+Qoʻshimcha effektlar
+Linuxda hozircha mavjud emas.
+Bogʻlangan oʻyinlar — ilova boʻyicha profillar
+Aniqlash
+Roʻyxatdan dasturni tanlang.
+Gʻildirak bosilishi
+Padning bu tugmasini bosing…
+Sichqonchaning bu tugmasini bosing…
+Oldingi
+Tasodifiy nafas
+Spektr (chastotalarga qarab rang)
+Zichlik
+Siz oʻtgan har bir LEDni boʻyaydi.
+Bir xil rangdagi LED hududini almashtiradi.
+Siz oʻtgan har bir LEDni oʻchiradi.
+Yuborish toʻxtatildi.
+Saqlandi va qurilmalarga qoʻllandi.
+Yangi profil
+Profilni nusxalash
+Profil nomini oʻzgartirish…
+Qurilmalarni avtomatik joylashtirish
+Hech qanday qurilma aniqlanmadi.
+Global profilining nomini oʻzgartirib boʻlmaydi.
+Kamida bitta profil qolishi kerak.
+Nom boʻsh yoki allaqachon band.
+Tashqariga / chapdan oʻngga
+Ichkariga / oʻngdan chapga
+Boshlanish
+Tasodifiy vaqtlarda
+Har qanday tugma bosilganda
+Keyin
+Oʻchirilgan
+Standart ijro qurilmasi
+Bir marta
+Tugma bosib turilguncha takrorlash
+Yoqish / oʻchirishni almashtirish
+faol
+ulangan
+uzilgan
+koʻrsatilmagan
+qabul qilgich orqali
+hozirgina
+Qurilmani HyperSpeed donglga yaqinlashtiring
+Sinxronlashni bekor qilish
+Qurilmani yoqing va donglga yaqinlashtiring.
+Media maʼlumotlari
+Shrift oʻlchami
+Aylantirish yoʻnalishi
+Yuqori oʻrta
+Nazorat qilingan
+Muvozanatli
+Audiodan haptikka: moslashtirilgan profil
+Saqlash va yopish
+Garnitura holati
+Tizim maʼlumotlari
+Banner
+CPU %
+CPU harorati
+GPU %
+GPU harorati
+Xotira
+Garnitura batareyasi
+Kirish manbai
+Mikrofonning mahalliy effekti
+Chat balansi
+Yoritish yorqinligi
+Mikrofon monitoringini yoqish/oʻchirish
+Standart
+↻  Soat yoʻnalishida
+↺  Soat yoʻnalishiga qarama-qarshi
+Ovozni oʻchirish/yoqish
+Tezkor kirish rejimlari
+Bosib turing (2 s)
+Bosib turing (5 s)
+Sinxronlash rejimini yoqish.
+Slaydlar orasidagi interval (s)
+Harorat koʻrsatilishi
+Sana formati
+Emoji
+Koʻrinishlarni import qilish
+Garnituraning asl modelini tanlang.
+Ushlab olingan qurilmalar
+Media tugmasi
+Barcha tugmalar
+Biriktirilgan
+Bosish + qoʻyib yuborish
+Qoʻyib yuborish
+Oʻchirilgan
+Tugmaga qayta moslash
+Makrosni ishga tushirish
+Tugmani oʻchirish
+● Yozib olish
+Avval makros yarating yoki tanlang.
+G'ildirak qiyshayishini hozircha Linuxda biriktirib bo'lmaydi.
+G'ildirak aylanishini hozircha sichqonchada biriktirib bo'lmaydi.
+"Keyingi profil"ni sichqonchaning o'zi boshqaradi.
+"Aylantirish rejimini almashtirish"ni sichqonchaning o'zi boshqaradi.
+"Sezgirlik darajalarini almashtirib turish"ni sichqonchaning o'zi boshqaradi.
+Qayta dasturlash uchun tugmani bosing; yashil ramka = biriktirilgan.
+Qayta dasturlash uchun padning tugmasini bosing (birinchi marta ilova o'rganishi uchun jismoniy tugmani bosing); yashil ramka = biriktirilgan.
+Qayta dasturlash uchun tugmani bosing. G'ildirak, qiyshayish, DPI va profilni sichqonchaning o'zi boshqaradi.
+Sichqoncha gilamchasining yoritilishi hozircha mavjud emas.
+Bir nechta qurilma uchun HyperSpeed sinxronlash
+<b>{}</b> bilan sinxronlangan — {} — batareya: {}
+Qadam tovushi yoki pichirlash kabi kichik tovushlarni kuchaytiradi.
+Qurilmangizning past chastotali tovushlarini yaxshilaydi.
+Suhbatlar aniq va tushunarli bo'lishi uchun ovoz sifatini yaxshilaydi.
+Eslatma: bass darajasi pasayadi.
+Audio yaxshilash ilovada saqlandi (hozircha quloqchinga yuborilmagan).
+Ovoz balandligini normallashtirish to'satdan baland tovushlarni kamaytirib, past tovushlarni oshirish orqali chiqish darajasini bir xil saqlaydi.
+Ovoz ravshanligi mikrofoningizning ovoz diapazonini ajratib, balandligini oshiradi.
+Mikrofonning faol shovqinni bartaraf etishi atrofdagi shovqinni olib tashlash va toza aloqa uchun alohida mikrofondan foydalanadi.
+Mikrofon kirish chegarasini sozlang. Past chegara ko'proq tovushni yozadi.
+Hozircha qo'llab-quvvatlanmaydi: mikrofonni sinash uchun tizimning tovush sozlamalaridan foydalaning.
+Mikrofon: ovoz balandligi va ovozsiz tizimga qo'llandi; qolganlari ilovada saqlandi (hozircha quloqchinga yuborilmagan).
+Vibratsiya profili ilovada saqlandi (hozircha quloqchinga yuborilmagan).
+Yoritish ilovada saqlandi (hozircha quloqchinga yuborilmagan).
+Audio rejimi ilovada saqlandi (hozircha quloqchinga yuborilmagan).
+O'yin/chat muvozanati ilovada saqlandi (hozircha quloqchinga yuborilmagan).
+Quloqchin tugmasi: saqlandi (hozircha quloqchinga yuborilmagan).
+Hypershift qatlamidan foydalanish uchun bu tugmani bosib turing. U faqat qatlamda kamida bitta biriktirma bo'lsagina ushlanadi.
+Bosishni tasodifan yo'qotmaslik uchun chap tugmani o'zgartirib bo'lmaydi.
+Dasturga bog'langan profil yarating: o'sha dasturdan foydalanganingizda u avtomatik yoqiladi.
+"{}" profili o'chirilsinmi?
+Qurilmani sinxronlash uchun ko'p qurilmali sinxronlash vositasidan foydalaning.
+Belgilangan foizga yetganda sichqoncha gilamchasi qurilmani zaryadlashni to'xtatadi.
+Hozir qabul qilgichga juftlangan qurilma yo'q.
+Yoritish kompyuter tovushiga (ovoz balandligi va chastotalar) ergashadi.
+Razer Kraken V4 Pro — yoritish hozircha mavjud emas
+Visualizer kompyuter tovushini o'qishi uchun "parec" (pulseaudio-utils paketi) kerak.
+Audio andozasini tanlang yoki o'zingizga moslab sozlang.
+O'yin ro'yxatning yuqorisida bo'lganda sevimli audio ekvalayzeringiz avtomatik yuklanadi. Har bir ilova profillari "Bog'langan o'yinlar" yorlig'ida sozlanadi.
+Mikrofonning audio sozlamalarini sinash uchun yoqing
+Mikrofoningizni hech qanday kuchaytirishsiz to'g'ridan-to'g'ri quloqchinda eshiting.
+Bu variant yoqilganda mikrofon faol qoladi va qurilma simsiz quvvat tejash rejimiga o'tmaydi.
+Qurilmaning vibratsiya kuchini sozlash imkonini beradi.
+Sensa HD vibratsiya moduli bilan vibratsiya tajribasini yanada sozlash uchun Razer Chroma ilovasini o'rnating.
+Razer Sensa HD Haptics audioni andozalar yoki maxsus sozlamalar bilan vibratsiyaga qanday aylantirishini tanlang.
+O'yin oldingi planda bo'lganda sevimli audio-vibratsiya profilingiz avtomatik yuklanadi. Har bir ilova profillari "Bog'langan o'yinlar" yorlig'ida sozlanadi.
+Bir muddat harakatsiz qolgandan keyin ko'rinadigan bosh ekranni sozlang. Shaxsiy rasmlar va animatsiyalar hozircha qo'llab-quvvatlanmaydi: faqat asl shablonlar mavjud.
+Bu xususiyat butun OLED ekranga tegishli.
+OLED ekran tilini yangilash 5 daqiqagacha davom etishi mumkin. Qurilma ulanganiga ishonch hosil qiling va bu vaqtda quloqchinga tegmang.
+Bosh ekran paydo bo'lishidan oldingi kechikishni (soniyada) sozlang.
+(daqiqa) harakatsizlikdan keyin OLED ekran yorqinligini kamaytiring.
+OLED ekran xiralashganda ko'rsatiladigan ekran saqlovchisini sozlang.
+Til yuborildi. Agar ekran hamon eski tilni ko'rsatsa, quloqchinni o'chirib qayta yoqing.
+Muvaffaqiyatsiz: {}. Yuborishni qayta urinib ko'ring (yoki asl inglizchaga qayting).
+Batareyada ishlaganda (daqiqa) harakatsizlikdan keyin qurilma o'chadi.
+{}: quloqchinga yuborildi.
+Emoji allaqachon yuborilmoqda, bir necha soniya kuting.
+Emoji: muvaffaqiyatsiz: {}
+"{}" profilidan quloqchin sozlamalari olib tashlandi.
+"{}" mavjud emas: python-evdev yo'q ({}). Uni o'rnating (python3-evdev paketi) va ilovani qayta ishga tushiring.
+Alt + Tab va Alt + F4 hozircha mavjud emas.
+Pad oddiy tugmalarni yuboradi: ilova qaysi joy qaysi tugma ekanini bilishi kerak. Joyni bosib o'rgating yoki hammasini birdan o'rgating.
+G'ildirak (aylantirish va bosish) o'ng panelda sozlanadi; bu harakatlarni o'rgatish shart emas.
+Qayta moslash mavjud emas: python-evdev yo'q ({}). Uni o'rnating va ilovani qayta ishga tushiring.
+Sichqoncha gilamchasi yoritilishi bu ilovada hozircha mavjud emas.
+Sozlama mavjud emas: {}
+Muvaffaqiyatsiz: {}
+Trek nomi yuborilmadi: {}
+Audio hisoblagich o'z variantlari (media ma'lumoti, joylashuv, vizualizator, uslub) bilan quloqchinga yuborildi.
+Yoritishni saqlab bo'lmadi: {}
+OpenRazer bu qurilma uchun yoritish sozlamalarini bermaydi.
+Tizim ma'lumoti yuborilmadi: {}
+sichqoncha gilamchasi (faqat "Statik" va "O'chirilgan" mavjud)
+Bu dasturning ma'lum oyna sinfi yo'q: profil yoqilishi uchun uni "Bog'langan o'yinlar" yorlig'iga kiriting.
+Har bir qurilmaning biriktirmalari shu profil tanlanganda o'z yorlig'ida sozlanadi: dastur oldingi planda bo'lganda avtomatik yoqiladi.
+Oyna aniqlanmadi (kerakli vositalar uchun README'ga qarang: GNOME Waylandda "Window Calls" kengaytmasi kerak).
+Dasturni tanlang: oldingi planda bo'lganda profil avtomatik yoqiladi.
+— mavjud usul yo'q: faqat Global profil qo'llanadi.
+(aniqlash kengaytmasi kerak: "Window Calls" yoki Lumen Control'niki)
+So'ralgan joyga mos padning jismoniy tugmasini bosing. O'rganish vaqtida qayta moslash daemoni to'xtaydi, so'ng qayta ishga tushadi.
+So'ralgan jismoniy tugmani bosing (sichqonchaning old tomonidan orqasiga). Aniqlash vaqtida qayta moslash daemoni to'xtaydi, so'ng qayta ishga tushadi.
+{} allaqachon "{}" tomonidan ishlatilmoqda. Boshqa tugmani bosing.
+O'qiladigan sichqoncha yo'q: "input" guruhida ekanligingizni tekshiring (o'rnatgandan keyin chiqib, qayta kiring).
+OpenRazerga ulanib bo'lmadi ({}). openrazer-daemon daemoni ishlayaptimi?
+Qo'llandi: {}
+LEDlarni tanlash uchun bosing yoki to'rtburchak torting (Shift: qo'shish). Tanlangan rang tanlovga qo'llanadi.
+Qurilmani xohlagan joyingizga torting (fon ham birga siljiydi).
+Effektlar va ranglar faqat "SAQLASH"ni bosganingizda qurilmalarga yuboriladi.
+{} ta LED tanlandi
+Faqat bitta statik qatlam bor: u LED bo'yicha bo'yagan ranglaringizni saqlaydi.
+Boshlanish va tugash: hozircha faol emas (effekt uzluksiz o'ynaydi).
+Saqlandi. Visualizer ishlayapti: to'xtatilganda qo'llanadi.
+Qo'llab-quvvatlanadigan qurilmalar musiqa yoki boshqa media o'ynatilganda audioga javob beruvchi displey sifatida ishlaydi.
+Hozircha mavjud emas: Visualizer kompyuterning butun tovushiga ergashadi.
+Visualizer ishlayapti: qurilmalar tovushga ergashmoqda.
+Visualizer tovushni o'qishi uchun "parec" (pulseaudio-utils paketi) kerak.
+Qurilma HyperSpeed rejimida (2.4 G) ekanligiga ishonch hosil qiling
+Qurilma USB orqali ulanmaganiga ishonch hosil qiling
+Agar dongl tizimga ulangan bo'lsa, uni qurilmadan chiqarib oling.
+Aniqlanishi uchun qurilmadagi istalgan tugmani bosib turing.
+O'yin maydoningiz ixcham va simsiz bo'lishi uchun ikkita mos qurilmani bitta Razer HyperPolling Wireless Dongle bilan juftlang.
+Qidirilmoqda (taxminan 10 soniya)… Allaqachon juftlangan qurilmalar qisqa muddatga uziladi.
+Juftlashda quyidagi shartlar bajarilganiga ishonch hosil qiling:
+Qurilma topilmadi. Yuqoridagi shartlarni tekshirib, qayta urinib ko'ring (klaviatura: 2.4 G rejimiga o'ting va qidirish vaqtida tugmani bosib turing).
+O'ynalayotgan musiqa yoki medianing trek nomi va ijrochi ismini ko'rsatadi.
+Musiqa yoki media o'ynatilganda audioga javob beruvchi to'lqin shakllarini ko'rsatadi.
+Maslahat: ko'proq matn ko'rsatish uchun kichikroq shrift o'lchamidan foydalaning yoki shrift turini o'zgartiring.
+Subvufer kabi javob beradigan chuqur bassga yo'naltirilgan profil. Jismoniy his orqali bass mavjudligini oshirish uchun mo'ljallangan.
+Ovoz vibratsiyani kamdan-kam ishga tushiradi (o'yin chatini ham qo'shgan holda).
+Sho'ng'itadigan va muvozanatli profil. Sokin sahnalarda yumshoq, shiddatli voqealarda kuchli javob berish uchun optimallashtirilgan.
+Ovoz vibratsiyani biroz ishga tushirishi mumkin (o'yin chatini ham qo'shgan holda).
+Sho'ng'ish va makon sezgisini optimallashtiradigan sezgir profil. Harakatga boy voqealar jonliroq va haqiqiyroq seziladi.
+Ovoz vibratsiyani tez-tez ishga tushirishi mumkin (o'yin chatini ham qo'shgan holda).
+Oldingi til o'chirilmoqda (taxminan 10 soniya)…
+Qurilmangiz ekrani yangilanguncha iltimos kuting.
+Yangilanish vaqtida qurilmani ulangan va Lumen Controlni ishlab turgan holda saqlang.
+G'ildirakni bosish faol rejimlarni navbatma-navbat almashtiradi. Faqat ovoz balandligi faol bo'lsa, ovozni o'chiradi.
+Audio manbani almashtirish: 2.4 GHz > Bluetooth > Aralash manbalar.
+Bluetooth o'yin rejimini (kam kechikishli audio) yoqing yoki o'chiring.
+Tanlov ilovada saqlanadi. Bu funksiyani quloqchinga yuborish hozircha qo'llab-quvvatlanmaydi: quloqchin joriy funksiyasini saqlab qoladi.
+Tanlangan kataklar (bo'sh kataklar bo'sh qoladi) va oraliq quloqchinga yuboriladi. Synapse birliklar va formatlarni quloqchinga yubormaydi: ular shu yerda saqlanadi.
+TIZIM MA'LUMOTI  (ma'lumotni bossangiz, u birinchi bo'sh joyga qo'shiladi)
+Synapse skrinshotidan oldindan ko'rishni import qilish…
+Miniatyuralar tanilmadi: Synapse oynasini to'liq, kattalashtirmasdan suratga oling.
+Daemon nomida quyidagi so'zlardan (vergul bilan ajratilgan) biri bo'lgan klaviatura/sichqonchalarni ushlaydi:
+Yangilanmoqda (parol so'raladi, bir necha daqiqa)…
+OpenRazer o'rnatilmagan. Usiz yoritish, DPI va batareya mavjud emas.
+Avtomatik o'rnatish faqat apt (Ubuntu/Debian) bilan mavjud. Aks holda openrazer.github.io dagi ko'rsatmalarga amal qiling.
+● Daemon ishlayapti — oyna: {} — faol profillar: {} — ushlangan qurilmalar: {}
+○ Qayta moslash daemoni to'xtagan — terminalda "lumen-remap" ni ishga tushiring (yoki boshlanishda yoqing). Sozlamalar baribir saqlanadi.
+Bu makrosdan foydalanadigan {} ta tugma biriktirmasi o'chiriladi.
+{} ta voqea
+"{}" makrosi o'chirilsinmi?{}
+Oyna aniqlanmadi (kerakli vositalar uchun README'ga qarang).
+Chap
+O'ng
+Garnitura bazasi
+Aksessuar
+Qatlam
+Yuqori
+Pastga
+Spektr (kamalak)
+Yulduzlar
+Bas (pulsatsiya)
+Ovoz balandligi (tanlangan rang)
+Spektr sikli
+Audio hisoblagich
+Atrof-muhit ta'siri
+Animatsiya
+Rasm
+Bosish (ushlab turish)
+Dinamik
+Ovoz eshigi
+Mikrofon shovqinini bostirish
+Ovoz balandligini normallashtirish
+Rang tanlash
+Nusxa nomi:
+O'yin profillari
+Ishga tushmoqda…
+Tartarus pad
+Avval ilovaga padning bu tugmasini o'rgating.
+Ovoz aralashtirgichi
+Ko'proq chat
+Ko'proq o'yin
+Profil nomini o'zgartirish
+Qatlam nomini o'zgartirish
+Effektni to'xtatish
+(qulflangan)
+Qurilmalarni qidirish
+Shaxsiy (Synapse'dan)
+Rasm joylashuvi
+Shrift turi
+{} ta belgi
+Noutbuk batareyasi
+Boshqaruv tugmasi
+Vaqt formati
+Animatsiyani tanlash
+Matningiz…
+Synapse skrinshoti
+Birinchi eskiz raqami
+Emoji: garnituraga yuborildi.
+Animatsiyali emoji: garnituraga yuborilmoqda (taxminan 2 daqiqa, qutiga tegmang)…
+Emoji: garnituraga yuborilmoqda (taxminan o'n soniya)…
+Tizimning standart audio chiqishi ovozini sozlaydi (faqat karnaylar emas).
+Audio vosita topilmadi (wpctl yoki pactl): bu yerda ovozni sozlab bo'lmaydi.
+Sinxronlangan qurilma yo'q (yoki kolenka o'qilmadi). Sinxronlash dasturidan foydalaning.
+holat noma'lum
+Yoritish profillari:
+Faol oynani aniqlash: {}
+Tayyor.
+Til qo'llanmoqda…
+Ekran tayyorlanmoqda…
+Yuborish paytida garnituraga tegmang (taxminan 5 daqiqa).
+Makro nomi:
+Davomiyligi (ms):
+Maqsad tugmasi yaroqsiz.
+Avval makro yarating (Makro yorlig'i).
+{} ta hodisa
+Yangilash muvaffaqiyatsiz tugadi yoki bekor qilindi.
+O'rnatilgan versiya: <b>{}</b>  —  yangi
+O'rnatilgan versiya: <b>{}</b>
+DPI darajasi {} yoqildi.
+Chastota: {} Hz.
+Yorqinlik: {} %.
+Sichqoncha ostligida saqlangan chegara: {} % (yoqilgan).
+Sichqoncha ostligida saqlangan chegara: {} % (o'chirilgan).
+Tezkor effektlar qurilma profilida saqlanishi mumkin bo'lgan oldindan sozlamalardir. Garnituraning yoritish effektlari ilovada saqlanadi, lekin hali garnituraga yuborilmaydi.
+{} sinxronlashi bekor qilinmoqda…
+Qurilmalarni o‘qib bo‘lmadi: {}
+{} ko‘rinish(lar) {} ichiga saqlandi.
+<b>{}</b> bilan sinxronlangan
+Yangi yoritish profili «{}»
+«{}» (yoritish va qurilma profili) o‘chirilsinmi?
+{} sinxronlashi bekor qilindi.
+{} hali ham juftlangan.
+{}: yuborildi, lekin quloqchin tasdiqlamadi.
+Aniqlangan oyna: {}
+Sarlavha: {}
+Hech qanday oyna aniqlanmadi. GNOME Wayland’da «Window Calls» kengaytmasini, X11’da x11-utils (xprop) paketini o‘rnating.
+Tugmalar birikmasi
+Tugmani yoki sichqoncha tugmasini bosing…
+Yozib olinmoqda: ketma-ketligingizni shu oynaga yozing,
+so‘ng «Tugatish» tugmasini bosing.
+Global profil: doim faol; ilova profillari ustiga qo‘shiladi va ziddiyat bo‘lsa ular ustun bo‘ladi.
+Old planda turgan oyna mos kelganda bu profil faollashadi. Ilovasi ham, sarlavhasi ham yo‘q profil hech qachon faollashmaydi.
+Makros qurilma sahifasidan tugmaga yoki sichqoncha tugmasiga bog‘lanadi (tugmani bosing → «Makrosni ishga tushirish»). Yozib olish yozuv oynasida bosilgan tugmalarni oladi.
+Synapse’da «{} ni sozlash» oynasini oching va shu oynaning skrinshotini oling (miniatyuralar to‘liq bo‘lishi kerak). Ro‘yxat aylansa, aylantirgandan keyin ikkinchi skrinshot oling.
+Keyin faylni tanlang.
+{} ta miniatyura aniqlandi. Bu skrinshotdagi birinchisining (yuqori chap) raqami nechta? (ro‘yxat eng yuqorida bo‘lsa 1)
+OpenRazer — Razer Inc. bilan bog‘liq bo‘lmagan erkin (GPLv2) jamoat loyihasi.
+• Luca Weiss (z3ntu) — loyiha rahbari
+• Terry Cain — demon va dastlabki drayverlar muallifi
+• OpenRazer jamoasi va barcha hissa qo‘shuvchilar hamda sinovchilar.
+Hissa qo‘shuvchilarning to‘liq ro‘yxati GitHub’da.
+OpenRazer o‘rnatilgan / yangilangan. Birinchi o‘rnatish bo‘lsa, qayta kiring yoki qayta ishga tushiring.
+Quloqchin ekrani {}mi?
+Yuborish taxminan 5 daqiqa davom etadi. Bu vaqtda quloqchinni uzmang va o‘chirmang.
+frantsuzcha
+inglizcha (asl)
+xitoycha
+Sichqonchangizning yon tomonida uchta tugma bor. Agar tugma to‘g‘ri rasmga mos kelmasa, «Aniqlash»ni bosing, so‘ng har bir tugmani oldindan orqaga qarab bosing. Aniqlashda javob bermaydigan tugma hech qanday hodisa yubormaydi (masalan, sichqoncha boshqaradigan sezgirlik debriyaji): uni bu yerda qayta tayinlab bo‘lmaydi.
+Til yuborilmoqda: {} %
+Oson avtomatik sinxronlash
+Audio-haptik profili
+Razer Chroma’ni o‘rnatish
+uyqu rejimida
+faol
+noma’lum
+noma’lum
+eskirgan ma’lumot
+oxirgi ko‘rilgan {}
+o‘qilgan {}
+{} {} oldin
+soat
+soat
+daqiqa
+daqiqa
+soniya
+soniya
+kun
+kun
+hafta
+hafta
+O‘rnatilgan versiya: <b>{}</b>{}
+—  yangilangan
+—  mavjud versiya: <b>{}</b>

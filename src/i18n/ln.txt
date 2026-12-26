@@ -1,0 +1,635 @@
+Makro
+Makro
+Bisaleli oyo ekangami
+Bamasini ezwami
+Bamasini mosusu
+Mimekano
+Matondi
+Lingála
+Kobongisa
+Mosala
+Pole
+Nguya
+Mongongo
+Bobongisi
+Mikrofɔ
+Haptiki
+Ekran ya OLED
+Ekilibreli
+Bopusi
+Studio
+Ya ntango nyonso
+Profili
+Profili ya sika…
+Kokoma profili mpo na mbala mosusu…
+Kolongola profili
+Kokamba biprofili na application…
+Kokanga na programe…
+Profili ya pole
+Ata moko te (kobongola pole te)
+Nkombo ya profili:
+Nkombo oyo ezali na yango pene.
+Biprofili na application
+Kosalela profili oyo
+Kobongisa profili mpo na application oyo
+Application
+Programe
+Koluka application…
+Kobomba
+Kolongola
+Kosalela
+Kolongola
+Kobongola nkombo
+Kokoma mbala mosusu
+Kobanda lisusu
+Kozongisa sika
+Kobanda
+Kopekisa
+Kozimisa
+Kobima
+Kofungola Lumen Control
+Kobakisa
+Kopetola
+Kobongola
+Kosilisa
+Kopema
+Kiboro
+Mulɔ
+Kipadi
+Etendeli ya mulɔ
+Ekoutɛ
+Bamikolo
+Batiri
+Pole ya miso
+Makasi ya mongongo
+Kopusa na loboko ya mwasi
+Kopusa na loboko ya mobali
+Kopusa na ekululu
+Kokita likolo
+Kokita nsé
+Profili elandi
+Lolenge ya masano
+Ntango lolenge ya Gaming ezali na mwa makasi:
+Kopekisa mokɔlɔtɔ ya Windows
+Kopekisa mokɔlɔtɔ ya Menu
+Kopekisa Alt + Tab
+Kopekisa Alt + F4
+Motuya ya ebandeli
+Mayele ya koyoka (DPI)
+Mbango ya kotuna
+Ezali kotia makasi
+Na batiri
+Mikrofɔ
+Ekilibreli ya mongongo
+Ekobombaka ekran
+Lokota ya ekran OLED
+Kosangisa
+Masini moko te ezwami
+Mabuta ya ngámbo
+Mokɔlɔtɔ ya ebandeli
+Makro ya sika
+Bopusi
+Langi
+Nzela
+Lolenge
+Lombango
+Ntango
+Ekangami
+Mopemi
+Zingazinga ya langi
+Mbonge
+Zingazinga
+Moto
+Eyanolaka
+Mbonge mike
+Mayi ekita
+Na ndenge moko te
+Motane
+Vɛrɛ
+Blɛ
+Ezimi
+Moto ya nsɔmɔ
+Mpio
+Malembe
+Noki
+Na nse
+Likolo
+Bikalo ya bopusi
+Kobakisa bopusi
+Poso
+Penisi
+Kotondisa
+Kolongola
+Kopetola
+Pona nyonso
+Poso moko te
+Zimisa nyonso
+Kozongisa (Ctrl+Z)
+Kosala lisusu (Ctrl+Y)
+Kobongisa
+Bikoki
+Komona liboso
+Komonisa
+Mokanda ya sima
+Mokanda ya sima eyanolaka
+Kokita
+Kolekana
+Bilili
+Bamasini
+Pona bamasini oyo ezali na likambo.
+Kalasi moko te
+Kotondisa nyonso na langi oyo opesi
+Lokota ya application
+Kolanda lokota ya sisteme
+Lokota ya sisteme:
+Soki lokota ya sisteme ezali te, Lifalansa ekosalelama.
+Ya mobimba
+Lakisa liste ya bibotɔ
+(ata moko)
+Pona
+Zwa bibotɔ ya mopanzi
+Yekola mabokiso nyonso
+Kobosana boyekoli
+Salela pole oyo na bamasini nyonso
+Nivo ya batri ezali te.
+Fungola esaleli ya kokokanisa
+Mbala ya kotuna:
+Visualizer ekatisami.
+Visualizer ezali kosala…
+Pona kaka masini moko.
+Tinda na casque
+Mongongo na koningana (masini oyo)
+Pona monɔkɔ
+Ntango ecran ezali kozima
+Soki ezali kosala te mpo na (miniti)
+OpenRazer amoni masini ya Razer te.
+Ndenge: bamasini bakangami, OpenRazer
+● Kobongola bibotɔ ezali kosala — kozima
+Kanda na fenêtre olingi…
+Programme mosusu efungwami (sekondi 3)…
+Kangisa na programme
+Meka koyeba (sekondi 3)
+Kotia extension ya koyeba ya GNOME
+Bapplication batiami
+Profil esalemi
+Classe / app_id ezali na
+Litoi ya fenêtre ezali na
+Bwaka na fenêtre mosusu…
+Koyekola mabokiso ya pad
+Koyeba bibotɔ ya mopanzi
+Zongisa effet
+Baprofil mpe lolenge
+Ezali naino te
+Mpona ya noki  ▾
+Longola couche oyo oponi
+Tika kotinda na bamasini
+Zongisa couche na ebandeli
+Automatique (gain automatique)
+Sala mpo na bapplication oyo baponi
+Kokokanisa mpo na bamasini mingi
+Pona masini na yo oyo ekokani:
+✔ Ekokanisami
+Elongi te:
+Ekangami:
+Bongisa compteur ya mongongo
+Zongisa na ndenge ya liboso
+Bongisa bannière
+Likolo
+Pona emoticône
+Luka
+Emoticône moko te ekokani.
+Bongisa na tina ya
+Bobongisi ya ecran ya ebandeli
+Ezali kobongisa...
+Ezali kobwaka...
+Bongola égaliseur ya mongongo
+Bongisa makambo ya système
+Pona elilingi
+Elilingi oyo ekoki kotángama te.
+Site ya OpenRazer
+Tala bato nyonso basalisi (GitHub)
+Tia OpenRazer
+Bongisa OpenRazer
+Libokiso moko te epesami.
+Kokanga
+Kanda libokiso
+Kopesa libokiso mosala
+Libokiso / bokisoso ya liboso
+Mosala
+Libokiso ekosala eloko te lisusu.
+Makambo mazali
+Longola mosala epesami
+Bakisa libokiso
+Lolenge
+Libokiso
+Kokoma macro
+Zwa fenêtre (sekondi 3)
+Lolenge ya kofungola
+Ezali naino te na application oyo.
+Kanda ya mwasi (ekangami)
+Zongela koningisa na mwasi
+Klatch ya sensibilité
+Libokiso ya souris 5
+Libokiso ya souris 4
+Zongela koningisa na mobali
+Bongola lolenge ya koningisa
+Zinga na bitando ya sensibilité
+Kolongola synchronisation
+Mobongisi ya makambo ya batri
+Sensibilité (%)
+Bizaleli ya mongongo
+Kolandela mongongo
+Kobakisa bass
+Polele ya mongongo
+Bobongisi ya audio
+Komeka micro
+Bobongisi ya micro
+Égaliseur ya micro
+Kotala micro (bopusi ya esika)
+Makasi ya kolenga
+Makambo na Razer Sensa HD ekangami
+Baprofil ya kolenga mpo na masano
+Emonisi ya ecran ya ebandeli
+Pole ya ecran OLED
+Ntango ya komonisa ecran ya ebandeli
+Kokitisa pole ya ecran OLED
+Banzela ya ntango ya ecran
+Zimisa pole
+Kobomba nguya ya sans fil
+Lolenge ya kokɔta noki
+Ecran ya ebandeli
+Kobomba nguya
+Loyembo ya liboso
+Pad
+Kobosana mabokiso ya pad oyekolaki?
+Bopusi ya pole
+Profil Global ekoki kolongolama te.
+Na mobali
+Na mwasi
+Longola bibongisi ya casque na profil oyo
+(Screensaver azali te)
+Stéréo
+Ya ye moko
+Kokokana ya masano/masolo
+Fungola bibongisi ya mongongo ya système
+Likolo
+Monɔkɔ ya ecran
+Bopusi ya likolo
+Ezali naino te na Linux.
+Masano ekangami — baprofil mpo na application moko na moko
+Koyeba
+Pona programme na lisiti.
+Kanda na roue
+Kanda libokiso oyo ya pad…
+Kanda libokiso oyo ya souris…
+Ya liboso
+Kopema na lolenge ya kokwea
+Spectre (langi engebene na fréquence)
+Bokasi
+Ezali kopakola LED nyonso oleki likolo na yango.
+Ezali kobongola esika ya LED ya langi moko.
+Ezali kozimisa LED nyonso oleki likolo na yango.
+Kotinda ekatisami.
+Ebombami mpe esalemi na bamasini.
+Profil ya sika
+Kokoma profil mosusu
+Bongola nkombo ya profil…
+Bongisa bamasini automatiquement
+Masini moko te emonani.
+Nkombo ya profil Global ekoki kobongolama te.
+Esengeli kotika profil moko moke.
+Nkombo ezali pamba to esalelami.
+Libanda / uta na mwasi kino na mobali
+Kati / uta na mobali kino na mwasi
+Ebandeli
+Na bantango ya kokwea
+Na libokiso nyonso ekandami
+Sima
+Ezimisami
+Masini ya kobanda ya kobenga
+Mbala moko
+Zongela tii libokiso ekangami
+Bongola kobanda / kozima
+azali kolamuka
+ekangami
+ekatani
+elobami te
+na nzela ya mozwi
+sikoyo
+Pusa masini pene na dongle HyperSpeed
+Kolongola synchronisation
+Fungola masini mpe pusa yango pene na dongle.
+Informations ya média
+Monene ya makomi
+Ndenge ya koningisa
+Katikati likolo
+Ekambami
+Ekokani
+Audio na kolenga: profil ya ye moko
+Bomba mpe kanga
+Lolenge ya casque
+Informations ya système
+Bannière
+CPU %
+Molunge ya CPU
+GPU %
+Molunge ya GPU
+Mémoire
+Batri ya casque
+Esika ya kokɔta
+Bopusi ya micro ya esika
+Kokokana ya masolo
+Pole ya pole
+Fungola/zimisa kotala micro
+Ya ebandeli
+↻  Na ndenge ya montre
+↺  Na ndenge ya montre ya mozongo
+Zimisa/Zongisa mongongo
+Lolenge ya kokɔta noki
+Kanga (sekondi 2)
+Kanga (sekondi 5)
+Sala lolenge ya synchronisation.
+Ntango kati na bilili (s)
+Emonisi ya molunge
+Lolenge ya mokolo
+Émoticône
+Zwa bamonisi ya liboso
+Pona modèle ya liboso ya casque.
+Bamasini bakangami
+Libokiso ya média
+Bibokiso nyonso
+Epesami
+Kokanda + kolongola
+Kolongola
+Ezimisami
+Bongola na libokiso
+Tinda macro
+Zimisa libokiso
+● Bomba
+Sala to pona macro liboso.
+Bakoki naino kopesa mosala na kobenda ya molongo na Linux te.
+Bakoki naino kopesa mosala na kobóngola ya molongo na souris te.
+Souris yango moko ezali kobatela "Profil oyo elandi".
+Souris yango moko ezali kobatela "Bongola mode ya kolekisa".
+Souris yango moko ezali kobatela "Bongola mikanda ya sensibilité".
+Nyokola bouton mpo na kobongisa yango sika; cadre ya vert = epesami mosala.
+Nyokola bouton ya pad mpo na kobongisa yango sika (liboso, nyokola bouton ya mosuni mpo application ekoka koyekola yango); cadre ya vert = epesami mosala.
+Nyokola bouton mpo na kobongisa yango sika. Souris yango moko ezali kobatela molongo, kobenda, DPI mpe ba profils.
+Mwinda ya mousepad ezali naino te.
+Synchronisation HyperSpeed mpo na bisaleli mingi
+Esynchronisami na <b>{}</b> — {} — batterie: {}
+Ezali kotombola mingongo mikuse lokola makolo to koloba na nse.
+Ezali kotombola mingongo ya fréquence na nse ya esaleli na yo.
+Ezali kobongisa kalite ya mongongo mpo masolo ebima polele mpe ekoma pete koyoka.
+Note: niveau ya bass ekokita.
+Ebwakisami na application ndenge ya kobongisa mongongo (etindami naino te na casque).
+Normalisation ya volume ezali kobatela niveau ya mongongo kaka moko na kokitisa mingongo makasi ya mbala moko mpe kotombola mingongo mikuse.
+Kolimbola mongongo ezali kokabola etando ya mongongo ya micro na yo mpe kotombola volume na yango.
+Micro oyo ezali kolongola makelele esalelaka micro mosusu mpo na kolongola makelele ya zingazinga mpe kosala ete bokutani ebima polele.
+Bongisa seuil ya kokɔta ya micro. Seuil moke ekozwa mingongo mingi.
+Ezali kosunga naino te: salela ba réglages ya mongongo ya système mpo na komeka micro.
+Micro: volume mpe kokangama esalemi na système; oyo etikali ebwakisami na application (etindami naino te na casque).
+Ebwakisami na application profil ya haptique (etindami naino te na casque).
+Ebwakisami na application mwinda (etindami naino te na casque).
+Ebwakisami na application mode ya mongongo (etindami naino te na casque).
+Ebwakisami na application balance ya masano/masolo (etindami naino te na casque).
+Ba boutons ya casque: ebwakisami (etindami naino te na casque).
+Kanga bouton oyo mpo na kosalela couche Hypershift. Ezali kokangama kaka soki couche ezali na mosala moko na moke.
+Ekoki kobongolama te clic ya mwambu mpo osala mabunga te ya kobungisa clic.
+Tonga profil oyo ekangami na programme: esalaka yango moko ntango ozali kosalela programme yango.
+Longola profil "{}"?
+Salela utilitaire ya synchronisation ya bisaleli mingi mpo na kosynchroniser bisaleli.
+Ntango pourcentage oyo etiamaki ekokoma, mousepad ekotika kotondisa esaleli.
+Lelo ezali na esaleli moko te oyo ekangami na récepteur.
+Mwinda ezali kolanda mongongo ya ordinateur (volume mpe fréquence).
+Razer Kraken V4 Pro — mwinda ezali naino te
+Visualizer esengeli na "parec" (paquet pulseaudio-utils) mpo na kotánga mongongo ya ordinateur.
+Pona préréglage ya mongongo to bongisa yango lokola olingi.
+Égaliseur ya mongongo oyo ozali kolinga ezwami moko ntango lisano ezali na likolo ya liste. Profil ya application nyonso ebongisami na onglet "Masano oyo ekangami".
+Pelisa mpo na komeka ba réglages ya mongongo ya micro
+Yoka micro na yo mbala moko na casque kozanga kotombola.
+Ntango option oyo epelisami, micro ezali kosala mpe esaleli ekɔtaka te na mode ya kobomba ndenge ya sans fil.
+Ezali kopesa yo nzela ya kobongisa makasi ya haptique ya esaleli.
+Tia application Razer Chroma mpo na kobongisa mpenza expérience ya haptique na module ya haptique Sensa HD.
+Pona ndenge Razer Sensa HD Haptics ekobongola mongongo na haptique, na préréglage to réglage ya yo moko.
+Profil ya mongongo-na-haptique oyo ozali kolinga ezwami moko ntango lisano ezali liboso. Profil ya application nyonso ebongisami na onglet "Masano oyo ekangami".
+Bongisa écran ya ndako oyo ezali kobima nsima ya tango ya kopema. Bafoto mpe animations ya moto moko ezali naino te: kaka ba modèles ya ebandeli ezali.
+Fonction oyo esalaka na ba écrans nyonso ya OLED.
+Kobongisa monɔkɔ ya écran OLED ekoki kozwa kino miniti 5. Tala ete esaleli ekangami mpe kosimba casque te na tango oyo.
+Bongisa mokomi (sekonde) liboso ya écran ya ndako ebima.
+Kitisa pole ya écran OLED nsima ya (miniti) ya kopema.
+Pona écran ya kobatela oyo ekobima ntango écran OLED ekokita pole.
+Monɔkɔ etindami. Soki écran ezali kolakisa naino monɔkɔ ya kala, zimisa casque mpe pelisa yango lisusu.
+Ebunga: {}. Meka kotinda lisusu (to zonga na Lingelesi ya ebandeli).
+Esaleli ezimaka nsima ya (miniti) ya kopema ntango ezali kosalela batterie.
+{}: etindami na casque.
+Emoji ezali kotindama, zela sekonde mwa moke.
+Emoji: ebunga: {}
+Ba réglages ya casque elongolami na profil "{}".
+"{}" ezali te: python-evdev ezali te ({}). Tia yango (paquet python3-evdev) mpe banda lisusu application.
+Alt + Tab mpe Alt + F4 ezali naino te.
+Pad etindaka ba touches ya ndenge nyonso: application esengeli koyeba esika nini ezali touche nini. Nyokola esika moko mpo na kolakisa yango, to lakisa nyonso na mbala moko.
+Molongo (kolekisa mpe kopusa) ebongisami na panneau ya mwambu; esengeli te kolakisa likambo oyo.
+Remappage ezali te: python-evdev ezali te ({}). Tia yango mpe banda lisusu application.
+Mwinda ya mousepad ezali naino te na application oyo.
+Ba réglages ezali te: {}
+Ebunga: {}
+Litumu ya loyembo etindami te: {}
+Compteur ya mongongo etindami na casque elongo na ba options na yango (ba infos ya média, esika, visualizer, style).
+Ekoki kobomba mwinda te: {}
+OpenRazer epesaka ba réglages ya mwinda te mpo na esaleli oyo.
+Ba infos ya système etindami te: {}
+mousepad (kaka "Static" mpe "Zima" ezali)
+Programme oyo ezali na classe ya fenêtre eyebani te: tia yango na onglet "Masano oyo ekangami" mpo profil esala.
+Mosala ya esaleli na esaleli ebongisami na onglet na yango ntango profil oyo ekopesami: esalaka yango moko ntango programme ezali liboso.
+Fenêtre emonani te (tala README mpo na bisaleli oyo esengeli: na GNOME Wayland esengeli na extension "Window Calls").
+Pona programme: profil esalaka yango moko ntango programme ezali liboso.
+— nzela moko te ezali: kaka profil Global esalemi.
+(esengeli na extension ya détection: "Window Calls" to ya Lumen Control)
+Nyokola touche ya mosuni ya pad oyo ekokani na esika esengami. Daemon ya remappage etikaka ntango ezali koyekola, sima ebandi lisusu.
+Nyokola touche ya mosuni esengami (uta liboso kino nsima ya souris). Daemon ya remappage etikaka ntango ezali koluka, sima ebandi lisusu.
+"{}" esaleli yango "{}" yet. Nyokola touche mosusu.
+Souris moko te ekoki kotángama: tala soki ozali na groupe "input" (bima mpe kɔta lisusu nsima ya installation).
+Ekoki kokoma na OpenRazer te ({}). Daemon openrazer-daemon ezali kosala?
+Esalemi: {}
+Nyokola to benda rectangle mpo na kopona LED (Shift: bakisa). Langi eponami esalemi na eponami.
+Benda esaleli na esika olingi (fond ezali kotambola mpe).
+Ba effets mpe ba langi etindami na esaleli kaka ntango onyokoli "BOMBA".
+LED {} eponami
+Kaka couche moko ya static ezali: ebombaka ba langi oyo opakoli LED na LED.
+Ebandeli mpe suka: ezali naino na mosala te (effet ezali kobanda lisusu na lisusu).
+Ebombami. Visualizer ezali kosala: ekosalema ntango ekotika.
+Bisaleli oyo ezali kosungama ekosala lokola écran oyo ezali kozongisa mongongo ntango ozali kolona miziki to ba média mosusu.
+Ezali naino te: Visualizer ezali kolanda mongongo nyonso ya ordinateur.
+Visualizer ezali kosala: esaleli ezali kolanda mongongo.
+Visualizer esengeli na "parec" (paquet pulseaudio-utils) mpo na kotánga mongongo.
+Tala ete esaleli ezali na mode HyperSpeed (2.4 G)
+Tala ete esaleli ekangami na USB te
+Longola dongle na esaleli soki ekangami na système.
+Kanga bouton nyonso na esaleli mpo eyebana.
+Kangisa bisaleli mibale oyo ekokani na Razer HyperPolling Wireless Dongle moko mpo esika na yo ya kosana ezala peto mpe sans fil.
+Ezali koluka (mbala 10 s)… Bisaleli oyo ekangami ekokatana mwa moke.
+Ntango ozali kokangisa, tala ete ba conditions oyo ekokisami:
+Esaleli emonani te. Tala ba conditions ya likolo mpe meka lisusu (clavier: bima na mode 2.4 G mpe kanga touche moko ntango ezali koluka).
+Ezali kolakisa litumu ya loyembo mpe kombo ya mosali ya miziki to média oyo ezali kobɔtama.
+Ezali kolakisa lolenge ya mbonge oyo ezali kozongisa mongongo ntango ozali kolona miziki to média.
+Toli: salela monene ya makomi moke to bongola lolenge ya police mpo na kolakisa makomi mingi.
+Profil oyo ezali kotya mitema na bass ya mozindo na nzela ya subwoofer. Esalemi mpo na kobakisa bass na nzela ya mayoki ya nzoto.
+Mingongo ebimisaka haptique mbala moke (esangisi masolo ya lisano).
+Profil ya kokokana oyo etiaka yo na kati. Ebongisami mpo na zongisa ya malembe na ba scènes ya kimya mpe makasi na makambo ya makasi mingi.
+Mingongo ekoki kobimisa haptique mwa moke (esangisi masolo ya lisano).
+Profil ya kozongisa oyo ebongisaka kokɔta na kati mpe koyeba esika. Makambo ya ba actions etondi ekomi na bomoi mpe ya solo.
+Mingongo ekoki kobimisa haptique mbala mingi (esangisi masolo ya lisano).
+Ezali kolongola monɔkɔ ya liboso (mbala 10 sekonde)…
+Svp zela ntango ezali kobongisa écran ya esaleli na yo.
+Tika esaleli ekangami mpe Lumen Control ezali kosala ntango ya kobongisa.
+Kopusa molongo ezali kobongola ba modes oyo ezali kosala. Soki kaka volume ezali kosala, ekokanga mongongo.
+Bongola esika mongongo euti: 2.4 GHz > Bluetooth > Ba sources ya kobola.
+Pelisa to zimisa mode ya masano ya Bluetooth (mongongo ya retard moke).
+Option ebombami na application. Kotinda fonction oyo na casque ezali naino te: casque ebatelaka fonction na yango ya sikoyo.
+Ba cellules eponami (ba cellules ya mpamba etikali mpamba) mpe ntaka etindami na casque. Synapse etindaka ba unités mpe format na casque te: ebombami awa.
+BA INFOS YA SYSTÈME  (nyokola données mpo na kobakisa na esika ya mpamba ya liboso)
+Kokɔtisa aperçu uta na capture d'écran ya Synapse…
+Elilingi moke eyebani te: zwa fenêtre mobimba ya Synapse kozanga zoom.
+Daemon ezali kokanga ba claviers/souris oyo kombo na yango ezali na liloba moko na oyo (ekabolami na virgule):
+Ezali kobongisa (bakosenga mot de passe, miniti mwa mingi)…
+OpenRazer etiami naino te. Kozanga yango mwinda, DPI mpe batterie ezali te.
+Installation ya automatique ezali kaka na apt (Ubuntu/Debian). Soki te, landa mokambi na openrazer.github.io.
+● Daemon ezali kosala — fenêtre: {} — profil ezali kosala: {} — ba bisaleli {} ekangami
+○ Daemon ya remappage etiki — mibongisa "lumen-remap" na terminal (to pelisa yango na ebandeli). Ba réglages ebombami naino.
+Mosala ya ba touches {} oyo esaleli macro oyo ekolongolama.
+Makambo {}
+Longola macro "{}"?{}
+Fenêtre emonani te (tala README mpo na bisaleli oyo esengeli).
+Mwambu
+Mobali
+Base ya casque
+Accessoire
+Couche
+Likolo
+Nse
+Spectre (monkoko ya likolo)
+Minzoto
+Bass (mpema)
+Volume (langi eponami)
+Zunguzunguzi ya spectre
+Compteur ya mongongo
+Bopusi ya zingazinga
+Animation
+Elilingi
+Nyokola (kanga)
+Dynamique
+Porte ya mongongo
+Kolongola makelele ya micro
+Normalisation ya volume
+Pona langi
+Kombo ya copie:
+Ba profils ya masano
+Ezali kobanda…
+Pad Tartarus
+Yekolisa liboso application touche oyo ya pad.
+Mixeur ya volume
+Masolo mingi
+Masano mingi
+Bongola kombo ya profil
+Bongola kombo ya couche
+Tika effet
+(ekangami)
+Luka bisaleli
+Ya moto moko (uta na Synapse)
+Esika ya elilingi
+Lolenge ya police
+Ba caractères {}
+Batterie ya ordinateur portable
+Bouton ya komatela
+Format ya ngonga
+Pona animation
+Makomi na yo…
+Capture d'écran ya Synapse
+Motango ya elilingi moke ya liboso
+Emoji: etindami na casque.
+Emoji animée: ezali kotindama na casque (mbala 2 miniti, kosimba boîte te)…
+Emoji: ezali kotindama na casque (mbala zomi ya sekonde)…
+Ebongisaka volume ya sortie ya mongongo ya système (kaka ba haut-parleurs te).
+Esaleli ya mongongo emonani te (wpctl to pactl): volume ekoki kobongisama awa te.
+Esaleli moko te ya esynchronisami (to mousepad ekoki kotángama te). Salela utilitaire ya synchronisation.
+etat eyebani te
+Ba profils ya mwinda:
+Koluka fenêtre ezali kosala: {}
+Esili.
+Ezali kosalela monɔkɔ…
+Ezali kobongisa écran…
+Kosimba casque te ntango ezali kotinda (mbala miniti 5).
+Kombo ya macro:
+Ntango (ms):
+Touche ya esika ezali malamu te.
+Tonga liboso macro (onglet Macro).
+Likambo {}
+Kobongisa ebunga to ekatami.
+Version etiami: <b>{}</b>  —  ya sika
+Version etiami: <b>{}</b>
+Niveau ya DPI {} epelisami.
+Fréquence: {} Hz.
+Pole: {} %.
+Limite ebombami na mousepad: {} % (epelisami).
+Limite ebombami na mousepad: {} % (ezimisami).
+Ba effets ya noki ezali ba préréglages oyo ekoki kobombama na profil ya esaleli. Ba effets ya mwinda ya casque ebombami na application kasi etindami naino te na casque.
+Kopekisa kosangisa {}…
+Kotánga bisaleli ekoki te: {}
+Bikalaki {} ya liboso ebombami na {}.
+Esangisami elongo na <b>{}</b>
+Profil ya mwinda ya sika «{}»
+Kolongola «{}» (mwinda mpe profil ya esaleli)?
+{} esangisami lisusu te.
+{} ezali naino na kokangana.
+{}: etindami, kasi casque ekanisi te.
+Fenêtre emonani: {}
+Titre: {}
+Fenêtre moko emonani te. Na GNOME Wayland, tya extension «Window Calls»; na X11, paké x11-utils (xprop).
+Bokangami ya bitumba
+Finá na pe ya bitumba to ya souris…
+Kokoma ezali kokenda: koma molongo na yo na fenêtre oyo,
+sima finá «Suka».
+Profil Global: ezali mpo na ntango nyonso; profil ya application ebakisami likoló mpe elongi ntango pasi ezali.
+Profil oyo ebandaka mosala ntango fenêtre ya liboso ekokani. Profil oyo ezali na application to titre te ebandaka mosala ata moke te.
+Macro ekangami na pe to na bouton ya souris uta na lokasa ya esaleli (finá na pe → «Kosalela macro»). Kokoma ekamata bitumba oyo ekomami na fenêtre ya kokoma.
+Na Synapse, fungola fenêtre «Bongisa {}» mpe kamata capture ya ecran ya fenêtre yango (bilili ya moke esengeli kozala mobimba). Soki liste ezali kotambola, kamata capture ya mibale sima ya kotambolisa.
+Sima pona fichier.
+Bilili ya moke {} eyebani. Motángo ya ya liboso (likoló na loboko ya mwasi) na capture oyo ezali nini? (1 soki liste ezali likoló mobimba)
+OpenRazer ezali projet ya bato nyonso (GPLv2), oyo ezali na boyokani te na Razer Inc.
+• Luca Weiss (z3ntu) — mokambi ya projet
+• Terry Cain — mosali ya daemon mpe ya bapilote ya liboso
+• Etuluku ya OpenRazer mpe bato nyonso oyo basalisaki mpe bamekaki.
+Liste mobimba ya bato oyo basalisaki ezali na GitHub.
+OpenRazer etyami / ezali sika. Kota lisusu to banda lisusu soki ezali kotya ya liboso.
+Kotya ecran ya casque {}?
+Kotinda ezwaka mituna soki 5. Longola te to kufa te casque na ntango wana.
+na lofrance
+na lingelesi (ya ebandeli)
+na lichinois
+Souris na yo ezali na bitumba misato na ngambo. Soki pe moko ekokani te na elilingi, finá «Koluka» sima finá pe nyonso, uta liboso kino sima. Pe oyo eyanolaka te na koluka etindaka likambo moko te (ndakisa clutch ya sensibilité oyo souris ekambaka): ekoki kobongisama awa te.
+Kotinda monoko: {} %
+Sinkronisasyon ya automatique ya pete
+Profil ya mongongo na haptique
+Tya Razer Chroma
+na kolala
+ezali kosala
+eyebani te
+eyebani te
+makambo ya kala
+emonanaki {}
+etangami {}
+{} {} esili
+ngonga
+ngonga
+miniti
+miniti
+sekonde
+sekonde
+mokolo
+mikolo
+poso
+poso
+Version etyami: <b>{}</b>{}
+—  ezali sika
+—  version ezali: <b>{}</b>

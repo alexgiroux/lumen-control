@@ -1,0 +1,635 @@
+Macro
+Macro
+Trò chơi liên kết
+Thiết bị được phát hiện
+Thiết bị ngoại vi
+Cài đặt
+Ghi công
+Ngôn ngữ
+Tùy chỉnh
+Hiệu năng
+Ánh sáng
+Nguồn điện
+Âm thanh
+Cải thiện
+Micro
+Phản hồi xúc giác
+Màn hình OLED
+Bộ chỉnh âm
+Hiệu ứng
+Studio
+Tiêu chuẩn
+Hồ sơ
+Hồ sơ mới…
+Nhân đôi hồ sơ…
+Xóa hồ sơ
+Quản lý hồ sơ theo ứng dụng…
+Liên kết với một chương trình…
+Hồ sơ ánh sáng
+Không (không đổi ánh sáng)
+Tên hồ sơ:
+Tên này đã tồn tại.
+Hồ sơ theo ứng dụng
+Dùng hồ sơ này
+Tạo hồ sơ cho ứng dụng này
+Ứng dụng
+Chương trình
+Tìm ứng dụng…
+Lưu
+Hủy
+Áp dụng
+Xóa
+Đổi tên
+Nhân đôi
+Đặt lại
+Làm mới
+Bắt đầu
+Dừng
+Tắt
+Thoát
+Mở Lumen Control
+Thêm
+Xóa sạch
+Sửa
+Xong
+Tạm dừng
+Bàn phím
+Chuột
+Bàn phím số
+Tấm lót chuột
+Tai nghe
+Loa
+Pin
+Độ sáng
+Âm lượng
+Nhấp chuột trái
+Nhấp chuột phải
+Nhấn con lăn
+Cuộn lên
+Cuộn xuống
+Hồ sơ tiếp theo
+Chế độ chơi game
+Khi bật chế độ Gaming:
+Tắt phím Windows
+Tắt phím Menu
+Tắt Alt + Tab
+Tắt Alt + F4
+Giá trị mặc định
+Độ nhạy (DPI)
+Tốc độ thăm dò
+Đang sạc
+Dùng pin
+Micro
+Bộ chỉnh âm thanh
+Trình bảo vệ màn hình
+Ngôn ngữ màn hình OLED
+Đồng bộ hóa
+Không phát hiện thiết bị
+Nút bên
+Phím gốc
+Macro mới
+Hiệu ứng
+Màu sắc
+Hướng
+Chế độ
+Tốc độ
+Thời lượng
+Tĩnh
+Thở
+Chu kỳ màu
+Sóng
+Vòng tròn
+Lửa
+Phản ứng
+Gợn sóng
+Thủy triều
+Ngẫu nhiên
+Đỏ
+Xanh lá
+Xanh dương
+Tắt
+Ấm
+Lạnh
+Chậm
+Nhanh
+Thấp
+Cao
+Lớp hiệu ứng
+Thêm hiệu ứng
+Chọn
+Bút chì
+Tô màu
+Di chuyển
+Cục tẩy
+Chọn tất cả
+Không chọn gì
+Tắt tất cả
+Hoàn tác (Ctrl+Z)
+Làm lại (Ctrl+Y)
+Vừa khít
+Thuộc tính
+Xem trước
+Trực quan hóa
+Nền
+Nền phản ứng
+Độ suy giảm
+Tỷ lệ
+Họa tiết
+Thiết bị
+Chọn các thiết bị liên quan.
+Không có lớp
+Tô tất cả bằng màu đã chọn
+Ngôn ngữ ứng dụng
+Theo ngôn ngữ hệ thống
+Ngôn ngữ hệ thống:
+Nếu ngôn ngữ hệ thống không có sẵn, sẽ dùng tiếng Pháp.
+Chung
+Hiển thị danh sách nút
+(không có)
+Đặt
+Phát hiện các nút bên
+Học tất cả các phím
+Quên việc đã học
+Áp dụng hiệu ứng đèn này cho tất cả thiết bị
+Không có thông tin mức pin.
+Mở tiện ích đồng bộ hóa
+Tần suất thăm dò:
+Visualizer đã dừng.
+Visualizer đang chạy…
+Hãy chọn ít nhất một thiết bị.
+Gửi đến tai nghe
+Âm thanh sang rung phản hồi (thiết bị này)
+Chọn ngôn ngữ
+Khi màn hình tắt
+Khi không hoạt động trong (phút)
+OpenRazer không phát hiện thiết bị Razer nào.
+Cài đặt: thiết bị bị chặn, OpenRazer
+● Ánh xạ lại đang bật — tắt
+Nhấp vào cửa sổ mong muốn…
+Chương trình khác đang mở (3 giây)…
+Liên kết với một chương trình
+Thử phát hiện (3 giây)
+Cài đặt tiện ích mở rộng phát hiện của GNOME
+Ứng dụng đã cài đặt
+Hồ sơ được kích hoạt
+Lớp / app_id chứa
+Tiêu đề cửa sổ chứa
+Chuyển sang cửa sổ khác…
+Học các phím của bàn phím phụ
+Phát hiện các nút bên
+Bật lại hiệu ứng
+Hồ sơ và bố cục
+Chưa khả dụng
+Lựa chọn nhanh  ▾
+Xóa lớp đã chọn
+Dừng gửi đến các thiết bị
+Đặt lại lớp
+Tự động (tăng ích tự động)
+Bật cho các ứng dụng đã chọn
+Đồng bộ hóa nhiều thiết bị
+Chọn thiết bị tương thích của bạn:
+✔ Đã đồng bộ
+Thất bại:
+Đã ghép nối:
+Tùy chỉnh bộ đếm âm thanh
+Đặt lại về giá trị mặc định
+Tùy chỉnh biểu ngữ
+Trên
+Chọn biểu tượng cảm xúc
+Tìm kiếm
+Không có biểu tượng cảm xúc phù hợp.
+Tùy chỉnh dựa trên
+Cập nhật màn hình chính
+Đang cập nhật...
+Đang hủy...
+Thay đổi bộ cân bằng âm thanh
+Tùy chỉnh thông tin hệ thống
+Chọn hình ảnh
+Không thể đọc hình ảnh này.
+Trang web OpenRazer
+Xem tất cả người đóng góp (GitHub)
+Cài đặt OpenRazer
+Cập nhật OpenRazer
+Chưa gán phím nào.
+Ghi nhận
+Nhấn phím
+Gán phím
+Phím / nút gốc
+Hành động
+Phím sẽ không làm gì nữa.
+Chi tiết
+Gỡ bỏ phép gán
+Thêm phím
+Loại
+Phím
+Ghi macro
+Phát hiện cửa sổ (3 giây)
+Chế độ khởi chạy
+Chưa khả dụng trong ứng dụng này.
+Nhấp chuột trái (đã khóa)
+Lặp lại cuộn sang trái
+Ly hợp độ nhạy
+Nút chuột 5
+Nút chuột 4
+Lặp lại cuộn sang phải
+Đổi chế độ cuộn
+Chuyển qua các mức độ nhạy
+Hủy đồng bộ hóa
+Trình tối ưu trạng thái pin
+Độ nhạy (%)
+Thuộc tính âm thanh
+Chuẩn hóa âm thanh
+Tăng cường âm trầm
+Độ rõ giọng nói
+Cải thiện âm thanh
+Kiểm tra micro
+Cải thiện micro
+Bộ cân bằng micro
+Giám sát micro (hiệu ứng cục bộ)
+Cường độ rung phản hồi
+Nội dung có tích hợp Razer Sensa HD
+Hồ sơ rung phản hồi cho trò chơi
+Hiển thị màn hình chính
+Độ sáng màn hình OLED
+Thời gian hiển thị màn hình chính
+Giảm độ sáng màn hình OLED
+Tùy chọn thời gian chờ màn hình
+Tắt đèn
+Tiết kiệm năng lượng không dây
+Chế độ truy cập nhanh
+Màn hình chính
+Tiết kiệm năng lượng
+Bài trước
+Bàn phím phụ
+Quên các phím đã học của bàn phím phụ?
+Hiệu ứng ánh sáng
+Không thể xóa hồ sơ Global.
+Sang phải
+Sang trái
+Gỡ cài đặt tai nghe khỏi hồ sơ này
+(Không có trình bảo vệ màn hình)
+Âm thanh nổi
+Tùy chỉnh
+Cân bằng trò chơi/trò chuyện
+Mở cài đặt âm thanh hệ thống
+Cao
+Ngôn ngữ màn hình
+Hiệu ứng nâng cao
+Chưa khả dụng trên Linux.
+Trò chơi liên kết — hồ sơ theo ứng dụng
+Phát hiện
+Chọn một chương trình trong danh sách.
+Nhấp con lăn
+Nhấn phím này của bàn phím phụ…
+Nhấn nút này của chuột…
+Trước
+Hít thở ngẫu nhiên
+Phổ (màu theo tần số)
+Mật độ
+Tô màu mỗi LED mà bạn lướt qua.
+Thay thế vùng LED cùng màu.
+Tắt mỗi LED mà bạn lướt qua.
+Đã dừng gửi.
+Đã lưu và áp dụng cho các thiết bị.
+Hồ sơ mới
+Nhân bản hồ sơ
+Đổi tên hồ sơ…
+Tự động sắp xếp thiết bị
+Không phát hiện thiết bị nào.
+Không thể đổi tên hồ sơ Global.
+Phải giữ ít nhất một hồ sơ.
+Tên trống hoặc đã được sử dụng.
+Hướng ra ngoài / từ trái sang phải
+Hướng vào trong / từ phải sang trái
+Bắt đầu
+Vào những thời điểm ngẫu nhiên
+Khi nhấn bất kỳ phím nào
+Sau
+Đã tắt
+Thiết bị phát mặc định
+Một lần
+Lặp lại khi giữ phím
+Bật / tắt
+đang hoạt động
+đã kết nối
+đã ngắt kết nối
+không chỉ định
+qua bộ thu
+vừa xong
+Đưa thiết bị lại gần dongle HyperSpeed
+Hủy đồng bộ hóa
+Bật thiết bị và đưa lại gần dongle.
+Thông tin đa phương tiện
+Cỡ chữ
+Hướng cuộn
+Trung bình trên
+Được kiểm soát
+Cân bằng
+Âm thanh sang rung phản hồi: hồ sơ tùy chỉnh
+Lưu và đóng
+Trạng thái tai nghe
+Thông tin hệ thống
+Biểu ngữ
+% CPU
+Nhiệt độ CPU
+% GPU
+Nhiệt độ GPU
+Bộ nhớ
+Pin tai nghe
+Nguồn đầu vào
+Hiệu ứng cục bộ của micro
+Cân bằng trò chuyện
+Độ sáng ánh sáng
+Bật/tắt giám sát micro
+Mặc định
+↻  Theo chiều kim đồng hồ
+↺  Ngược chiều kim đồng hồ
+Tắt/bật tiếng
+Chế độ truy cập nhanh
+Nhấn giữ (2 giây)
+Nhấn giữ (5 giây)
+Bật chế độ đồng bộ hóa.
+Khoảng cách giữa các trang chiếu (giây)
+Hiển thị nhiệt độ
+Định dạng ngày
+Biểu tượng cảm xúc
+Nhập bản xem trước
+Chọn một mẫu tai nghe gốc.
+Thiết bị bị chặn
+Phím đa phương tiện
+Tất cả các nút
+Đã gán
+Nhấn + thả
+Thả
+Đã tắt
+Ánh xạ lại sang một phím
+Chạy macro
+Tắt phím
+● Ghi
+Hãy tạo hoặc chọn một macro trước.
+Hiện chưa thể gán thao tác nghiêng con lăn trên Linux.
+Hiện chưa thể gán thao tác xoay con lăn trên chuột.
+"Hồ sơ tiếp theo" do chính con chuột quản lý.
+"Chuyển chế độ cuộn" do chính con chuột quản lý.
+"Chuyển qua các mức độ nhạy" do chính con chuột quản lý.
+Nhấp vào một phím để lập trình lại; viền xanh = đã gán.
+Nhấp vào một phím của bàn phím phụ để lập trình lại (lần đầu, hãy nhấn phím vật lý để ứng dụng ghi nhớ); viền xanh = đã gán.
+Nhấp vào một nút để lập trình lại. Con lăn, nghiêng, DPI và hồ sơ do chính con chuột quản lý.
+Đèn của tấm lót chuột hiện chưa khả dụng.
+Đồng bộ HyperSpeed cho nhiều thiết bị
+Đã đồng bộ với <b>{}</b> — {} — pin: {}
+Khuếch đại các âm thanh nhỏ như tiếng bước chân hoặc tiếng thì thầm.
+Cải thiện âm trầm của thiết bị.
+Cải thiện chất lượng âm thanh để giọng nói rõ ràng và dễ hiểu.
+Lưu ý: mức âm trầm sẽ giảm.
+Đã lưu cải thiện âm thanh trong ứng dụng (chưa gửi tới tai nghe).
+Chuẩn hóa âm lượng giữ mức đầu ra ổn định bằng cách giảm tiếng ồn lớn đột ngột và tăng âm thanh nhỏ.
+Giọng nói rõ nét tách dải giọng nói của micro và tăng âm lượng.
+Chống ồn chủ động cho micro dùng một micro riêng để loại bỏ tiếng ồn xung quanh, cho giọng nói trong trẻo.
+Điều chỉnh ngưỡng đầu vào của micro. Ngưỡng thấp hơn sẽ thu được nhiều âm thanh hơn.
+Chưa hỗ trợ: hãy dùng cài đặt âm thanh của hệ thống để thử micro.
+Micro: âm lượng và tắt tiếng được áp dụng cho hệ thống; phần còn lại được lưu trong ứng dụng (chưa gửi tới tai nghe).
+Đã lưu hồ sơ rung phản hồi trong ứng dụng (chưa gửi tới tai nghe).
+Đã lưu hiệu ứng đèn trong ứng dụng (chưa gửi tới tai nghe).
+Đã lưu chế độ âm thanh trong ứng dụng (chưa gửi tới tai nghe).
+Đã lưu cân bằng game/chat trong ứng dụng (chưa gửi tới tai nghe).
+Nút tai nghe: đã lưu (chưa gửi tới tai nghe).
+Giữ phím này để dùng lớp Hypershift. Phím chỉ bị chặn khi lớp có ít nhất một thao tác gán.
+Không thể đổi nhấp chuột trái để tránh vô tình mất khả năng nhấp.
+Tạo hồ sơ liên kết với một chương trình: hồ sơ tự kích hoạt khi bạn dùng chương trình đó.
+Xóa hồ sơ "{}"?
+Hãy dùng tiện ích đồng bộ nhiều thiết bị để đồng bộ thiết bị.
+Khi đạt tỷ lệ phần trăm đã đặt, tấm lót chuột sẽ ngừng sạc thiết bị.
+Hiện không có thiết bị nào được ghép nối với bộ thu.
+Đèn theo âm thanh của máy tính (âm lượng và tần số).
+Razer Kraken V4 Pro — đèn hiện chưa khả dụng
+Visualizer cần "parec" (gói pulseaudio-utils) để đọc âm thanh của máy tính.
+Chọn một cài đặt âm thanh có sẵn hoặc tùy chỉnh theo ý bạn.
+Bộ chỉnh âm yêu thích của bạn được tải tự động khi trò chơi đứng đầu danh sách. Hồ sơ theo ứng dụng được đặt trong tab "Trò chơi liên kết".
+Bật để thử cài đặt âm thanh micro
+Nghe micro của bạn trực tiếp qua tai nghe mà không khuếch đại.
+Khi bật tùy chọn này, micro luôn hoạt động và thiết bị không vào chế độ tiết kiệm điện không dây.
+Cho phép bạn điều chỉnh cường độ rung phản hồi của thiết bị.
+Cài ứng dụng Razer Chroma để tùy chỉnh thêm trải nghiệm rung phản hồi với mô-đun Sensa HD.
+Chọn cách Razer Sensa HD Haptics chuyển âm thanh thành rung phản hồi, bằng cài đặt có sẵn hoặc tùy chỉnh.
+Hồ sơ âm thanh-rung yêu thích của bạn được tải tự động khi trò chơi ở phía trước. Hồ sơ theo ứng dụng được đặt trong tab "Trò chơi liên kết".
+Tùy chỉnh màn hình chính xuất hiện sau một thời gian không hoạt động. Hình ảnh và ảnh động cá nhân chưa được hỗ trợ: chỉ có các mẫu gốc.
+Tính năng này áp dụng cho toàn bộ màn hình OLED.
+Việc cập nhật ngôn ngữ màn hình OLED có thể mất tới 5 phút. Hãy đảm bảo thiết bị đã kết nối và không chạm vào tai nghe trong thời gian này.
+Tùy chỉnh thời gian chờ (giây) trước khi màn hình chính xuất hiện.
+Giảm độ sáng màn hình OLED sau (phút) không hoạt động.
+Đặt trình bảo vệ màn hình hiển thị khi màn hình OLED mờ đi.
+Đã gửi ngôn ngữ. Nếu màn hình vẫn hiển thị ngôn ngữ cũ, hãy tắt rồi bật lại tai nghe.
+Thất bại: {}. Hãy gửi lại (hoặc quay về tiếng Anh gốc).
+Thiết bị tắt sau (phút) không hoạt động khi dùng pin.
+{}: đã gửi tới tai nghe.
+Biểu tượng cảm xúc đang được gửi, hãy đợi vài giây.
+Biểu tượng cảm xúc: thất bại: {}
+Đã xóa cài đặt tai nghe khỏi hồ sơ "{}".
+"{}" không khả dụng: thiếu python-evdev ({}). Hãy cài đặt (gói python3-evdev) rồi khởi động lại ứng dụng.
+Alt + Tab và Alt + F4 hiện chưa khả dụng.
+Bàn phím phụ gửi các phím thông thường: ứng dụng cần biết vị trí nào là phím nào. Nhấp vào một vị trí để dạy, hoặc dạy tất cả cùng lúc.
+Con lăn (cuộn và nhấp) được cài đặt ở bảng bên phải; các thao tác này không cần học.
+Không thể gán lại phím: thiếu python-evdev ({}). Hãy cài đặt rồi khởi động lại ứng dụng.
+Đèn của tấm lót chuột hiện chưa khả dụng trong ứng dụng này.
+Cài đặt không khả dụng: {}
+Thất bại: {}
+Không gửi được tên bài hát: {}
+Đã gửi bộ đếm âm thanh tới tai nghe cùng các tùy chọn (thông tin phương tiện, vị trí, trình hiển thị, kiểu).
+Không thể lưu đèn: {}
+OpenRazer không cung cấp cài đặt đèn cho thiết bị này.
+Không gửi được thông tin hệ thống: {}
+tấm lót chuột (chỉ có "Tĩnh" và "Tắt")
+Chương trình này chưa có lớp cửa sổ được biết: hãy nhập vào tab "Trò chơi liên kết" để hồ sơ kích hoạt.
+Thao tác gán của mỗi thiết bị được đặt trong tab riêng khi chọn hồ sơ này: tự kích hoạt khi chương trình ở phía trước.
+Không phát hiện cửa sổ (xem README để biết công cụ cần thiết: trên GNOME Wayland cần tiện ích "Window Calls").
+Chọn một chương trình: hồ sơ tự kích hoạt khi chương trình ở phía trước.
+— không có phương pháp khả dụng: chỉ áp dụng hồ sơ Global.
+(cần tiện ích phát hiện: "Window Calls" hoặc của Lumen Control)
+Nhấn phím vật lý của bàn phím phụ tương ứng với vị trí được yêu cầu. Trình nền gán lại phím sẽ dừng trong khi học rồi khởi động lại.
+Nhấn nút vật lý được yêu cầu (từ phía trước ra sau của chuột). Trình nền gán lại phím sẽ dừng trong khi phát hiện rồi khởi động lại.
+{} đã được "{}" sử dụng. Hãy nhấn nút khác.
+Không có chuột nào đọc được: hãy kiểm tra bạn thuộc nhóm "input" (đăng xuất rồi đăng nhập lại sau khi cài đặt).
+Không truy cập được OpenRazer ({}). Trình nền openrazer-daemon có đang chạy không?
+Đã áp dụng: {}
+Nhấp hoặc kéo khung chữ nhật để chọn LED (Shift: thêm). Màu đã chọn được áp dụng cho vùng chọn.
+Kéo thiết bị đến nơi bạn muốn (nền di chuyển cùng).
+Hiệu ứng và màu chỉ được gửi tới thiết bị khi bạn nhấp "LƯU".
+Đã chọn {} LED
+Chỉ có một lớp tĩnh: nó giữ các màu bạn tô từng LED.
+Bắt đầu và kết thúc: chưa hoạt động (hiệu ứng phát liên tục).
+Đã lưu. Visualizer đang chạy: sẽ áp dụng khi dừng.
+Các thiết bị được hỗ trợ sẽ hoạt động như màn hình phản ứng với âm thanh khi phát nhạc hoặc phương tiện khác.
+Chưa khả dụng: Visualizer theo toàn bộ âm thanh của máy tính.
+Visualizer đang chạy: các thiết bị theo âm thanh.
+Visualizer cần "parec" (gói pulseaudio-utils) để đọc âm thanh.
+Đảm bảo thiết bị ở chế độ HyperSpeed (2.4 G)
+Đảm bảo thiết bị không kết nối bằng USB
+Rút đầu thu khỏi thiết bị nếu nó đang cắm vào hệ thống.
+Giữ một phím bất kỳ trên thiết bị để có thể phát hiện.
+Ghép nối hai thiết bị tương thích với một Razer HyperPolling Wireless Dongle để không gian chơi game gọn gàng, không dây.
+Đang tìm kiếm (khoảng 10 giây)… Các thiết bị đã ghép nối sẽ mất kết nối trong giây lát.
+Khi ghép nối, hãy đảm bảo các điều kiện sau:
+Không tìm thấy thiết bị. Hãy kiểm tra các điều kiện trên rồi thử lại (bàn phím: chuyển sang chế độ 2.4 G và giữ một phím trong khi tìm kiếm).
+Hiển thị tên bài hát và tên nghệ sĩ của nhạc hoặc phương tiện đang phát.
+Hiển thị dạng sóng phản ứng với âm thanh khi phát nhạc hoặc phương tiện.
+Mẹo: dùng cỡ chữ nhỏ hơn hoặc đổi kiểu chữ để hiển thị được nhiều văn bản hơn.
+Hồ sơ thiên về âm trầm sâu, phản hồi như loa siêu trầm. Được thiết kế để tăng cảm giác hiện diện của âm trầm qua cảm nhận cơ thể.
+Giọng nói hiếm khi kích hoạt rung phản hồi (kể cả chat trong game).
+Hồ sơ cân bằng, đắm chìm. Được tối ưu để phản hồi mượt ở cảnh êm và mạnh ở sự kiện cường độ cao.
+Giọng nói có thể kích hoạt nhẹ rung phản hồi (kể cả chat trong game).
+Hồ sơ nhạy, tối ưu sự đắm chìm và nhận biết không gian. Các sự kiện nhiều hành động sẽ sống động và chân thực hơn.
+Giọng nói có thể kích hoạt rung phản hồi thường xuyên (kể cả chat trong game).
+Đang xóa ngôn ngữ trước (khoảng 10 giây)…
+Vui lòng đợi trong khi màn hình thiết bị được cập nhật.
+Giữ thiết bị kết nối và Lumen Control chạy trong khi cập nhật.
+Nhấp con lăn sẽ chuyển qua các chế độ đang bật. Nếu chỉ bật âm lượng, nó sẽ tắt tiếng.
+Chuyển nguồn âm thanh: 2.4 GHz > Bluetooth > Nguồn hỗn hợp.
+Bật hoặc tắt chế độ chơi game Bluetooth (âm thanh độ trễ thấp).
+Lựa chọn được lưu trong ứng dụng. Việc gửi chức năng này tới tai nghe chưa được hỗ trợ: tai nghe giữ chức năng hiện tại.
+Các ô đã chọn (ô trống vẫn để trống) và khoảng cách sẽ được gửi tới tai nghe. Synapse không gửi đơn vị và định dạng tới tai nghe: chúng được lưu tại đây.
+THÔNG TIN HỆ THỐNG  (nhấp vào dữ liệu để thêm vào vị trí trống đầu tiên)
+Nhập bản xem trước từ ảnh chụp Synapse…
+Không nhận ra hình thu nhỏ: hãy chụp toàn bộ cửa sổ Synapse, không phóng to.
+Trình nền chặn các bàn phím/chuột có tên chứa một trong các từ sau (phân tách bằng dấu phẩy):
+Đang cập nhật (cần mật khẩu, vài phút)…
+OpenRazer chưa được cài đặt. Nếu không có, đèn, DPI và pin sẽ không khả dụng.
+Cài đặt tự động chỉ khả dụng với apt (Ubuntu/Debian). Nếu không, hãy làm theo hướng dẫn tại openrazer.github.io.
+● Trình nền đang chạy — cửa sổ: {} — hồ sơ đang bật: {} — {} thiết bị bị chặn
+○ Trình nền gán lại phím đã dừng — hãy chạy "lumen-remap" trong terminal (hoặc bật khi khởi động). Cài đặt vẫn được lưu.
+{} thao tác gán phím dùng macro này sẽ bị xóa.
+{} sự kiện
+Xóa macro "{}"?{}
+Không phát hiện cửa sổ (xem README để biết công cụ cần thiết).
+Trái
+Phải
+Đế tai nghe
+Phụ kiện
+Lớp
+Lên
+Xuống
+Quang phổ (cầu vồng)
+Ngôi sao
+Âm trầm (nhịp)
+Âm lượng (màu đã chọn)
+Chu kỳ quang phổ
+Bộ đếm âm thanh
+Ảnh hưởng của môi trường
+Hoạt ảnh
+Hình ảnh
+Nhấn (giữ)
+Động
+Cổng thoại
+Khử ồn micro
+Chuẩn hóa âm lượng
+Chọn màu
+Tên bản sao:
+Hồ sơ trò chơi
+Đang khởi động…
+Bàn phím Tartarus
+Hãy dạy ứng dụng phím này của bàn phím trước.
+Bộ trộn âm lượng
+Thêm trò chuyện
+Thêm trò chơi
+Đổi tên hồ sơ
+Đổi tên lớp
+Dừng hiệu ứng
+(đã khóa)
+Tìm thiết bị
+Cá nhân (từ Synapse)
+Vị trí hình ảnh
+Kiểu phông chữ
+{} ký tự
+Pin máy tính xách tay
+Nút điều khiển
+Định dạng giờ
+Chọn hoạt ảnh
+Văn bản của bạn…
+Ảnh chụp màn hình Synapse
+Số của hình thu nhỏ đầu tiên
+Biểu tượng cảm xúc: đã gửi đến tai nghe.
+Biểu tượng cảm xúc động: đang gửi đến tai nghe (khoảng 2 phút, không chạm vào hộp)…
+Biểu tượng cảm xúc: đang gửi đến tai nghe (khoảng mười giây)…
+Điều chỉnh âm lượng đầu ra âm thanh mặc định của hệ thống (không chỉ loa).
+Không tìm thấy công cụ âm thanh (wpctl hoặc pactl): không thể chỉnh âm lượng ở đây.
+Không có thiết bị nào được đồng bộ (hoặc không đọc được tấm lót chuột). Hãy dùng tiện ích đồng bộ.
+trạng thái không xác định
+Hồ sơ ánh sáng:
+Phát hiện cửa sổ đang hoạt động: {}
+Xong.
+Đang áp dụng ngôn ngữ…
+Đang chuẩn bị màn hình…
+Đừng chạm vào tai nghe trong khi gửi (khoảng 5 phút).
+Tên macro:
+Thời lượng (ms):
+Phím đích không hợp lệ.
+Hãy tạo macro trước (tab Macro).
+{} sự kiện
+Cập nhật thất bại hoặc đã bị hủy.
+Phiên bản đã cài: <b>{}</b>  —  mới nhất
+Phiên bản đã cài: <b>{}</b>
+Đã bật mức DPI {}.
+Tần số: {} Hz.
+Độ sáng: {} %.
+Giới hạn đã lưu trong tấm lót chuột: {} % (đã bật).
+Giới hạn đã lưu trong tấm lót chuột: {} % (đã tắt).
+Hiệu ứng nhanh là các cài đặt sẵn có thể lưu trong hồ sơ của thiết bị. Hiệu ứng ánh sáng của tai nghe được lưu trong ứng dụng nhưng chưa được gửi đến tai nghe.
+Đang hủy đồng bộ {}…
+Không thể đọc thiết bị: {}
+Đã lưu {} bản xem trước vào {}.
+Đã đồng bộ với <b>{}</b>
+Hồ sơ ánh sáng mới "{}"
+Xóa "{}" (ánh sáng và hồ sơ thiết bị)?
+Đã hủy đồng bộ {}.
+{} vẫn đang được ghép đôi.
+{}: đã gửi, nhưng tai nghe không xác nhận.
+Cửa sổ được phát hiện: {}
+Tiêu đề: {}
+Không phát hiện cửa sổ nào. Trên GNOME Wayland, hãy cài tiện ích mở rộng "Window Calls"; trên X11, cài gói x11-utils (xprop).
+Tổ hợp phím
+Nhấn phím hoặc nút chuột…
+Đang ghi: hãy gõ chuỗi phím của bạn vào cửa sổ này,
+rồi nhấp vào "Kết thúc".
+Hồ sơ Toàn cục: luôn bật; hồ sơ ứng dụng được chồng lên trên và thắng khi xung đột.
+Hồ sơ này được kích hoạt khi cửa sổ phía trước khớp. Hồ sơ không có ứng dụng và không có tiêu đề sẽ không bao giờ được kích hoạt.
+Macro được gắn với một phím hoặc nút chuột từ trang của thiết bị (nhấp vào phím → "Chạy macro"). Việc ghi sẽ bắt các phím gõ trong cửa sổ ghi.
+Trong Synapse, mở cửa sổ "Tùy chỉnh {}" và chụp ảnh màn hình cửa sổ đó (các hình thu nhỏ phải hiện đầy đủ). Nếu danh sách cuộn, hãy chụp ảnh thứ hai sau khi cuộn.
+Sau đó chọn tệp.
+Đã nhận diện {} hình thu nhỏ. Số của hình đầu tiên (trên cùng bên trái) trong ảnh này là bao nhiêu? (1 nếu danh sách ở trên cùng)
+OpenRazer là một dự án cộng đồng tự do (GPLv2), không liên kết với Razer Inc.
+• Luca Weiss (z3ntu) — người phụ trách dự án
+• Terry Cain — người tạo ra daemon và các trình điều khiển gốc
+• Nhóm OpenRazer cùng tất cả người đóng góp và người thử nghiệm.
+Danh sách đầy đủ người đóng góp có trên GitHub.
+OpenRazer đã được cài đặt / mới nhất. Hãy đăng nhập lại hoặc khởi động lại nếu đây là lần cài đầu tiên.
+Đặt màn hình tai nghe {}?
+Việc gửi mất khoảng 5 phút. Đừng rút hay tắt tai nghe trong thời gian này.
+sang tiếng Pháp
+sang tiếng Anh (gốc)
+sang tiếng Trung
+Chuột của bạn có ba nút bên hông. Nếu một nút không khớp với hình đúng, hãy nhấp "Phát hiện" rồi nhấn từng nút theo thứ tự từ trước ra sau. Nút không phản ứng khi phát hiện sẽ không gửi sự kiện nào (ví dụ: bộ ly hợp độ nhạy do chính chuột quản lý): không thể ánh xạ lại ở đây.
+Đang gửi ngôn ngữ: {} %
+Đồng bộ tự động dễ dàng
+Hồ sơ âm thanh sang haptic
+Cài đặt Razer Chroma
+đang ngủ
+đang hoạt động
+không rõ
+không rõ
+dữ liệu cũ
+thấy lần cuối {}
+đọc lúc {}
+{} {} trước
+giờ
+giờ
+phút
+phút
+giây
+giây
+ngày
+ngày
+tuần
+tuần
+Phiên bản đã cài: <b>{}</b>{}
+—  đã cập nhật
+—  phiên bản có sẵn: <b>{}</b>

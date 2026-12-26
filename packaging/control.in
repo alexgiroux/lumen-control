@@ -1,0 +1,15 @@
+Package: lumen-control
+Version: @VERSION@
+Architecture: all
+Section: utils
+Priority: optional
+Maintainer: alexgiroux <alexgiroux@users.noreply.github.com>
+Depends: python3 (>= 3.11), python3-pyqt6, python3-evdev, python3-dbus, python3-openrazer, openrazer-daemon, udev
+Recommends: openrazer-meta, pulseaudio-utils, wireplumber, alsa-utils, pkexec
+Homepage: https://github.com/alexgiroux/lumen-control
+Description: Lighting, key remapping, macros and profiles for Razer devices
+ Graphical application for Razer devices on Linux, based on OpenRazer.
+ Per-LED lighting studio with effect layers, audio visualizer, key and
+ mouse button remapping, macros and per-application profiles.
+ .
+ Not affiliated with or endorsed by Razer Inc.

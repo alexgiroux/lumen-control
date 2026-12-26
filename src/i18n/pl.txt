@@ -1,0 +1,635 @@
+Makro
+Makra
+Powiązane gry
+Wykryte urządzenia
+Urządzenia peryferyjne
+Ustawienia
+Podziękowania
+Język
+Dostosuj
+Wydajność
+Podświetlenie
+Zasilanie
+Dźwięk
+Ulepszenie
+Mikrofon
+Haptyka
+Wyświetlacz OLED
+Korektor
+Efekty
+Studio
+Standardowy
+Profil
+Nowy profil…
+Duplikuj profil…
+Usuń profil
+Zarządzaj profilami aplikacji…
+Powiąż z programem…
+Profil podświetlenia
+Brak (nie zmieniaj podświetlenia)
+Nazwa profilu:
+Ta nazwa już istnieje.
+Profile aplikacji
+Użyj tego profilu
+Utwórz profil dla tej aplikacji
+Aplikacja
+Program
+Szukaj aplikacji…
+Zapisz
+Anuluj
+Zastosuj
+Usuń
+Zmień nazwę
+Duplikuj
+Resetuj
+Odśwież
+Uruchom
+Zatrzymaj
+Wyłącz
+Zakończ
+Otwórz Lumen Control
+Dodaj
+Wyczyść
+Zmień
+Zakończ
+Pauza
+Klawiatura
+Mysz
+Pad klawiszy
+Podkładka pod mysz
+Słuchawki
+Głośniki
+Bateria
+Jasność
+Głośność
+Kliknięcie lewym
+Kliknięcie prawym
+Kliknięcie kółkiem
+Przewiń w górę
+Przewiń w dół
+Następny profil
+Tryb gamingowy
+Gdy tryb Gaming jest włączony:
+Wyłącz klawisz Windows
+Wyłącz klawisz Menu
+Wyłącz Alt + Tab
+Wyłącz Alt + F4
+Wartości domyślne
+Czułość (DPI)
+Częstotliwość odpytywania
+Ładowanie
+Na baterii
+Mikrofon
+Korektor dźwięku
+Wygaszacz ekranu
+Język wyświetlacza OLED
+Synchronizacja
+Nie wykryto urządzeń
+Przyciski boczne
+Klawisz oryginalny
+Nowe makro
+Efekt
+Kolor
+Kierunek
+Tryb
+Prędkość
+Czas trwania
+Statyczny
+Oddychanie
+Cykl kolorów
+Fala
+Kołowy
+Ogień
+Reaktywny
+Falowanie
+Przypływ
+Losowy
+Czerwony
+Zielony
+Niebieski
+Wyłączony
+Ciepły
+Zimny
+Wolno
+Szybko
+Niski
+Wysoki
+Warstwy efektów
+Dodaj efekt
+Zaznaczenie
+Ołówek
+Wypełnij
+Przenieś
+Gumka
+Zaznacz wszystko
+Brak zaznaczenia
+Wyłącz wszystko
+Cofnij (Ctrl+Z)
+Ponów (Ctrl+Y)
+Dopasuj
+Właściwości
+Podgląd
+Wizualizacja
+Tło
+Tło reaktywne
+Wygaszanie
+Skala
+Wzory
+Urządzenia
+Wybierz urządzenia, których to dotyczy.
+Brak warstwy
+Wypełnij wszystko wybranym kolorem
+Język aplikacji
+Używaj języka systemu
+Język systemu:
+Jeśli język systemu jest niedostępny, używany jest francuski.
+Ogólne
+Pokaż listę przycisków
+(brak)
+Ustaw
+Wykryj przyciski boczne
+Naucz wszystkich klawiszy
+Zapomnij naukę
+Zastosuj to oświetlenie do wszystkich urządzeń
+Poziom baterii niedostępny.
+Otwórz narzędzie synchronizacji
+Częstotliwość odpytywania:
+Visualizer zatrzymany.
+Visualizer działa…
+Wybierz co najmniej jedno urządzenie.
+Wyślij do słuchawek
+Dźwięk na haptykę (to urządzenie)
+Wybierz język
+Gdy ekran jest wyłączony
+Przy bezczynności przez (minuty)
+OpenRazer nie wykrył żadnego urządzenia Razer.
+Ustawienia: przechwycone urządzenia, OpenRazer
+● Zmiana mapowania aktywna — wyłącz
+Kliknij wybrane okno…
+Inny otwarty program (3 s)…
+Powiąż z programem
+Przetestuj wykrywanie (3 s)
+Zainstaluj rozszerzenie wykrywania GNOME
+Zainstalowane aplikacje
+Aktywowany profil
+Klasa / app_id zawiera
+Tytuł okna zawiera
+Przełącz się na inne okno…
+Uczenie klawiszy padu
+Wykrywanie przycisków bocznych
+Włącz efekt ponownie
+Profile i układ
+Jeszcze niedostępne
+Szybkie wybory  ▾
+Usuń wybraną warstwę
+Zatrzymaj wysyłanie do urządzeń
+Zresetuj warstwę
+Auto (automatyczne wzmocnienie)
+Włącz dla wybranych aplikacji
+Synchronizacja wielu urządzeń
+Wybierz swoje zgodne urządzenie:
+✔ Zsynchronizowano
+Niepowodzenie:
+Sparowano:
+Dostosuj licznik dźwięku
+Przywróć wartości domyślne
+Dostosuj baner
+Góra
+Wybierz emotikonę
+Szukaj
+Żadna emotikona nie pasuje.
+Dostosuj na podstawie
+Aktualizacja ekranu głównego
+Trwa aktualizacja...
+Trwa anulowanie...
+Zmień korektor dźwięku
+Dostosuj informacje o systemie
+Wybierz obraz
+Nie można odczytać tego obrazu.
+Strona OpenRazer
+Zobacz wszystkich współtwórców (GitHub)
+Zainstaluj OpenRazer
+Zaktualizuj OpenRazer
+Nie przypisano żadnego klawisza.
+Przechwyć
+Naciśnij klawisz
+Przypisanie klawisza
+Klawisz / przycisk źródłowy
+Akcja
+Klawisz nie będzie już nic robić.
+Szczegóły
+Usuń przypisanie
+Dodaj klawisz
+Typ
+Klawisz
+Nagrywanie makra
+Wykryj okno (3 s)
+Tryb uruchamiania
+Jeszcze niedostępne w tej aplikacji.
+Kliknięcie lewym (zablokowane)
+Powtarzaj przewijanie w lewo
+Sprzęgło czułości
+Przycisk myszy 5
+Przycisk myszy 4
+Powtarzaj przewijanie w prawo
+Zmień tryb przewijania
+Przełączaj poziomy czułości
+Anulowanie synchronizacji
+Optymalizator stanu baterii
+Czułość (%)
+Właściwości dźwięku
+Normalizacja dźwięku
+Wzmocnienie basów
+Wyrazistość głosu
+Poprawa dźwięku
+Test mikrofonu
+Poprawa mikrofonu
+Korektor mikrofonu
+Monitorowanie mikrofonu (efekt lokalny)
+Intensywność haptyczna
+Treści z wbudowanym Razer Sensa HD
+Profile haptyczne dla gier
+Wyświetlanie ekranu głównego
+Jasność ekranu OLED
+Czas wyświetlania ekranu głównego
+Zmniejsz jasność ekranu OLED
+Opcje limitu czasu ekranu
+Wyłącz oświetlenie
+Bezprzewodowa oszczędność energii
+Tryby szybkiego dostępu
+Ekran główny
+Oszczędzanie energii
+Poprzedni utwór
+Pad
+Zapomnieć wyuczone klawisze padu?
+Efekty oświetlenia
+Profilu Global nie można usunąć.
+W prawo
+W lewo
+Usuń ustawienia słuchawek z tego profilu
+(Brak wygaszacza ekranu)
+Stereo
+Własny
+Balans gra/czat
+Otwórz ustawienia dźwięku systemu
+Wysoka
+Język ekranu
+Efekty zaawansowane
+Jeszcze niedostępne w systemie Linux.
+Powiązane gry — profile dla aplikacji
+Wykrywanie
+Wybierz program z listy.
+Kliknięcie kółka
+Naciśnij ten klawisz padu…
+Naciśnij ten przycisk myszy…
+Poprzedni
+Losowe oddychanie
+Widmo (kolor zależny od częstotliwości)
+Gęstość
+Koloruje każdą diodę LED, nad którą przejdziesz.
+Zastępuje obszar diod LED w tym samym kolorze.
+Wyłącza każdą diodę LED, nad którą przejdziesz.
+Wysyłanie zatrzymane.
+Zapisano i zastosowano do urządzeń.
+Nowy profil
+Duplikuj profil
+Zmień nazwę profilu…
+Ułóż urządzenia automatycznie
+Nie wykryto żadnego urządzenia.
+Nazwy profilu Global nie można zmienić.
+Trzeba zachować co najmniej jeden profil.
+Nazwa jest pusta lub już używana.
+Na zewnątrz / od lewej do prawej
+Do środka / od prawej do lewej
+Początek
+W losowych momentach
+Po każdym naciśnięciu klawisza
+Po
+Wyłączone
+Domyślne urządzenie odtwarzania
+Raz
+Powtarzaj, dopóki klawisz jest przytrzymany
+Przełącz włącz / wyłącz
+aktywne
+połączone
+rozłączone
+nie podano
+przez odbiornik
+przed chwilą
+Zbliż urządzenie do klucza HyperSpeed
+Anuluj synchronizację
+Włącz urządzenie i zbliż je do klucza.
+Informacje o multimediach
+Rozmiar czcionki
+Kierunek przewijania
+Wyższy środek
+Kontrolowany
+Zrównoważony
+Dźwięk na haptykę: profil własny
+Zapisz i zamknij
+Stan słuchawek
+Informacje o systemie
+Baner
+% CPU
+Temperatura CPU
+% GPU
+Temperatura GPU
+Pamięć
+Bateria słuchawek
+Źródło wejścia
+Lokalny efekt mikrofonu
+Balans czatu
+Jasność oświetlenia
+Włącz/wyłącz monitorowanie mikrofonu
+Domyślny
+↻  Zgodnie z ruchem wskazówek zegara
+↺  Przeciwnie do ruchu wskazówek zegara
+Wycisz/Wyłącz wyciszenie
+Tryby szybkiego dostępu
+Przytrzymaj (2 s)
+Przytrzymaj (5 s)
+Włącz tryb synchronizacji.
+Odstęp między slajdami (s)
+Wyświetlanie temperatury
+Format daty
+Emotikona
+Importuj podglądy
+Wybierz oryginalny model słuchawek.
+Przechwycone urządzenia
+Klawisz multimedialny
+Wszystkie przyciski
+Przypisany
+Naciśnięcie + zwolnienie
+Zwolnienie
+Wyłączony
+Przemapuj na klawisz
+Uruchom makro
+Wyłącz klawisz
+● Nagraj
+Najpierw utwórz lub wybierz makro.
+Przechylenie kółka nie może jeszcze być przypisane w systemie Linux.
+Obrót kółka nie może jeszcze być przypisany w myszy.
+„Następny profil” jest obsługiwany przez samą mysz.
+„Przełącz tryb przewijania” jest obsługiwane przez samą mysz.
+„Przełączaj poziomy czułości” jest obsługiwane przez samą mysz.
+Kliknij klawisz, aby go przeprogramować; zielona ramka = przypisany.
+Kliknij klawisz padu, aby go przeprogramować (za pierwszym razem naciśnij fizyczny klawisz, aby aplikacja go poznała); zielona ramka = przypisany.
+Kliknij przycisk, aby go przeprogramować. Kółko, przechylenie, DPI i profil są obsługiwane przez samą mysz.
+Podświetlenie podkładki pod mysz nie jest jeszcze dostępne.
+Synchronizacja HyperSpeed dla wielu urządzeń
+Zsynchronizowano z <b>{}</b> — {} — bateria: {}
+Wzmacnia ciche dźwięki, takie jak kroki czy szepty.
+Poprawia niskie dźwięki w Twoim urządzeniu.
+Poprawia jakość dźwięku, aby rozmowy były wyraźne i zrozumiałe.
+Uwaga: poziom basów zostanie obniżony.
+Ulepszenie dźwięku zapisano w aplikacji (jeszcze nie wysłano do zestawu słuchawkowego).
+Normalizacja głośności utrzymuje stały poziom wyjściowy, redukując nagłe głośne dźwięki i podbijając ciche.
+Wyrazistość głosu wyodrębnia pasmo głosu z mikrofonu i zwiększa jego głośność.
+Aktywne tłumienie szumów mikrofonu używa osobnego mikrofonu do eliminacji szumów otoczenia i zapewnia krystalicznie czystą komunikację.
+Ustaw próg wejścia mikrofonu. Niższy próg pozwala nagrywać więcej dźwięków.
+Jeszcze nieobsługiwane: użyj ustawień dźwięku systemu, aby przetestować mikrofon.
+Mikrofon: głośność i wyciszenie zastosowano w systemie; resztę zapisano w aplikacji (jeszcze nie wysłano do zestawu słuchawkowego).
+Profil haptyczny zapisano w aplikacji (jeszcze nie wysłano do zestawu słuchawkowego).
+Oświetlenie zapisano w aplikacji (jeszcze nie wysłano do zestawu słuchawkowego).
+Tryb audio zapisano w aplikacji (jeszcze nie wysłano do zestawu słuchawkowego).
+Balans gra/czat zapisano w aplikacji (jeszcze nie wysłano do zestawu słuchawkowego).
+Przycisk zestawu słuchawkowego: zapisano (jeszcze nie wysłano do zestawu słuchawkowego).
+Przytrzymaj ten klawisz, aby użyć warstwy Hypershift. Jest przechwytywany tylko wtedy, gdy warstwa ma co najmniej jedno przypisanie.
+Lewego kliknięcia nie można zmienić, aby nie stracić kliknięcia przez pomyłkę.
+Utwórz profil powiązany z programem: włącza się automatycznie, gdy z niego korzystasz.
+Usunąć profil „{}”?
+Użyj narzędzia synchronizacji wielu urządzeń, aby zsynchronizować urządzenie.
+Po osiągnięciu ustawionego procentu podkładka przestaje ładować urządzenie.
+Obecnie do odbiornika nie jest sparowane żadne urządzenie.
+Oświetlenie podąża za dźwiękiem komputera (głośność i częstotliwości).
+Razer Kraken V4 Pro — oświetlenie nie jest jeszcze dostępne
+Visualizer potrzebuje „parec” (pakiet pulseaudio-utils), aby odczytywać dźwięk komputera.
+Wybierz ustawienie audio lub dostosuj je do swoich upodobań.
+Ulubiony korektor dźwięku ładuje się automatycznie, gdy gra jest na początku listy. Profile dla poszczególnych aplikacji ustawia się na karcie „Powiązane gry”.
+Włącz, aby przetestować ustawienia audio mikrofonu
+Słuchaj swojego mikrofonu bezpośrednio w zestawie słuchawkowym, bez wzmocnienia.
+Gdy ta opcja jest włączona, mikrofon pozostaje aktywny, a urządzenie nie przechodzi w tryb bezprzewodowego oszczędzania energii.
+Pozwala dostosować intensywność wibracji urządzenia.
+Zainstaluj aplikację Razer Chroma, aby jeszcze bardziej dostosować wrażenia haptyczne za pomocą modułu Sensa HD.
+Wybierz, jak Razer Sensa HD Haptics zamienia dźwięk na wibracje, używając ustawień wstępnych lub własnych.
+Ulubiony profil dźwięk–haptyka ładuje się automatycznie, gdy gra jest na pierwszym planie. Profile dla poszczególnych aplikacji ustawia się na karcie „Powiązane gry”.
+Dostosuj ekran główny, który pojawia się po okresie bezczynności. Własne obrazy i animacje nie są jeszcze obsługiwane: dostępne są tylko oryginalne szablony.
+Ta funkcja dotyczy całego ekranu OLED.
+Aktualizacja języka ekranu OLED może potrwać do 5 minut. Upewnij się, że urządzenie jest podłączone, i nie dotykaj zestawu słuchawkowego w tym czasie.
+Dostosuj opóźnienie (w sekundach) przed pojawieniem się ekranu głównego.
+Zmniejsz jasność ekranu OLED po (minutach) bezczynności.
+Ustaw wygaszacz ekranu wyświetlany po przyciemnieniu ekranu OLED.
+Język wysłany. Jeśli ekran nadal pokazuje stary język, wyłącz i ponownie włącz zestaw słuchawkowy.
+Niepowodzenie: {}. Spróbuj wysłać ponownie (lub wróć do oryginalnego angielskiego).
+Urządzenie wyłącza się po (minutach) bezczynności podczas pracy na baterii.
+{}: wysłano do zestawu słuchawkowego.
+Emotikona jest już wysyłana, poczekaj kilka sekund.
+Emotikona: niepowodzenie: {}
+Usunięto ustawienia zestawu słuchawkowego z profilu „{}”.
+„{}” jest niedostępne: brak python-evdev ({}). Zainstaluj go (pakiet python3-evdev) i uruchom aplikację ponownie.
+Alt + Tab i Alt + F4 nie są jeszcze dostępne.
+Pad wysyła zwykłe klawisze: aplikacja musi wiedzieć, która pozycja to który klawisz. Kliknij pozycję, aby ją nauczyć, lub naucz wszystkie naraz.
+Kółko (przewijanie i kliknięcie) ustawia się w prawym panelu; tych akcji nie trzeba uczyć.
+Przemapowanie jest niedostępne: brak python-evdev ({}). Zainstaluj go i uruchom aplikację ponownie.
+Podświetlenie podkładki pod mysz nie jest jeszcze dostępne w tej aplikacji.
+Ustawienie niedostępne: {}
+Niepowodzenie: {}
+Nie wysłano tytułu utworu: {}
+Licznik audio wysłano do zestawu słuchawkowego wraz z opcjami (informacje o multimediach, pozycja, wizualizator, styl).
+Nie można zapisać oświetlenia: {}
+OpenRazer nie udostępnia ustawień oświetlenia dla tego urządzenia.
+Nie wysłano informacji o systemie: {}
+podkładka (dostępne tylko „Statyczny” i „Wyłączony”)
+Ten program nie ma znanej klasy okna: wpisz ją na karcie „Powiązane gry”, aby profil się włączał.
+Przypisania każdego urządzenia ustawia się na jego karcie przy wybranym tym profilu: włącza się automatycznie, gdy program jest na pierwszym planie.
+Nie wykryto okna (wymagane narzędzia znajdziesz w README: w GNOME Wayland potrzebne jest rozszerzenie „Window Calls”).
+Wybierz program: profil włączy się automatycznie, gdy będzie na pierwszym planie.
+— brak dostępnych metod: stosowany jest tylko profil Global.
+(wymagane rozszerzenie wykrywania: „Window Calls” lub rozszerzenie Lumen Control)
+Naciśnij fizyczny klawisz padu odpowiadający żądanej pozycji. Demon przemapowania zatrzymuje się na czas uczenia, po czym uruchamia się ponownie.
+Naciśnij żądany fizyczny przycisk (od przodu do tyłu myszy). Demon przemapowania zatrzymuje się na czas wykrywania, po czym uruchamia się ponownie.
+{} jest już używany przez „{}”. Naciśnij inny przycisk.
+Brak czytelnej myszy: sprawdź, czy należysz do grupy „input” (po instalacji wyloguj się i zaloguj ponownie).
+OpenRazer jest niedostępny ({}). Czy demon openrazer-daemon działa?
+Zastosowano: {}
+Kliknij lub zaznacz prostokąt, aby wybrać diody LED (Shift: dodaj). Wybrany kolor jest stosowany do zaznaczenia.
+Przeciągnij urządzenie, gdzie chcesz (tło porusza się razem z nim).
+Efekty i kolory są wysyłane do urządzeń dopiero po kliknięciu „ZAPISZ”.
+Wybrano diod LED: {}
+Jest tylko jedna warstwa statyczna: zachowuje kolory malowane dioda po diodzie.
+Początek i koniec: jeszcze nieaktywne (efekt odtwarza się w sposób ciągły).
+Zapisano. Visualizer działa: zostanie zastosowany po zatrzymaniu.
+Obsługiwane urządzenia będą działać jak wyświetlacz reagujący na dźwięk podczas odtwarzania muzyki lub innych multimediów.
+Jeszcze niedostępne: Visualizer podąża za całym dźwiękiem komputera.
+Visualizer działa: urządzenia podążają za dźwiękiem.
+Visualizer potrzebuje „parec” (pakiet pulseaudio-utils), aby odczytywać dźwięk.
+Upewnij się, że urządzenie jest w trybie HyperSpeed (2,4 G)
+Upewnij się, że urządzenie nie jest podłączone przez USB
+Wyjmij klucz z urządzenia, jeśli jest podłączony do systemu.
+Przytrzymaj dowolny klawisz na urządzeniu, aby mogło zostać wykryte.
+Sparuj dwa zgodne urządzenia z jednym Razer HyperPolling Wireless Dongle, aby utrzymać porządek i brak kabli na stanowisku do gier.
+Wyszukiwanie (ok. 10 s)… Już sparowane urządzenia na chwilę się rozłączą.
+Podczas parowania upewnij się, że spełnione są te warunki:
+Nie znaleziono urządzenia. Sprawdź powyższe warunki i spróbuj ponownie (klawiatura: przełącz na tryb 2,4 G i przytrzymaj klawisz podczas wyszukiwania).
+Wyświetla tytuł utworu i nazwę wykonawcy odtwarzanej muzyki lub multimediów.
+Wyświetla przebiegi reagujące na dźwięk podczas odtwarzania muzyki lub multimediów.
+Wskazówka: użyj mniejszego rozmiaru czcionki lub zmień rodzaj czcionki, aby wyświetlić więcej tekstu.
+Profil z głębokim basem i reakcją podobną do subwoofera. Zaprojektowany, by zwiększyć obecność basów dzięki odczuciom fizycznym.
+Głos rzadko wyzwala wibracje (w tym czat w grze).
+Wciągający i zrównoważony profil. Zoptymalizowany pod kątem łagodnej reakcji w spokojnych scenach i silnej przy intensywnych wydarzeniach.
+Głos może lekko wyzwalać wibracje (w tym czat w grze).
+Responsywny profil optymalizujący immersję i świadomość przestrzenną. Wydarzenia pełne akcji są bardziej żywe i realistyczne.
+Głos może często wyzwalać wibracje (w tym czat w grze).
+Usuwanie poprzedniego języka (ok. 10 sekund)…
+Poczekaj, aż ekran urządzenia zostanie zaktualizowany.
+Podczas aktualizacji pozostaw urządzenie podłączone, a Lumen Control uruchomiony.
+Kliknięcie kółka przełącza aktywne tryby. Jeśli aktywna jest tylko głośność, wycisza dźwięk.
+Przełączanie źródła dźwięku: 2,4 GHz > Bluetooth > Źródła mieszane.
+Włącz lub wyłącz tryb gamingowy Bluetooth (dźwięk o niskim opóźnieniu).
+Wybór jest zapisywany w aplikacji. Wysyłanie tej funkcji do zestawu słuchawkowego nie jest jeszcze obsługiwane: zestaw zachowuje bieżącą funkcję.
+Wybrane komórki (puste pozostają puste) i odstęp są wysyłane do zestawu słuchawkowego. Synapse nie wysyła jednostek i formatów do zestawu: są przechowywane tutaj.
+INFORMACJE O SYSTEMIE  (kliknij dane, aby dodać je w pierwszym wolnym miejscu)
+Importuj podgląd ze zrzutu Synapse…
+Nie rozpoznano miniatur: zrób zrzut całego okna Synapse bez powiększenia.
+Demon przechwytuje klawiatury/myszy, których nazwa zawiera jedno z tych słów (rozdzielone przecinkami):
+Aktualizacja (zostaniesz poproszony o hasło, kilka minut)…
+OpenRazer nie jest zainstalowany. Bez niego oświetlenie, DPI i bateria są niedostępne.
+Automatyczna instalacja jest dostępna tylko z apt (Ubuntu/Debian). W przeciwnym razie postępuj zgodnie z instrukcjami na openrazer.github.io.
+● Demon aktywny — okno: {} — aktywne profile: {} — przechwycone urządzenia: {}
+○ Demon przemapowania zatrzymany — uruchom „lumen-remap” w terminalu (lub włącz przy starcie). Ustawienia i tak są zapisywane.
+Zostanie usuniętych przypisań klawiszy używających tego makra: {}.
+Zdarzeń: {}
+Usunąć makro „{}”?{}
+Nie wykryto okna (wymagane narzędzia znajdziesz w README).
+Lewo
+Prawo
+Baza słuchawek
+Akcesorium
+Warstwa
+Góra
+Dół
+Widmo (tęcza)
+Gwiazdy
+Bas (pulsowanie)
+Głośność (wybrany kolor)
+Cykl widma
+Licznik audio
+Wpływ otoczenia
+Animacja
+Obraz
+Naciśnięcie (przytrzymanie)
+Dynamiczny
+Bramka głosowa
+Redukcja szumów mikrofonu
+Normalizacja głośności
+Wybierz kolor
+Nazwa kopii:
+Profile gier
+Uruchamianie…
+Pad Tartarus
+Najpierw naucz aplikację tego klawisza padu.
+Mikser głośności
+Więcej czatu
+Więcej gry
+Zmień nazwę profilu
+Zmień nazwę warstwy
+Zatrzymaj efekt
+(zablokowane)
+Szukaj urządzeń
+Osobisty (z Synapse)
+Położenie obrazu
+Rodzaj czcionki
+Znaków: {}
+Bateria laptopa
+Przycisk sterowania
+Format godziny
+Wybierz animację
+Twój tekst…
+Zrzut ekranu Synapse
+Numer pierwszej miniatury
+Emoji: wysłano do słuchawek.
+Animowane emoji: wysyłanie do słuchawek (około 2 minut, nie dotykaj obudowy)…
+Emoji: wysyłanie do słuchawek (około dziesięciu sekund)…
+Reguluje głośność domyślnego wyjścia audio systemu (nie tylko głośników).
+Nie znaleziono narzędzia audio (wpctl lub pactl): nie można tu regulować głośności.
+Brak zsynchronizowanych urządzeń (lub nie można odczytać podkładki). Użyj narzędzia synchronizacji.
+stan nieznany
+Profile oświetlenia:
+Wykrywanie aktywnego okna: {}
+Gotowe.
+Stosowanie języka…
+Przygotowywanie ekranu…
+Nie dotykaj słuchawek podczas wysyłania (około 5 minut).
+Nazwa makra:
+Czas trwania (ms):
+Nieprawidłowy klawisz docelowy.
+Najpierw utwórz makro (karta Makro).
+Zdarzeń: {}
+Aktualizacja nie powiodła się lub została anulowana.
+Zainstalowana wersja: <b>{}</b>  —  aktualna
+Zainstalowana wersja: <b>{}</b>
+Włączono stopień DPI {}.
+Częstotliwość: {} Hz.
+Jasność: {} %.
+Limit zapisany w podkładce: {} % (włączony).
+Limit zapisany w podkładce: {} % (wyłączony).
+Szybkie efekty to ustawienia wstępne, które można zapisać w profilu urządzenia. Efekty oświetlenia słuchawek są zapisywane w aplikacji, ale nie są jeszcze wysyłane do słuchawek.
+Anulowanie synchronizacji {}…
+Nie można odczytać urządzeń: {}
+Zapisano podglądy ({}) w {}.
+Zsynchronizowano z <b>{}</b>
+Nowy profil oświetlenia „{}”
+Usunąć „{}” (oświetlenie i profil urządzenia)?
+Anulowano synchronizację {}.
+{} jest nadal sparowane.
+{}: wysłano, ale słuchawki nie potwierdziły.
+Wykryte okno: {}
+Tytuł: {}
+Nie wykryto okna. W GNOME Wayland zainstaluj rozszerzenie „Window Calls”, w X11 pakiet x11-utils (xprop).
+Kombinacja klawiszy
+Naciśnij klawisz lub przycisk myszy…
+Trwa nagrywanie: wpisz swoją sekwencję w tym oknie,
+a potem kliknij „Zakończ”.
+Profil globalny: zawsze aktywny; profile aplikacji nakładają się na niego i wygrywają w razie konfliktu.
+Ten profil włącza się, gdy pasuje okno na pierwszym planie. Profil bez aplikacji i bez tytułu nigdy się nie włącza.
+Makro łączy się z klawiszem lub przyciskiem myszy ze strony urządzenia (kliknij klawisz → „Uruchom makro”). Nagrywanie przechwytuje klawisze wpisane w oknie nagrywania.
+W Synapse otwórz okno „Dostosuj {}” i zrób zrzut ekranu tego okna (miniatury muszą być całe). Jeśli lista się przewija, zrób drugi zrzut po przewinięciu.
+Następnie wybierz plik.
+Rozpoznano miniatur: {}. Jaki numer ma pierwsza (lewy górny róg) na tym zrzucie? (1, jeśli lista jest na samej górze)
+OpenRazer to wolny projekt społeczności (GPLv2), niezwiązany z Razer Inc.
+• Luca Weiss (z3ntu) — kierownik projektu
+• Terry Cain — twórca demona i oryginalnych sterowników
+• Zespół OpenRazer oraz wszyscy współtwórcy i testerzy.
+Pełna lista współtwórców znajduje się na GitHubie.
+OpenRazer jest zainstalowany / aktualny. Zaloguj się ponownie lub uruchom ponownie, jeśli to pierwsza instalacja.
+Ustawić ekran słuchawek {}?
+Wysyłanie trwa około 5 minut. W tym czasie nie odłączaj ani nie wyłączaj słuchawek.
+na francuski
+na angielski (oryginalny)
+na chiński
+Twoja mysz ma trzy przyciski boczne. Jeśli przycisk nie pasuje do właściwego rysunku, kliknij „Wykryj”, a potem naciskaj każdy przycisk od przodu do tyłu. Przycisk, który nie reaguje przy wykrywaniu, nie wysyła zdarzeń (np. sprzęgło czułości, obsługiwane przez samą mysz): nie można go tu przemapować.
+Wysyłanie języka: {} %
+Łatwa automatyczna synchronizacja
+Profil audio na haptykę
+Zainstaluj Razer Chroma
+w uśpieniu
+aktywny
+nieznany
+nieznana
+nieaktualne dane
+widziano {}
+odczytano {}
+{} {} temu
+godzinę
+godzin
+minutę
+minut
+sekundę
+sekund
+dzień
+dni
+tydzień
+tygodni
+Zainstalowana wersja: <b>{}</b>{}
+—  aktualna
+—  dostępna wersja: <b>{}</b>
